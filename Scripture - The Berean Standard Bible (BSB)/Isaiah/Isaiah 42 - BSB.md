@@ -9,9 +9,9 @@ version: BSB
 
 **1** “Here is My Servant, whom I uphold, My Chosen One, in whom My soul delights. I will put My Spirit on Him, and He will bring justice to the nations. ^1
 
-**2** He will not cry out or raise His voice, nor make His voice heard in the streets. ^2
+**2** He will not cry out or raise His voice, nor make His voice heard in the streets. ([[Matthew 12 - BSB]]) ^2
 
-**3** A bruised reed He will not break and a smoldering wick He will not extinguish; He will faithfully bring forth justice. ^3
+**3** A bruised reed He will not break and a smoldering wick He will not extinguish; He will faithfully bring forth justice. ([[Matthew 12 - BSB]]; [[Hebrews 4 - BSB]]) ^3
 
 **4** He will not grow weak or discouraged before He has established justice on the earth. In His law the islands will put their hope.” ^4
 
@@ -41,7 +41,7 @@ version: BSB
 
 **17** But those who trust in idols and say to molten images, ‘You are our gods!’ will be turned back in utter shame. ^17
 
-**18** Listen, you deaf ones; look, you blind ones, that you may see! ^18
+**18** Listen, you deaf ones; look, you blind ones, that you may see! ([[Matthew 11 - BSB]]; [[Matthew (Mattityahu)]]; [[Luke]]; [[Mark]]; [[John (Yochanan)]]) ^18
 
 **19** Who is blind but My servant, or deaf like the messenger I am sending? Who is blind like My covenant partner, or blind like the servant of the LORD? ^19
 

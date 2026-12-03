@@ -35,17 +35,17 @@ version: WEBU
 
 **14** But the Pharisees went out and conspired against him, how they might destroy him. ^14
 
-**15** Jesus, perceiving that, withdrew from there. Great multitudes followed him; and he healed them all, ^15
+**15** Jesus, perceiving that, withdrew from there. Great multitudes followed him; and he healed them all, ([[Isaiah 40 - WEBU]]; [[Isaiah 42 - WEBU]]) ^15
 
-**16** and commanded them that they should not make him known, ^16
+**16** and commanded them that they should not make him known, ([[Isaiah 42 - WEBU]]) ^16
 
 **17** that it might be fulfilled which was spoken through Isaiah the prophet, saying, ^17
 
 **18** “Behold, my servant whom I have chosen, my beloved in whom my soul is well pleased. I will put my Spirit on him. He will proclaim justice to the nations. ^18
 
-**19** He will not strive, nor shout, neither will anyone hear his voice in the streets. ^19
+**19** He will not strive, nor shout, neither will anyone hear his voice in the streets. ([[Isaiah 42 - WEBU]]) ^19
 
-**20** He won’t break a bruised reed. He won’t quench a smoking flax, until he leads justice to victory. ^20
+**20** He won’t break a bruised reed. He won’t quench a smoking flax, until he leads justice to victory. ([[Isaiah 40 - WEBU]]; [[Isaiah 42 - WEBU]]) ^20
 
 **21** In his name, the nations will hope.” ^21
 

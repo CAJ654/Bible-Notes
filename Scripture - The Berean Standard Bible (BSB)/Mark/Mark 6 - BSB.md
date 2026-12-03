@@ -11,7 +11,7 @@ version: BSB
 
 **2** When the Sabbath came, He began to teach in the synagogue, and many who heard Him were astonished. “Where did this man get these ideas?” they asked. “What is this wisdom He has been given? And how can He perform such miracles? ^2
 
-**3** Isn’t this the carpenter, the son of Mary and the brother of James, Joses, Judas, and Simon? Aren’t His sisters here with us as well?” And they took offense at Him. ^3
+**3** Isn’t this the carpenter, the son of Mary and the brother of James, Joses, Judas, and Simon? Aren’t His sisters here with us as well?” And they took offense at Him. ([[Isaiah 53 - BSB]]; [[Isaiah 63 - BSB]]; [[Psalm 69 - BSB]]) ^3
 
 **4** Then Jesus said to them, “Only in his hometown, among his relatives, and in his own household is a prophet without honor.” ^4
 

@@ -7,7 +7,7 @@ version: BSB
 
 ← [[Isaiah 8 - BSB]] | [[Isaiah 10 - BSB]] →
 
-**1** Nevertheless, there will be no more gloom for those in distress. In the past He humbled the land of Zebulun and the land of Naphtali, but in the future He will honor the Way of the Sea, beyond the Jordan, Galilee of the nations: ^1
+**1** Nevertheless, there will be no more gloom for those in distress. In the past He humbled the land of Zebulun and the land of Naphtali, but in the future He will honor the Way of the Sea, beyond the Jordan, Galilee of the nations: ([[Matthew 4 - BSB]]) ^1
 
 **2** The people walking in darkness have seen a great light; on those living in the land of the shadow of death, a light has dawned. ^2
 
@@ -17,9 +17,9 @@ version: BSB
 
 **5** For every trampling boot of battle and every garment rolled in blood will be burned as fuel for the fire. ^5
 
-**6** For unto us a child is born, unto us a son is given, and the government will be upon His shoulders. And He will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace. ^6
+**6** For unto us a child is born, unto us a son is given, and the government will be upon His shoulders. And He will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace. ([[Matthew 1 - BSB]]; [[Acts 13 - BSB]]; [[Romans 1 - BSB]]) ^6
 
-**7** Of the increase of His government and peace there will be no end. He will reign on the throne of David and over his kingdom, to establish and sustain it with justice and righteousness from that time and forevermore. The zeal of the LORD of Hosts will accomplish this. ^7
+**7** Of the increase of His government and peace there will be no end. He will reign on the throne of David and over his kingdom, to establish and sustain it with justice and righteousness from that time and forevermore. The zeal of the LORD of Hosts will accomplish this. ([[Matthew 1 - BSB]]; [[Acts 13 - BSB]]; [[Romans 1 - BSB]]) ^7
 
 **8** The Lord has sent a message against Jacob, and it has fallen upon Israel. ^8
 

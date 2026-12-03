@@ -7,9 +7,9 @@ version: BSB
 
 ← [[Psalm 1 - BSB]] | [[Psalm 3 - BSB]] →
 
-**1** Why do the nations rage and the peoples plot in vain? ^1
+**1** Why do the nations rage and the peoples plot in vain? ([[Acts 4 - BSB]]) ^1
 
-**2** The kings of the earth take their stand and the rulers gather together, against the LORD and against His Anointed One: ^2
+**2** The kings of the earth take their stand and the rulers gather together, against the LORD and against His Anointed One: ([[Acts 4 - BSB]]) ^2
 
 **3** “Let us break Their chains and cast away Their cords.” ^3
 
@@ -19,7 +19,7 @@ version: BSB
 
 **6** “I have installed My King on Zion, upon My holy mountain.” ^6
 
-**7** I will proclaim the decree spoken to Me by the LORD: “You are My Son; today I have become Your Father. ^7
+**7** I will proclaim the decree spoken to Me by the LORD: “You are My Son; today I have become Your Father. ([[Matthew 3 - BSB]]; [[Luke 1 - BSB]]) ^7
 
 **8** Ask Me, and I will make the nations Your inheritance, the ends of the earth Your possession. ^8
 

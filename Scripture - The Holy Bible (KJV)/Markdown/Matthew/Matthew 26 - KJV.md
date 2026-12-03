@@ -35,7 +35,7 @@ version: KJV
 
 **14** Then one of the twelve, called Judas Iscariot, went unto the chief priests, ^14
 
-**15** And said unto them, What will ye give me, and I will deliver him unto you? And they covenanted with him for thirty pieces of silver. ^15
+**15** And said unto them, What will ye give me, and I will deliver him unto you? And they covenanted with him for thirty pieces of silver. ([[Zechariah 11 - KJV]]) ^15
 
 **16** And from that time he sought opportunity to betray him. ^16
 
@@ -47,15 +47,15 @@ version: KJV
 
 **20** Now when the even was come, he sat down with the twelve. ^20
 
-**21** And as they did eat, he said, Verily I say unto you, that one of you shall betray me. ^21
+**21** And as they did eat, he said, Verily I say unto you, that one of you shall betray me. ([[Psalms 41 - KJV]]; [[Psalms 55 - KJV]]) ^21
 
-**22** And they were exceeding sorrowful, and began every one of them to say unto him, Lord, is it I? ^22
+**22** And they were exceeding sorrowful, and began every one of them to say unto him, Lord, is it I? ([[Psalms 41 - KJV]]; [[Psalms 55 - KJV]]) ^22
 
-**23** And he answered and said, He that dippeth his hand with me in the dish, the same shall betray me. ^23
+**23** And he answered and said, He that dippeth his hand with me in the dish, the same shall betray me. ([[Psalms 41 - KJV]]; [[Psalms 55 - KJV]]) ^23
 
-**24** The Son of man goeth as it is written of him: but woe unto that man by whom the Son of man is betrayed! it had been good for that man if he had not been born. ^24
+**24** The Son of man goeth as it is written of him: but woe unto that man by whom the Son of man is betrayed! it had been good for that man if he had not been born. ([[Psalms 41 - KJV]]; [[Psalms 55 - KJV]]) ^24
 
-**25** Then Judas, which betrayed him, answered and said, Master, is it I? He said unto him, Thou hast said. ^25
+**25** Then Judas, which betrayed him, answered and said, Master, is it I? He said unto him, Thou hast said. ([[Psalms 41 - KJV]]; [[Psalms 55 - KJV]]) ^25
 
 **26** And as they were eating, Jesus took bread, and blessed it, and brake it, and gave it to the disciples, and said, Take, eat; this is my body. ^26
 
@@ -67,7 +67,7 @@ version: KJV
 
 **30** And when they had sung an hymn, they went out into the mount of Olives. ^30
 
-**31** Then saith Jesus unto them, All ye shall be offended because of me this night: for it is written, I will smite the shepherd, and the sheep of the flock shall be scattered abroad. ^31
+**31** Then saith Jesus unto them, All ye shall be offended because of me this night: for it is written, I will smite the shepherd, and the sheep of the flock shall be scattered abroad. ([[Zechariah 13 - KJV]]) ^31
 
 **32** But after I am risen again, I will go before you into Galilee. ^32
 
@@ -99,13 +99,13 @@ version: KJV
 
 **46** Rise, let us be going: behold, he is at hand that doth betray me. ^46
 
-**47** And while he yet spake, lo, Judas, one of the twelve, came, and with him a great multitude with swords and staves, from the chief priests and elders of the people. ^47
+**47** And while he yet spake, lo, Judas, one of the twelve, came, and with him a great multitude with swords and staves, from the chief priests and elders of the people. ([[Psalms 41 - KJV]]; [[Psalms 55 - KJV]]) ^47
 
-**48** Now he that betrayed him gave them a sign, saying, Whomsoever I shall kiss, that same is he: hold him fast. ^48
+**48** Now he that betrayed him gave them a sign, saying, Whomsoever I shall kiss, that same is he: hold him fast. ([[Psalms 41 - KJV]]; [[Psalms 55 - KJV]]) ^48
 
-**49** And forthwith he came to Jesus, and said, Hail, master; and kissed him. ^49
+**49** And forthwith he came to Jesus, and said, Hail, master; and kissed him. ([[Psalms 41 - KJV]]; [[Psalms 55 - KJV]]) ^49
 
-**50** And Jesus said unto him, Friend, wherefore art thou come? Then came they, and laid hands on Jesus, and took him. ^50
+**50** And Jesus said unto him, Friend, wherefore art thou come? Then came they, and laid hands on Jesus, and took him. ([[Psalms 41 - KJV]]; [[Psalms 55 - KJV]]) ^50
 
 **51** And, behold, one of them which were with Jesus stretched out his hand, and drew his sword, and struck a servant of the high priest's, and smote off his ear. ^51
 
@@ -117,7 +117,7 @@ version: KJV
 
 **55** In that same hour said Jesus to the multitudes, Are ye come out as against a thief with swords and staves for to take me? I sat daily with you teaching in the temple, and ye laid no hold on me. ^55
 
-**56** But all this was done, that the scriptures of the prophets might be fulfilled. Then all the disciples forsook him, and fled. ^56
+**56** But all this was done, that the scriptures of the prophets might be fulfilled. Then all the disciples forsook him, and fled. ([[Zechariah 13 - KJV]]) ^56
 
 **57** And they that had laid hold on Jesus led him away to Caiaphas the high priest, where the scribes and the elders were assembled. ^57
 
@@ -139,9 +139,9 @@ version: KJV
 
 **66** What think ye? They answered and said, He is guilty of death. ^66
 
-**67** Then did they spit in his face, and buffeted him; and others smote him with the palms of their hands, ^67
+**67** Then did they spit in his face, and buffeted him; and others smote him with the palms of their hands, ([[Isaiah 50 - KJV]]; [[Psalms 22 - KJV]]) ^67
 
-**68** Saying, Prophesy unto us, thou Christ, Who is he that smote thee? ^68
+**68** Saying, Prophesy unto us, thou Christ, Who is he that smote thee? ([[Psalms 22 - KJV]]) ^68
 
 **69** Now Peter sat without in the palace: and a damsel came unto him, saying, Thou also wast with Jesus of Galilee. ^69
 

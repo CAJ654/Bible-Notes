@@ -33,13 +33,13 @@ version: WEBU
 
 **13** For he of whom these things are said belongs to another tribe, from which no one has officiated at the altar. ^13
 
-**14** For it is evident that our Lord has sprung out of Judah, about which tribe Moses spoke nothing concerning priesthood. ^14
+**14** For it is evident that our Lord has sprung out of Judah, about which tribe Moses spoke nothing concerning priesthood. ([[Genesis 49 - WEBU]]) ^14
 
-**15** This is yet more abundantly evident, if after the likeness of Melchizedek there arises another priest, ^15
+**15** This is yet more abundantly evident, if after the likeness of Melchizedek there arises another priest, ([[Psalms 110 - WEBU]]) ^15
 
-**16** who has been made, not after the law of a fleshly commandment, but after the power of an endless life; ^16
+**16** who has been made, not after the law of a fleshly commandment, but after the power of an endless life; ([[Psalms 110 - WEBU]]) ^16
 
-**17** for it is testified, “You are a priest forever, according to the order of Melchizedek.” ^17
+**17** for it is testified, “You are a priest forever, according to the order of Melchizedek.” ([[Psalms 110 - WEBU]]) ^17
 
 **18** For there is an annulling of a foregoing commandment because of its weakness and uselessness ^18
 

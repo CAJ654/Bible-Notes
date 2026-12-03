@@ -7,27 +7,27 @@ version: WEBU
 
 ← [[Mark 10 - WEBU]] | [[Mark 12 - WEBU]] →
 
-**1** When they came near to Jerusalem, to Bethsphage and Bethany, at the Mount of Olives, he sent two of his disciples ^1
+**1** When they came near to Jerusalem, to Bethsphage and Bethany, at the Mount of Olives, he sent two of his disciples ([[Zechariah 9 - WEBU]]) ^1
 
-**2** and said to them, “Go your way into the village that is opposite you. Immediately as you enter into it, you will find a young donkey tied, on which no one has sat. Untie him and bring him. ^2
+**2** and said to them, “Go your way into the village that is opposite you. Immediately as you enter into it, you will find a young donkey tied, on which no one has sat. Untie him and bring him. ([[Zechariah 9 - WEBU]]) ^2
 
-**3** If anyone asks you, ‘Why are you doing this?’ say, ‘The Lord needs him;’ and immediately he will send him back here.” ^3
+**3** If anyone asks you, ‘Why are you doing this?’ say, ‘The Lord needs him;’ and immediately he will send him back here.” ([[Zechariah 9 - WEBU]]) ^3
 
-**4** They went away, and found a young donkey tied at the door outside in the open street, and they untied him. ^4
+**4** They went away, and found a young donkey tied at the door outside in the open street, and they untied him. ([[Zechariah 9 - WEBU]]) ^4
 
-**5** Some of those who stood there asked them, “What are you doing, untying the young donkey?” ^5
+**5** Some of those who stood there asked them, “What are you doing, untying the young donkey?” ([[Zechariah 9 - WEBU]]) ^5
 
-**6** They said to them just as Jesus had said, and they let them go. ^6
+**6** They said to them just as Jesus had said, and they let them go. ([[Zechariah 9 - WEBU]]) ^6
 
-**7** They brought the young donkey to Jesus and threw their garments on it, and Jesus sat on it. ^7
+**7** They brought the young donkey to Jesus and threw their garments on it, and Jesus sat on it. ([[Zechariah 9 - WEBU]]) ^7
 
-**8** Many spread their garments on the way, and others were cutting down branches from the trees and spreading them on the road. ^8
+**8** Many spread their garments on the way, and others were cutting down branches from the trees and spreading them on the road. ([[Zechariah 9 - WEBU]]) ^8
 
-**9** Those who went in front and those who followed cried out, “Hosanna! Blessed is he who comes in the name of the Lord! ^9
+**9** Those who went in front and those who followed cried out, “Hosanna! Blessed is he who comes in the name of the Lord! ([[Zechariah 9 - WEBU]]) ^9
 
-**10** Blessed is the kingdom of our father David that is coming in the name of the Lord! Hosanna in the highest!” ^10
+**10** Blessed is the kingdom of our father David that is coming in the name of the Lord! Hosanna in the highest!” ([[Zechariah 9 - WEBU]]) ^10
 
-**11** Jesus entered into the temple in Jerusalem. When he had looked around at everything, it being now evening, he went out to Bethany with the twelve. ^11
+**11** Jesus entered into the temple in Jerusalem. When he had looked around at everything, it being now evening, he went out to Bethany with the twelve. ([[Zechariah 9 - WEBU]]) ^11
 
 **12** The next day, when they had come out from Bethany, he was hungry. ^12
 

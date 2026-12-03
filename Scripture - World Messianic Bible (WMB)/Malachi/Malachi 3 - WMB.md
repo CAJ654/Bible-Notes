@@ -7,7 +7,7 @@ version: WMB
 
 ← [[Malachi 2 - WMB]] | [[Malachi 4 - WMB]] →
 
-**1** “Behold, I send my messenger, and he will prepare the way before me! The Lord, whom you seek, will suddenly come to his temple. Behold, the messenger of the covenant, whom you desire, is coming!” says the LORD of Hosts. ^1
+**1** “Behold, I send my messenger, and he will prepare the way before me! The Lord, whom you seek, will suddenly come to his temple. Behold, the messenger of the covenant, whom you desire, is coming!” says the LORD of Hosts. ([[Matthew 3 - WMB]]; [[Matthew 21 - WMB]]; [[Matthew 22 - WMB]]; [[Matthew 23 - WMB]]; [[Matthew 24 - WMB]]; [[Luke 1 - WMB]]; [[Luke 2 - WMB]]; [[Luke 3 - WMB]]) ^1
 
 **2** “But who can endure the day of his coming? And who will stand when he appears? For he is like a refiner’s fire, and like launderers’ soap; ^2
 

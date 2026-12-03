@@ -59,7 +59,7 @@ version: WMB
 
 **26** The kings of the earth take a stand, and the rulers plot together, against the Lord, and against his Messiah.’ ^26
 
-**27** “For truly, both Herod and Pontius Pilate, with the Gentiles and the people of Israel, were gathered together against your holy servant Yeshua, whom you anointed, ^27
+**27** “For truly, both Herod and Pontius Pilate, with the Gentiles and the people of Israel, were gathered together against your holy servant Yeshua, whom you anointed, ([[Psalms 2 - WMB]]) ^27
 
 **28** to do whatever your hand and your counsel foreordained to happen. ^28
 

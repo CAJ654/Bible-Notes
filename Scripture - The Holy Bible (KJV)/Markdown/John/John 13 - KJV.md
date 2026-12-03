@@ -41,13 +41,13 @@ version: KJV
 
 **17** If ye know these things, happy are ye if ye do them. ^17
 
-**18** I speak not of you all: I know whom I have chosen: but that the scripture may be fulfilled, He that eateth bread with me hath lifted up his heel against me. ^18
+**18** I speak not of you all: I know whom I have chosen: but that the scripture may be fulfilled, He that eateth bread with me hath lifted up his heel against me. ([[Psalms 41 - KJV]]; [[Psalms 55 - KJV]]) ^18
 
-**19** Now I tell you before it come, that, when it is come to pass, ye may believe that I am he. ^19
+**19** Now I tell you before it come, that, when it is come to pass, ye may believe that I am he. ([[Psalms 41 - KJV]]; [[Psalms 55 - KJV]]) ^19
 
-**20** Verily, verily, I say unto you, He that receiveth whomsoever I send receiveth me; and he that receiveth me receiveth him that sent me. ^20
+**20** Verily, verily, I say unto you, He that receiveth whomsoever I send receiveth me; and he that receiveth me receiveth him that sent me. ([[Psalms 41 - KJV]]; [[Psalms 55 - KJV]]) ^20
 
-**21** When Jesus had thus said, he was troubled in spirit, and testified, and said, Verily, verily, I say unto you, that one of you shall betray me. ^21
+**21** When Jesus had thus said, he was troubled in spirit, and testified, and said, Verily, verily, I say unto you, that one of you shall betray me. ([[Psalms 41 - KJV]]; [[Psalms 55 - KJV]]) ^21
 
 **22** Then the disciples looked one on another, doubting of whom he spake. ^22
 

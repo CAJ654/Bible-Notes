@@ -41,9 +41,9 @@ version: WEBU
 
 **17** The book of the prophet Isaiah was handed to him. He opened the book, and found the place where it was written, ^17
 
-**18** “The Spirit of the Lord is on me, because he has anointed me to preach good news to the poor. He has sent me to heal the broken hearted, to proclaim release to the captives, recovering of sight to the blind, to deliver those who are crushed, ^18
+**18** “The Spirit of the Lord is on me, because he has anointed me to preach good news to the poor. He has sent me to heal the broken hearted, to proclaim release to the captives, recovering of sight to the blind, to deliver those who are crushed, ([[Isaiah 61 - WEBU]]) ^18
 
-**19** and to proclaim the acceptable year of the Lord.” ^19
+**19** and to proclaim the acceptable year of the Lord.” ([[Isaiah 61 - WEBU]]) ^19
 
 **20** He closed the book, gave it back to the attendant, and sat down. The eyes of all in the synagogue were fastened on him. ^20
 

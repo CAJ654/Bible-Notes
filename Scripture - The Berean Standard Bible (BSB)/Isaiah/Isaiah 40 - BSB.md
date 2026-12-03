@@ -11,11 +11,11 @@ version: BSB
 
 **2** “Speak tenderly to Jerusalem, and proclaim to her that her forced labor has been completed; her iniquity has been pardoned. For she has received from the hand of the LORD double for all her sins.” ^2
 
-**3** A voice of one calling: “Prepare the way for the LORD in the wilderness; make a straight highway for our God in the desert. ^3
+**3** A voice of one calling: “Prepare the way for the LORD in the wilderness; make a straight highway for our God in the desert. ([[Matthew 3 - BSB]]; [[Luke 1 - BSB]]; [[Luke 3 - BSB]]) ^3
 
-**4** Every valley shall be lifted up, and every mountain and hill made low; the uneven ground will become smooth, and the rugged land a plain. ^4
+**4** Every valley shall be lifted up, and every mountain and hill made low; the uneven ground will become smooth, and the rugged land a plain. ([[Matthew 3 - BSB]]; [[Luke 1 - BSB]]; [[Luke 3 - BSB]]) ^4
 
-**5** And the glory of the LORD will be revealed, and all humanity together will see it.” For the mouth of the LORD has spoken. ^5
+**5** And the glory of the LORD will be revealed, and all humanity together will see it.” For the mouth of the LORD has spoken. ([[Matthew 3 - BSB]]; [[Luke 1 - BSB]]; [[Luke 3 - BSB]]) ^5
 
 **6** A voice says, “Cry out!” And I asked, “What should I cry out?” “All flesh is like grass, and all its glory like the flowers of the field. ^6
 
@@ -27,7 +27,7 @@ version: BSB
 
 **10** Behold, the Lord GOD comes with might, and His arm establishes His rule. His reward is with Him, and His recompense accompanies Him. ^10
 
-**11** He tends His flock like a shepherd; He gathers the lambs in His arms and carries them close to His heart. He gently leads the nursing ewes. ^11
+**11** He tends His flock like a shepherd; He gathers the lambs in His arms and carries them close to His heart. He gently leads the nursing ewes. ([[Matthew 12 - BSB]]; [[Hebrews 4 - BSB]]) ^11
 
 **12** Who has measured the waters in the hollow of his hand, or marked off the heavens with the span of his hand? Who has held the dust of the earth in a basket, or weighed the mountains on a scale and the hills with a balance? ^12
 

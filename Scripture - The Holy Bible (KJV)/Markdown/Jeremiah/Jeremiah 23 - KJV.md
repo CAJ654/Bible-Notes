@@ -15,7 +15,7 @@ version: KJV
 
 **4** And I will set up shepherds over them which shall feed them: and they shall fear no more, nor be dismayed, neither shall they be lacking, saith the LORD. ^4
 
-**5** Behold, the days come, saith the LORD, that I will raise unto David a righteous Branch, and a King shall reign and prosper, and shall execute judgment and justice in the earth. ^5
+**5** Behold, the days come, saith the LORD, that I will raise unto David a righteous Branch, and a King shall reign and prosper, and shall execute judgment and justice in the earth. ([[Matthew 1 - KJV]]; [[Acts 13 - KJV]]; [[Romans 1 - KJV]]) ^5
 
 **6** In his days Judah shall be saved, and Israel shall dwell safely: and this is his name whereby he shall be called, THE LORD OUR RIGHTEOUSNESS. ^6
 

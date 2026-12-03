@@ -11,11 +11,11 @@ version: BSB
 
 **2** Nations will see your righteousness, and all kings your glory. You will be called by a new name that the mouth of the LORD will bestow. ^2
 
-**3** You will be a crown of glory in the hand of the LORD, a royal diadem in the palm of your God. ^3
+**3** You will be a crown of glory in the hand of the LORD, a royal diadem in the palm of your God. ([[Mark 6 - BSB]]; [[Luke 9 - BSB]]; [[John 1 - BSB]]; [[John 7 - BSB]]) ^3
 
 **4** No longer will you be called Forsaken, nor your land named Desolate; but you will be called Hephzibah, and your land Beulah; for the LORD will take delight in you, and your land will be His bride. ^4
 
-**5** For as a young man marries a young woman, so your sons will marry you; and as a bridegroom rejoices over his bride, so your God will rejoice over you. ^5
+**5** For as a young man marries a young woman, so your sons will marry you; and as a bridegroom rejoices over his bride, so your God will rejoice over you. ([[Mark 6 - BSB]]; [[Luke 9 - BSB]]; [[John 1 - BSB]]; [[John 7 - BSB]]) ^5
 
 **6** On your walls, O Jerusalem, I have posted watchmen; they will never be silent day or night. You who call on the LORD shall take no rest for yourselves, ^6
 

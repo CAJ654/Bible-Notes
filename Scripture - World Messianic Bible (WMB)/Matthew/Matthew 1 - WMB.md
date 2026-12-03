@@ -7,9 +7,9 @@ version: WMB
 
 [[Matthew 2 - WMB]] →
 
-**1** A record of the genealogy of Yeshua the Messiah, the son of David, the son of Abraham. ^1
+**1** A record of the genealogy of Yeshua the Messiah, the son of David, the son of Abraham. ([[Genesis 12 - WMB]]; [[2 Samuel 7 - WMB]]; [[Isaiah 9 - WMB]]; [[Isaiah 11 - WMB]]; [[Jeremiah 23 - WMB]]) ^1
 
-**2** Abraham became the father of Isaac. Isaac became the father of Jacob. Jacob became the father of Judah and his brothers. ^2
+**2** Abraham became the father of Isaac. Isaac became the father of Jacob. Jacob became the father of Judah and his brothers. ([[Genesis 17 - WMB]]; [[Genesis 21 - WMB]]; [[Genesis 28 - WMB]]; [[Genesis 28 - WMB]]; [[Numbers 24 - WMB]]; [[Genesis 49 - WMB]]) ^2
 
 **3** Judah became the father of Perez and Zerah by Tamar. Perez became the father of Hezron. Hezron became the father of Ram. ^3
 
@@ -17,7 +17,7 @@ version: WMB
 
 **5** Salmon became the father of Boaz by Rahab. Boaz became the father of Obed by Ruth. Obed became the father of Jesse. ^5
 
-**6** Jesse became the father of King David. David the king became the father of Solomon by her who had been Uriah’s wife. ^6
+**6** Jesse became the father of King David. David the king became the father of Solomon by her who had been Uriah’s wife. ([[2 Samuel 7 - WMB]]; [[Isaiah 9 - WMB]]; [[Isaiah 11 - WMB]]; [[Jeremiah 23 - WMB]])  ^6
 
 **7** Solomon became the father of Rehoboam. Rehoboam became the father of Abijah. Abijah became the father of Asa. ^7
 
@@ -41,18 +41,18 @@ version: WMB
 
 **17** So all the generations from Abraham to David are fourteen generations; from David to the exile to Babylon fourteen generations; and from the carrying away to Babylon to the Messiah, fourteen generations. ^17
 
-**18** Now the birth of Yeshua the Messiah was like this: After his mother, Miriam, was engaged to Joseph, before they came together, she was found pregnant by the Holy Spirit. ^18
+**18** Now the birth of Yeshua the Messiah was like this: After his mother, Miriam, was engaged to Joseph, before they came together, she was found pregnant by the Holy Spirit. ([[Isaiah 7 - WMB]]) ^18
 
-**19** Joseph, her husband, being a righteous man, and not willing to make her a public example, intended to put her away secretly. ^19
+**19** Joseph, her husband, being a righteous man, and not willing to make her a public example, intended to put her away secretly. ([[Isaiah 7 - WMB]]) ^19
 
-**20** But when he thought about these things, behold, an angel of the Lord appeared to him in a dream, saying, “Joseph, son of David, don’t be afraid to take to yourself Miriam as your wife, for that which is conceived in her is of the Holy Spirit. ^20
+**20** But when he thought about these things, behold, an angel of the Lord appeared to him in a dream, saying, “Joseph, son of David, don’t be afraid to take to yourself Miriam as your wife, for that which is conceived in her is of the Holy Spirit. ([[Isaiah 7 - WMB]]) ^20
 
-**21** She shall give birth to a son. You shall name him Yeshua, for it is he who shall save his people from their sins.” ^21
+**21** She shall give birth to a son. You shall name him Yeshua, for it is he who shall save his people from their sins.” ([[Isaiah 7 - WMB]]) ^21
 
-**22** Now all this has happened that it might be fulfilled which was spoken by the Lord through the prophet, saying, ^22
+**22** Now all this has happened that it might be fulfilled which was spoken by the Lord through the prophet, saying, ([[Isaiah 7 - WMB]]) ^22
 
-**23** “Behold, the virgin shall be with child, and shall give birth to a son. They shall call his name Immanuel,” which is, being interpreted, “God with us.” ^23
+**23** “Behold, the virgin shall be with child, and shall give birth to a son. They shall call his name Immanuel,” which is, being interpreted, “God with us.” ([[Isaiah 7 - WMB]]) ^23
 
-**24** Joseph arose from his sleep, and did as the angel of the Lord commanded him, and took his wife to himself; ^24
+**24** Joseph arose from his sleep, and did as the angel of the Lord commanded him, and took his wife to himself; ([[Isaiah 7 - WMB]]) ^24
 
-**25** and didn’t know her sexually until she had given birth to her firstborn son. He named him Yeshua. ^25
+**25** and didn’t know her sexually until she had given birth to her firstborn son. He named him Yeshua. ([[Isaiah 7 - WMB]]) ^25

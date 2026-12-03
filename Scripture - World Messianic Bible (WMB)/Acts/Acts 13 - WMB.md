@@ -49,9 +49,9 @@ version: WMB
 
 **21** Afterward they asked for a king, and God gave to them Saul the son of Kish, a man of the tribe of Benjamin, for forty years. ^21
 
-**22** When he had removed him, he raised up David to be their king, to whom he also testified, ‘I have found David the son of Jesse, a man after my heart, who will do all my will.’ ^22
+**22** When he had removed him, he raised up David to be their king, to whom he also testified, ‘I have found David the son of Jesse, a man after my heart, who will do all my will.’ ([[2 Samuel 7 - WMB]]; [[Isaiah 9 - WMB]]; [[Isaiah 11 - WMB]]; [[Jeremiah 23 - WMB]]) ^22
 
-**23** From this man’s offspring, God has brought salvation to Israel according to his promise, ^23
+**23** From this man’s offspring, God has brought salvation to Israel according to his promise, ([[2 Samuel 7 - WMB]]; [[Isaiah 9 - WMB]]; [[Isaiah 11 - WMB]]; [[Jeremiah 23 - WMB]]) ^23
 
 **24** before his coming, when Yochanan had first preached the immersion of repentance to Israel. ^24
 

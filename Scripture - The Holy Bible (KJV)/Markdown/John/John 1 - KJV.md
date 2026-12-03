@@ -7,7 +7,7 @@ version: KJV
 
 [[John 2 - KJV]] →
 
-**1** In the beginning was the Word, and the Word was with God, and the Word was God. ^1
+**1** In the beginning was the Word, and the Word was with God, and the Word was God. ([[Micah 5 - KJV]]) ^1
 
 **2** The same was in the beginning with God. ^2
 
@@ -27,7 +27,7 @@ version: KJV
 
 **10** He was in the world, and the world was made by him, and the world knew him not. ^10
 
-**11** He came unto his own, and his own received him not. ^11
+**11** He came unto his own, and his own received him not. ([[Mark 6 - KJV]]; [[Luke 9 - KJV]]; [[John 1 - KJV]]; [[John 7 - KJV]]) ^11
 
 **12** But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name: ^12
 

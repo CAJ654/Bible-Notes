@@ -7,27 +7,27 @@ version: BSB
 
 ← [[Matthew 1 - BSB]] | [[Matthew 3 - BSB]] →
 
-**1** After Jesus was born in Bethlehem in Judea, during the time of King Herod, Magi from the east arrived in Jerusalem, ^1
+**1** After Jesus was born in Bethlehem in Judea, during the time of King Herod, Magi from the east arrived in Jerusalem, ([[Micah 5 - BSB]], [[Daniel 9 - BSB]]; [[Isaiah 7 - BSB]]; [[Psalm 72 - BSB]]) ^1
 
-**2** asking, “Where is the One who has been born King of the Jews? We saw His star in the east and have come to worship Him.” ^2
+**2** asking, “Where is the One who has been born King of the Jews? We saw His star in the east and have come to worship Him.” ([[Psalm 72 - BSB]]) ^2
 
-**3** When King Herod heard this, he was disturbed, and all Jerusalem with him. ^3
+**3** When King Herod heard this, he was disturbed, and all Jerusalem with him. ([[Psalm 72 - BSB]]) ^3
 
-**4** And when he had assembled all the chief priests and scribes of the people, he asked them where the Christ was to be born. ^4
+**4** And when he had assembled all the chief priests and scribes of the people, he asked them where the Christ was to be born. ([[Psalm 72 - BSB]]) ^4
 
-**5** “In Bethlehem in Judea,” they replied, “for this is what the prophet has written: ^5
+**5** “In Bethlehem in Judea,” they replied, “for this is what the prophet has written: ([[Psalm 72 - BSB]]) ^5
 
-**6** ‘But you, Bethlehem, in the land of Judah, are by no means least among the rulers of Judah, for out of you will come a ruler who will be the shepherd of My people Israel.’” ^6
+**6** ‘But you, Bethlehem, in the land of Judah, are by no means least among the rulers of Judah, for out of you will come a ruler who will be the shepherd of My people Israel.’” ([[Psalm 72 - BSB]]) ^6
 
-**7** Then Herod called the Magi secretly and learned from them the exact time the star had appeared. ^7
+**7** Then Herod called the Magi secretly and learned from them the exact time the star had appeared. ([[Psalm 72 - BSB]]) ^7
 
-**8** And sending them to Bethlehem, he said: “Go and search carefully for the Child, and when you find Him, report to me, so that I too may go and worship Him.” ^8
+**8** And sending them to Bethlehem, he said: “Go and search carefully for the Child, and when you find Him, report to me, so that I too may go and worship Him.” ([[Psalm 72 - BSB]]) ^8
 
-**9** After they had heard the king, they went on their way, and the star they had seen in the east went ahead of them until it stood over the place where the Child was. ^9
+**9** After they had heard the king, they went on their way, and the star they had seen in the east went ahead of them until it stood over the place where the Child was. ([[Psalm 72 - BSB]]) ^9
 
-**10** When they saw the star, they rejoiced with great delight. ^10
+**10** When they saw the star, they rejoiced with great delight. ([[Psalm 72 - BSB]]) ^10
 
-**11** On coming to the house, they saw the Child with His mother Mary, and they fell down and worshiped Him. Then they opened their treasures and presented Him with gifts of gold and frankincense and myrrh. ^11
+**11** On coming to the house, they saw the Child with His mother Mary, and they fell down and worshiped Him. Then they opened their treasures and presented Him with gifts of gold and frankincense and myrrh. ([[Psalm 72 - BSB]]) ^11
 
 **12** And having been warned in a dream not to return to Herod, they withdrew to their country by another route. ^12
 
@@ -37,13 +37,13 @@ version: BSB
 
 **15** where he stayed until the death of Herod. This fulfilled what the Lord had spoken through the prophet: “Out of Egypt I called My Son.” ^15
 
-**16** When Herod saw that he had been outwitted by the Magi, he was filled with rage. Sending orders, he put to death all the boys in Bethlehem and its vicinity who were two years old and under, according to the time he had learned from the Magi. ^16
+**16** When Herod saw that he had been outwitted by the Magi, he was filled with rage. Sending orders, he put to death all the boys in Bethlehem and its vicinity who were two years old and under, according to the time he had learned from the Magi. ([[Daniel 9 - BSB]]) ^16
 
 **17** Then what was spoken through the prophet Jeremiah was fulfilled: ^17
 
 **18** “A voice is heard in Ramah, weeping and great mourning, Rachel weeping for her children and refusing to be comforted, because they are no more.” ^18
 
-**19** After Herod died, an angel of the Lord appeared in a dream to Joseph in Egypt. ^19
+**19** After Herod died, an angel of the Lord appeared in a dream to Joseph in Egypt. ([[Daniel 9 - BSB]]) ^19
 
 **20** “Get up!” he said. “Take the Child and His mother and go to the land of Israel, for those seeking the Child’s life are now dead.” ^20
 

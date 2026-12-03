@@ -21,7 +21,7 @@ version: BSB
 
 **7** Little children, let no one deceive you: The one who practices righteousness is righteous, just as Christ is righteous. ^7
 
-**8** The one who practices sin is of the devil, because the devil has been sinning from the very start. This is why the Son of God was revealed, to destroy the works of the devil. ^8
+**8** The one who practices sin is of the devil, because the devil has been sinning from the very start. This is why the Son of God was revealed, to destroy the works of the devil. ([[Genesis 3 - BSB]]) ^8
 
 **9** Anyone born of God refuses to practice sin, because God’s seed abides in him; he cannot go on sinning, because he has been born of God. ^9
 

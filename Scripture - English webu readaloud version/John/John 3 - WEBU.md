@@ -73,7 +73,7 @@ version: WEBU
 
 **33** He who has received his witness has set his seal to this, that God is true. ^33
 
-**34** For he whom God has sent speaks the words of God; for God gives the Spirit without measure. ^34
+**34** For he whom God has sent speaks the words of God; for God gives the Spirit without measure. ([[Isaiah 11 - WEBU]]; [[Isaiah 61 - WEBU]]; [[Psalms 45 - WEBU]]) ^34
 
 **35** The Father loves the Son, and has given all things into his hand. ^35
 

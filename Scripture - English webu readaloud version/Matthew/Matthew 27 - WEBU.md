@@ -17,9 +17,9 @@ version: WEBU
 
 **5** He threw down the pieces of silver in the sanctuary and departed. Then he went away and hanged himself. ^5
 
-**6** The chief priests took the pieces of silver and said, “It’s not lawful to put them into the treasury, since it is the price of blood.” ^6
+**6** The chief priests took the pieces of silver and said, “It’s not lawful to put them into the treasury, since it is the price of blood.” ([[Zechariah 11 - WEBU]]) ^6
 
-**7** They took counsel, and bought the potter’s field with them to bury strangers in. ^7
+**7** They took counsel, and bought the potter’s field with them to bury strangers in. ([[Zechariah 11 - WEBU]]) ^7
 
 **8** Therefore that field has been called “The Field of Blood” to this day. ^8
 
@@ -65,9 +65,9 @@ version: WEBU
 
 **29** They braided a crown of thorns and put it on his head, and a reed in his right hand; and they kneeled down before him and mocked him, saying, “Hail, King of the Jews!” ^29
 
-**30** They spat on him, and took the reed and struck him on the head. ^30
+**30** They spat on him, and took the reed and struck him on the head. ([[Micah 5 - WEBU]]; [[Isaiah 50 - WEBU]]) ^30
 
-**31** When they had mocked him, they took the robe off him, and put his clothes on him, and led him away to crucify him. ^31
+**31** When they had mocked him, they took the robe off him, and put his clothes on him, and led him away to crucify him. ([[Psalms 22 - WEBU]]) ^31
 
 **32** As they came out, they found a man of Cyrene, Simon by name, and they compelled him to go with them, that he might carry his cross. ^32
 
@@ -83,17 +83,17 @@ version: WEBU
 
 **38** Then there were two robbers crucified with him, one on his right hand and one on the left. ^38
 
-**39** Those who passed by blasphemed him, wagging their heads ^39
+**39** Those who passed by blasphemed him, wagging their heads ([[Psalms 22 - WEBU]]) ^39
 
-**40** and saying, “You who destroy the temple and build it in three days, save yourself! If you are the Son of God, come down from the cross!” ^40
+**40** and saying, “You who destroy the temple and build it in three days, save yourself! If you are the Son of God, come down from the cross!” ([[Psalms 22 - WEBU]]) ^40
 
-**41** Likewise the chief priests also mocking with the scribes, the Pharisees, and the elders, said, ^41
+**41** Likewise the chief priests also mocking with the scribes, the Pharisees, and the elders, said, ([[Psalms 22 - WEBU]]) ^41
 
-**42** “He saved others, but he can’t save himself. If he is the King of Israel, let him come down from the cross now, and we will believe in him. ^42
+**42** “He saved others, but he can’t save himself. If he is the King of Israel, let him come down from the cross now, and we will believe in him. ([[Psalms 22 - WEBU]]) ^42
 
-**43** He trusts in God. Let God deliver him now, if he wants him; for he said, ‘I am the Son of God.’” ^43
+**43** He trusts in God. Let God deliver him now, if he wants him; for he said, ‘I am the Son of God.’” ([[Psalms 22 - WEBU]]) ^43
 
-**44** The robbers also who were crucified with him cast on him the same reproach. ^44
+**44** The robbers also who were crucified with him cast on him the same reproach. ([[Psalms 22 - WEBU]]) ^44
 
 **45** Now from the sixth hour there was darkness over all the land until the ninth hour. ^45
 

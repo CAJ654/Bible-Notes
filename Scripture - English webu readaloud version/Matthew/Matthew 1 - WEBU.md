@@ -7,9 +7,9 @@ version: WEBU
 
 [[Matthew 2 - WEBU]] →
 
-**1** The book of the genealogy of Jesus Christ, the son of David, the son of Abraham. ^1
+**1** The book of the genealogy of Jesus Christ, the son of David, the son of Abraham. ([[Genesis 12 - WEBU]]; [[2 Samuel 7 - WEBU]]; [[Isaiah 9 - WEBU]]; [[Isaiah 11 - WEBU]]; [[Jeremiah 23 - WEBU]]) ^1
 
-**2** Abraham became the father of Isaac. Isaac became the father of Jacob. Jacob became the father of Judah and his brothers. ^2
+**2** Abraham became the father of Isaac. Isaac became the father of Jacob. Jacob became the father of Judah and his brothers. ([[Genesis 17 - WEBU]]; [[Genesis 21 - WEBU]]; [[Genesis 28 - WEBU]]; [[Genesis 28 - WEBU]]; [[Numbers 24 - WEBU]]; [[Genesis 49 - WEBU]]) ^2
 
 **3** Judah became the father of Perez and Zerah by Tamar. Perez became the father of Hezron. Hezron became the father of Ram. ^3
 
@@ -17,7 +17,7 @@ version: WEBU
 
 **5** Salmon became the father of Boaz by Rahab. Boaz became the father of Obed by Ruth. Obed became the father of Jesse. ^5
 
-**6** Jesse became the father of King David. David the king became the father of Solomon by her who had been Uriah’s wife. ^6
+**6** Jesse became the father of King David. David the king became the father of Solomon by her who had been Uriah’s wife. ([[2 Samuel 7 - WEBU]]; [[Isaiah 9 - WEBU]]; [[Isaiah 11 - WEBU]]; [[Jeremiah 23 - WEBU]]) ^6
 
 **7** Solomon became the father of Rehoboam. Rehoboam became the father of Abijah. Abijah became the father of Asa. ^7
 
@@ -41,20 +41,20 @@ version: WEBU
 
 **17** So all the generations from Abraham to David are fourteen generations; from David to the exile to Babylon fourteen generations; and from the carrying away to Babylon to the Christ, fourteen generations. ^17
 
-**18** Now the birth of Jesus Christ was like this: After his mother, Mary, was engaged to Joseph, before they came together, she was found pregnant by the Holy Spirit. ^18
+**18** Now the birth of Jesus Christ was like this: After his mother, Mary, was engaged to Joseph, before they came together, she was found pregnant by the Holy Spirit. ([[Isaiah 7 - WEBU]]) ^18
 
-**19** Joseph, her husband, being a righteous man, and not willing to make her a public example, intended to put her away secretly. ^19
+**19** Joseph, her husband, being a righteous man, and not willing to make her a public example, intended to put her away secretly. ([[Isaiah 7 - WEBU]]) ^19
 
-**20** But when he thought about these things, behold, an angel of the Lord appeared to him in a dream, saying, “Joseph, son of David, don’t be afraid to take to yourself Mary as your wife, for that which is conceived in her is of the Holy Spirit. ^20
+**20** But when he thought about these things, behold, an angel of the Lord appeared to him in a dream, saying, “Joseph, son of David, don’t be afraid to take to yourself Mary as your wife, for that which is conceived in her is of the Holy Spirit. ([[Isaiah 7 - WEBU]]) ^20
 
-**21** She shall give birth to a son. You shall name him Jesus, for it is he who shall save his people from their sins.” ^21
+**21** She shall give birth to a son. You shall name him Jesus, for it is he who shall save his people from their sins.” ([[Isaiah 7 - WEBU]]) ^21
 
-**22** Now all this has happened that it might be fulfilled which was spoken by the Lord through the prophet, saying, ^22
+**22** Now all this has happened that it might be fulfilled which was spoken by the Lord through the prophet, saying, ([[Isaiah 7 - WEBU]]) ^22
 
-**23** “Behold, the virgin shall be with child, and shall give birth to a son. They shall call his name Immanuel,” which is, being interpreted, “God with us.” ^23
+**23** “Behold, the virgin shall be with child, and shall give birth to a son. They shall call his name Immanuel,” which is, being interpreted, “God with us.” ([[Isaiah 7 - WEBU]]) ^23
 
-**24** Joseph arose from his sleep, and did as the angel of the Lord commanded him, and took his wife to himself; ^24
+**24** Joseph arose from his sleep, and did as the angel of the Lord commanded him, and took his wife to himself; ([[Isaiah 7 - WEBU]]) ^24
 
-**25** and didn’t know her sexually until she had given birth to her firstborn son. He named him Jesus. ^25
+**25** and didn’t know her sexually until she had given birth to her firstborn son. He named him Jesus. ([[Isaiah 7 - WEBU]]) ^25
 
 [[Matthew 2 - WEBU]] →

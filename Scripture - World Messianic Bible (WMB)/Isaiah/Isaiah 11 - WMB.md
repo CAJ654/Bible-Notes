@@ -7,15 +7,15 @@ version: WMB
 
 ← [[Isaiah 10 - WMB]] | [[Isaiah 12 - WMB]] →
 
-**1** A shoot will come out of the stock of Jesse, and a branch out of his roots will bear fruit. ^1
+**1** A shoot will come out of the stock of Jesse, and a branch out of his roots will bear fruit. ([[Matthew 1 - WMB]]; [[Acts 13 - WMB]]; [[Romans 1 - WMB]]) ^1
 
-**2** The LORD’s Spirit will rest on him: the spirit of wisdom and understanding, the spirit of counsel and might, the spirit of knowledge and of the fear of the LORD. ^2
+**2** The LORD’s Spirit will rest on him: the spirit of wisdom and understanding, the spirit of counsel and might, the spirit of knowledge and of the fear of the LORD. ([[Matthew 1 - WMB]]; [[Acts 13 - WMB]]; [[Romans 1 - WMB]]; [[Matthew 3 - WMB]]; [[John 3 - WMB]]; [[Acts 10 - WMB]]) ^2
 
-**3** His delight will be in the fear of the LORD. He will not judge by the sight of his eyes, neither decide by the hearing of his ears; ^3
+**3** His delight will be in the fear of the LORD. He will not judge by the sight of his eyes, neither decide by the hearing of his ears; ([[Matthew 1 - WMB]]; [[Acts 13 - WMB]]; [[Romans 1 - WMB]]) ^3
 
-**4** but he will judge the poor with righteousness, and decide with equity for the humble of the earth. He will strike the earth with the rod of his mouth; and with the breath of his lips he will kill the wicked. ^4
+**4** but he will judge the poor with righteousness, and decide with equity for the humble of the earth. He will strike the earth with the rod of his mouth; and with the breath of his lips he will kill the wicked. ([[Matthew 1 - WMB]]; [[Acts 13 - WMB]]; [[Romans 1 - WMB]]) ^4
 
-**5** Righteousness will be the belt around his waist, and faithfulness the belt around his waist. ^5
+**5** Righteousness will be the belt around his waist, and faithfulness the belt around his waist. ([[Matthew 1 - WMB]]; [[Acts 13 - WMB]]; [[Romans 1 - WMB]]) ^5
 
 **6** The wolf will live with the lamb, and the leopard will lie down with the young goat, the calf, the young lion, and the fattened calf together; and a little child will lead them. ^6
 

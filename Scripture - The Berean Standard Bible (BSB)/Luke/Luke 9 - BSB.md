@@ -121,7 +121,7 @@ version: BSB
 
 **57** As they were walking along the road, someone said to Jesus, “I will follow You wherever You go.” ^57
 
-**58** Jesus replied, “Foxes have dens and birds of the air have nests, but the Son of Man has no place to lay His head.” ^58
+**58** Jesus replied, “Foxes have dens and birds of the air have nests, but the Son of Man has no place to lay His head.” ([[Mark 6 - BSB]]; [[Luke 9 - BSB]]; [[John 1 - BSB]]; [[John 7 - BSB]]) ^58
 
 **59** Then He said to another man, “Follow Me.” The man replied, “Lord, first let me go and bury my father.” ^59
 

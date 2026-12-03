@@ -33,13 +33,13 @@ version: KJV
 
 **13** For he of whom these things are spoken pertaineth to another tribe, of which no man gave attendance at the altar. ^13
 
-**14** For it is evident that our Lord sprang out of Juda; of which tribe Moses spake nothing concerning priesthood. ^14
+**14** For it is evident that our Lord sprang out of Juda; of which tribe Moses spake nothing concerning priesthood. ([[Genesis 49 - KJV]]) ^14
 
-**15** And it is yet far more evident: for that after the similitude of Melchisedec there ariseth another priest, ^15
+**15** And it is yet far more evident: for that after the similitude of Melchisedec there ariseth another priest, ([[Psalms 110 - KJV]]) ^15
 
-**16** Who is made, not after the law of a carnal commandment, but after the power of an endless life. ^16
+**16** Who is made, not after the law of a carnal commandment, but after the power of an endless life. ([[Psalms 110 - KJV]]) ^16
 
-**17** For he testifieth, Thou art a priest for ever after the order of Melchisedec. ^17
+**17** For he testifieth, Thou art a priest for ever after the order of Melchisedec. ([[Psalms 110 - KJV]]) ^17
 
 **18** For there is verily a disannulling of the commandment going before for the weakness and unprofitableness thereof. ^18
 

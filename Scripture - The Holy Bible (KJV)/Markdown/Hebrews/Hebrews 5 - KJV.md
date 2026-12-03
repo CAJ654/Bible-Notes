@@ -15,9 +15,9 @@ version: KJV
 
 **4** And no man taketh this honour unto himself, but he that is called of God, as was Aaron. ^4
 
-**5** So also Christ glorified not himself to be made an high priest; but he that said unto him, Thou art my Son, to day have I begotten thee. ^5
+**5** So also Christ glorified not himself to be made an high priest; but he that said unto him, Thou art my Son, to day have I begotten thee. ([[Psalms 110 - KJV]]) ^5
 
-**6** As he saith also in another place, Thou art a priest for ever after the order of Melchisedec. ^6
+**6** As he saith also in another place, Thou art a priest for ever after the order of Melchisedec. ([[Psalms 110 - KJV]]) ^6
 
 **7** Who in the days of his flesh, when he had offered up prayers and supplications with strong crying and tears unto him that was able to save him from death, and was heard in that he feared; ^7
 

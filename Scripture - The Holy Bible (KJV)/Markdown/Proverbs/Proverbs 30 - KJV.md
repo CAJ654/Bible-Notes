@@ -13,7 +13,7 @@ version: KJV
 
 **3** I neither learned wisdom, nor have the knowledge of the holy. ^3
 
-**4** Who hath ascended up into heaven, or descended? who hath gathered the wind in his fists? who hath bound the waters in a garment? who hath established all the ends of the earth? what is his name, and what is his son's name, if thou canst tell? ^4
+**4** Who hath ascended up into heaven, or descended? who hath gathered the wind in his fists? who hath bound the waters in a garment? who hath established all the ends of the earth? what is his name, and what is his son's name, if thou canst tell? ([[Matthew 3 - KJV]]; [[Luke 1 - KJV]]) ^4
 
 **5** Every word of God is pure: he is a shield unto them that put their trust in him. ^5
 

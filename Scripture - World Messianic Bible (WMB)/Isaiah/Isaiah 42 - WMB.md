@@ -9,9 +9,9 @@ version: WMB
 
 **1** “Behold, my servant, whom I uphold, my chosen, in whom my soul delights: I have put my Spirit on him. He will bring justice to the nations. ^1
 
-**2** He will not shout, nor raise his voice, nor cause it to be heard in the street. ^2
+**2** He will not shout, nor raise his voice, nor cause it to be heard in the street. ([[Matthew 12 - WMB]]) ^2
 
-**3** He won’t break a bruised reed. He won’t quench a dimly burning wick. He will faithfully bring justice. ^3
+**3** He won’t break a bruised reed. He won’t quench a dimly burning wick. He will faithfully bring justice. ([[Matthew 12 - WMB]]; [[Hebrews 4 - WMB]]) ^3
 
 **4** He will not fail nor be discouraged, until he has set justice in the earth, and the islands wait for his law.” ^4
 
@@ -41,7 +41,7 @@ version: WMB
 
 **17** “Those who trust in engraved images, who tell molten images, ‘You are our gods,’ will be turned back. They will be utterly disappointed. ^17
 
-**18** “Hear, you deaf, and look, you blind, that you may see. ^18
+**18** “Hear, you deaf, and look, you blind, that you may see. ([[Matthew 11 - WMB]]; [[Matthew (Mattityahu)]]; [[Luke]]; [[Mark]]; [[John (Yochanan)]]) ^18
 
 **19** Who is blind, but my servant? Or who is as deaf as my messenger whom I send? Who is as blind as he who is at peace, and as blind as the LORD’s servant? ^19
 

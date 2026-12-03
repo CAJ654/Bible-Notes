@@ -21,7 +21,7 @@ version: WEBU
 
 **7** Little children, let no one lead you astray. He who does righteousness is righteous, even as he is righteous. ^7
 
-**8** He who sins is of the devil, for the devil has been sinning from the beginning. To this end the Son of God was revealed: that he might destroy the works of the devil. ^8
+**8** He who sins is of the devil, for the devil has been sinning from the beginning. To this end the Son of God was revealed: that he might destroy the works of the devil. ([[Genesis 3 - WEBU]]) ^8
 
 **9** Whoever is born of God doesn’t commit sin, because his seed remains in him, and he can’t sin, because he is born of God. ^9
 

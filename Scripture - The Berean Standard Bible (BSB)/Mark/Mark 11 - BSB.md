@@ -7,27 +7,27 @@ version: BSB
 
 ← [[Mark 10 - BSB]] | [[Mark 12 - BSB]] →
 
-**1** As they approached Jerusalem and came to Bethphage and Bethany at the Mount of Olives, Jesus sent out two of His disciples ^1
+**1** As they approached Jerusalem and came to Bethphage and Bethany at the Mount of Olives, Jesus sent out two of His disciples ([[Zechariah 9 - BSB]]) ^1
 
-**2** and said to them, “Go into the village ahead of you, and as soon as you enter it, you will find a colt tied there, on which no one has ever sat. Untie it and bring it here. ^2
+**2** and said to them, “Go into the village ahead of you, and as soon as you enter it, you will find a colt tied there, on which no one has ever sat. Untie it and bring it here. ([[Zechariah 9 - BSB]]) ^2
 
-**3** If anyone asks, ‘Why are you doing this?’ tell him, ‘The Lord needs it and will return it shortly.’” ^3
+**3** If anyone asks, ‘Why are you doing this?’ tell him, ‘The Lord needs it and will return it shortly.’” ([[Zechariah 9 - BSB]]) ^3
 
-**4** So they went and found the colt outside in the street, tied at a doorway. They untied it, ^4
+**4** So they went and found the colt outside in the street, tied at a doorway. They untied it, ([[Zechariah 9 - BSB]]) ^4
 
-**5** and some who were standing there asked, “Why are you untying the colt?” ^5
+**5** and some who were standing there asked, “Why are you untying the colt?” ([[Zechariah 9 - BSB]]) ^5
 
-**6** The disciples answered as Jesus had instructed them, and the people gave them permission. ^6
+**6** The disciples answered as Jesus had instructed them, and the people gave them permission. ([[Zechariah 9 - BSB]]) ^6
 
-**7** Then they led the colt to Jesus and threw their cloaks over it, and He sat on it. ^7
+**7** Then they led the colt to Jesus and threw their cloaks over it, and He sat on it. ([[Zechariah 9 - BSB]]) ^7
 
-**8** Many in the crowd spread their cloaks on the road, while others spread branches they had cut from the fields. ^8
+**8** Many in the crowd spread their cloaks on the road, while others spread branches they had cut from the fields. ([[Zechariah 9 - BSB]]) ^8
 
-**9** The ones who went ahead and those who followed were shouting: “Hosanna!” “Blessed is He who comes in the name of the Lord!” ^9
+**9** The ones who went ahead and those who followed were shouting: “Hosanna!” “Blessed is He who comes in the name of the Lord!” ([[Zechariah 9 - BSB]]) ^9
 
-**10** “Blessed is the coming kingdom of our father David!” “Hosanna in the highest!” ^10
+**10** “Blessed is the coming kingdom of our father David!” “Hosanna in the highest!” ([[Zechariah 9 - BSB]]) ^10
 
-**11** Then Jesus entered Jerusalem and went into the temple courts. He looked around at everything, but since it was already late, He went out to Bethany with the Twelve. ^11
+**11** Then Jesus entered Jerusalem and went into the temple courts. He looked around at everything, but since it was already late, He went out to Bethany with the Twelve. ([[Zechariah 9 - BSB]]) ^11
 
 **12** The next day, when they had left Bethany, Jesus was hungry. ^12
 

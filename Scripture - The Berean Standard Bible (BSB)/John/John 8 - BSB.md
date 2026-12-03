@@ -121,7 +121,7 @@ version: BSB
 
 **57** Then the Jews said to Him, “You are not yet fifty years old, and You have seen Abraham?” ^57
 
-**58** “Truly, truly, I tell you,” Jesus declared, “before Abraham was born, I am!” ^58
+**58** “Truly, truly, I tell you,” Jesus declared, “before Abraham was born, I am!” ([[Micah 5 - BSB]]) ^58
 
 **59** At this, they picked up stones to throw at Him. But Jesus was hidden and went out of the temple area. ^59
 

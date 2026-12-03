@@ -121,7 +121,7 @@ version: WEBU
 
 **57** As they went on the way, a certain man said to him, “I want to follow you wherever you go, Lord.” ^57
 
-**58** Jesus said to him, “The foxes have holes and the birds of the sky have nests, but the Son of Man has no place to lay his head.” ^58
+**58** Jesus said to him, “The foxes have holes and the birds of the sky have nests, but the Son of Man has no place to lay his head.” ([[Mark 6 - WEBU]]; [[Luke 9 - WEBU]]; [[John 1 - WEBU]]; [[John 7 - WEBU]]) ^58
 
 **59** He said to another, “Follow me!” But he said, “Lord, allow me first to go and bury my father.” ^59
 

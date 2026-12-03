@@ -7,7 +7,7 @@ version: WMB
 
 ← [[Isaiah 8 - WMB]] | [[Isaiah 10 - WMB]] →
 
-**1** But there shall be no more gloom for her who was in anguish. In the former time, he brought into contempt the land of Zebulun and the land of Naphtali; but in the latter time he has made it glorious, by the way of the sea, beyond the Jordan, Galilee of the nations. ^1
+**1** But there shall be no more gloom for her who was in anguish. In the former time, he brought into contempt the land of Zebulun and the land of Naphtali; but in the latter time he has made it glorious, by the way of the sea, beyond the Jordan, Galilee of the nations. ([[Matthew 4 - WMB]]) ^1
 
 **2** The people who walked in darkness have seen a great light. The light has shined on those who lived in the land of the shadow of death. ^2
 
@@ -17,9 +17,9 @@ version: WMB
 
 **5** For all the armor of the armed man in the noisy battle, and the garments rolled in blood, will be for burning, fuel for the fire. ^5
 
-**6** For a child is born to us. A son is given to us; and the government will be on his shoulders. His name will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace. ^6
+**6** For a child is born to us. A son is given to us; and the government will be on his shoulders. His name will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace. ([[Matthew 1 - WMB]]; [[Acts 13 - WMB]]; [[Romans 1 - WMB]]) ^6
 
-**7** Of the increase of his government and of peace there shall be no end, on David’s throne, and on his kingdom, to establish it, and to uphold it with justice and with righteousness from that time on, even forever. The zeal of the LORD of Hosts will perform this. ^7
+**7** Of the increase of his government and of peace there shall be no end, on David’s throne, and on his kingdom, to establish it, and to uphold it with justice and with righteousness from that time on, even forever. The zeal of the LORD of Hosts will perform this. ([[Matthew 1 - WMB]]; [[Acts 13 - WMB]]; [[Romans 1 - WMB]]) ^7
 
 **8** The Lord sent a word into Jacob, and it falls on Israel. ^8
 

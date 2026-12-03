@@ -35,6 +35,6 @@ version: WMB
 
 **14** Having then a great high priest who has passed through the heavens, Yeshua, the Son of God, let’s hold tightly to our confession. ^14
 
-**15** For we don’t have a high priest who can’t be touched with the feeling of our infirmities, but one who has been in all points tempted like we are, yet without sin. ^15
+**15** For we don’t have a high priest who can’t be touched with the feeling of our infirmities, but one who has been in all points tempted like we are, yet without sin. ([[Isaiah 40 - WMB]]; [[Isaiah 42 - WMB]]) ^15
 
 **16** Let’s therefore draw near with boldness to the throne of grace, that we may receive mercy and may find grace for help in time of need. ^16

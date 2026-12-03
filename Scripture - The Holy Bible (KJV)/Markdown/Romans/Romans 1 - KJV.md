@@ -11,7 +11,7 @@ version: KJV
 
 **2** (Which he had promised afore by his prophets in the holy scriptures,) ^2
 
-**3** Concerning his Son Jesus Christ our Lord, which was made of the seed of David according to the flesh; ^3
+**3** Concerning his Son Jesus Christ our Lord, which was made of the seed of David according to the flesh; ([[2 Samuel 7 - KJV]]; [[Isaiah 9 - KJV]]; [[Isaiah 11 - KJV]]; [[Jeremiah 23 - KJV]]) ^3
 
 **4** And declared to be the Son of God with power, according to the spirit of holiness, by the resurrection from the dead: ^4
 

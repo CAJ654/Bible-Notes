@@ -7,7 +7,7 @@ version: WEBU
 
 ← [[Malachi 2 - WEBU]] | [[Malachi 4 - WEBU]] →
 
-**1** “Behold, I send my messenger, and he will prepare the way before me! The Lord, whom you seek, will suddenly come to his temple. Behold, the messenger of the covenant, whom you desire, is coming!” says the LORD of Armies. ^1
+**1** “Behold, I send my messenger, and he will prepare the way before me! The Lord, whom you seek, will suddenly come to his temple. Behold, the messenger of the covenant, whom you desire, is coming!” says the LORD of Armies. ([[Matthew 3 - WEBU]]; [[Matthew 21 - WEBU]]; [[Matthew 22 - WEBU]]; [[Matthew 23 - WEBU]]; [[Matthew 24 - WEBU]]; [[Luke 1 - WEBU]]; [[Luke 2 - WEBU]]; [[Luke 3 - WEBU]]) ^1
 
 **2** “But who can endure the day of his coming? And who will stand when he appears? For he is like a refiner’s fire, and like launderers’ soap; ^2
 

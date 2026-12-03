@@ -29,23 +29,23 @@ version: WMB
 
 **11** He said to them, “What man is there among you who has one sheep, and if this one falls into a pit on the Sabbath day, won’t he grab on to it and lift it out? ^11
 
-**12** Of how much more value then is a man than a sheep! Therefore it is lawful to do good on the Sabbath day.” ^12
+**12** Of how much more value then is a man than a sheep! Therefore it is lawful to do good on the Sabbath day.”  ^12
 
 **13** Then he told the man, “Stretch out your hand.” He stretched it out; and it was restored whole, just like the other. ^13
 
 **14** But the Pharisees went out and conspired against him, how they might destroy him. ^14
 
-**15** Yeshua, perceiving that, withdrew from there. Great multitudes followed him; and he healed them all, ^15
+**15** Yeshua, perceiving that, withdrew from there. Great multitudes followed him; and he healed them all, ([[Isaiah 40 - WMB]]; [[Isaiah 42 - WMB]]) ^15
 
-**16** and commanded them that they should not make him known, ^16
+**16** and commanded them that they should not make him known, ([[Isaiah 42 - WMB]])  ^16
 
 **17** that it might be fulfilled which was spoken through Isaiah the prophet, saying, ^17
 
 **18** “Behold, my servant whom I have chosen, my beloved in whom my soul is well pleased. I will put my Spirit on him. He will proclaim justice to the nations. ^18
 
-**19** He will not strive, nor shout, neither will anyone hear his voice in the streets. ^19
+**19** He will not strive, nor shout, neither will anyone hear his voice in the streets. ([[Isaiah 42 - WMB]]) ^19
 
-**20** He won’t break a bruised reed. He won’t quench a smoking flax, until he leads justice to victory. ^20
+**20** He won’t break a bruised reed. He won’t quench a smoking flax, until he leads justice to victory. ([[Isaiah 40 - WMB]]; [[Isaiah 42 - WMB]]) ^20
 
 **21** In his name, the nations will hope.” ^21
 

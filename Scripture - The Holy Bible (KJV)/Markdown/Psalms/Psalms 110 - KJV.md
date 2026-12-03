@@ -13,7 +13,7 @@ version: KJV
 
 **3** Thy people shall be willing in the day of thy power, in the beauties of holiness from the womb of the morning: thou hast the dew of thy youth. ^3
 
-**4** The LORD hath sworn, and will not repent, Thou art a priest for ever after the order of Melchizedek. ^4
+**4** The LORD hath sworn, and will not repent, Thou art a priest for ever after the order of Melchizedek. ([[Hebrews 5 - KJV]]; [[Hebrews 6 - KJV]]; [[Hebrews 7 - KJV]]) ^4
 
 **5** The Lord at thy right hand shall strike through kings in the day of his wrath. ^5
 

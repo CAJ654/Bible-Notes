@@ -17,9 +17,9 @@ version: BSB
 
 **5** So Judas threw the silver into the temple and left. Then he went away and hanged himself. ^5
 
-**6** The chief priests picked up the pieces of silver and said, “It is unlawful to put this into the treasury, since it is blood money.” ^6
+**6** The chief priests picked up the pieces of silver and said, “It is unlawful to put this into the treasury, since it is blood money.” ([[Zechariah 11 - BSB]]) ^6
 
-**7** After conferring together, they used the money to buy the potter’s field as a burial place for foreigners. ^7
+**7** After conferring together, they used the money to buy the potter’s field as a burial place for foreigners. ([[Zechariah 11 - BSB]]) ^7
 
 **8** That is why it has been called the Field of Blood to this day. ^8
 
@@ -65,9 +65,9 @@ version: BSB
 
 **29** And they twisted together a crown of thorns and set it on His head. They put a staff in His right hand, knelt down before Him, and mocked Him, saying, “Hail, King of the Jews!” ^29
 
-**30** Then they spit on Him and took the staff and struck Him on the head repeatedly. ^30
+**30** Then they spit on Him and took the staff and struck Him on the head repeatedly. ([[Micah 5 - BSB]]; [[Isaiah 50 - BSB]]) ^30
 
-**31** After they had mocked Him, they removed the robe and put His own clothes back on Him. Then they led Him away to crucify Him. ^31
+**31** After they had mocked Him, they removed the robe and put His own clothes back on Him. Then they led Him away to crucify Him. ([[Psalm 22 - BSB]]) ^31
 
 **32** Along the way they found a man from Cyrene, named Simon, and they forced him to carry the cross of Jesus. ^32
 
@@ -83,17 +83,17 @@ version: BSB
 
 **38** Two robbers were crucified with Him, one on His right and the other on His left. ^38
 
-**39** And those who passed by heaped abuse on Him, shaking their heads ^39
+**39** And those who passed by heaped abuse on Him, shaking their heads ([[Psalm 22 - BSB]]) ^39
 
-**40** and saying, “You who are going to destroy the temple and rebuild it in three days, save Yourself! If You are the Son of God, come down from the cross!” ^40
+**40** and saying, “You who are going to destroy the temple and rebuild it in three days, save Yourself! If You are the Son of God, come down from the cross!” ([[Psalm 22 - BSB]]) ^40
 
-**41** In the same way, the chief priests, scribes, and elders mocked Him, saying, ^41
+**41** In the same way, the chief priests, scribes, and elders mocked Him, saying, ([[Psalm 22 - BSB]]) ^41
 
-**42** “He saved others, but He cannot save Himself. He is the King of Israel! Let Him come down now from the cross, and we will believe in Him. ^42
+**42** “He saved others, but He cannot save Himself. He is the King of Israel! Let Him come down now from the cross, and we will believe in Him. ([[Psalm 22 - BSB]]) ^42
 
-**43** He trusts in God. Let God deliver Him now if He wants Him. For He said, ‘I am the Son of God.’” ^43
+**43** He trusts in God. Let God deliver Him now if He wants Him. For He said, ‘I am the Son of God.’” ([[Psalm 22 - BSB]]) ^43
 
-**44** In the same way, even the robbers who were crucified with Him berated Him. ^44
+**44** In the same way, even the robbers who were crucified with Him berated Him. ([[Psalm 22 - BSB]]) ^44
 
 **45** From the sixth hour until the ninth hour darkness came over all the land. ^45
 

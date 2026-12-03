@@ -33,7 +33,7 @@ version: KJV
 
 **13** And he said, Hear ye now, O house of David; Is it a small thing for you to weary men, but will ye weary my God also? ^13
 
-**14** Therefore the Lord himself shall give you a sign; Behold, a virgin shall conceive, and bear a son, and shall call his name Immanuel. ^14
+**14** Therefore the Lord himself shall give you a sign; Behold, a virgin shall conceive, and bear a son, and shall call his name Immanuel. ([[Matthew 1 - KJV]]; [[Matthew 2 - KJV]]; [[Luke 1 - KJV]]) ^14
 
 **15** Butter and honey shall he eat, that he may know to refuse the evil, and choose the good. ^15
 

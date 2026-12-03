@@ -41,9 +41,9 @@ version: BSB
 
 **17** the scroll of the prophet Isaiah was handed to Him. Unrolling it, He found the place where it was written: ^17
 
-**18** “The Spirit of the Lord is on Me, because He has anointed Me to preach good news to the poor. He has sent Me to proclaim liberty to the captives and recovery of sight to the blind, to release the oppressed, ^18
+**18** “The Spirit of the Lord is on Me, because He has anointed Me to preach good news to the poor. He has sent Me to proclaim liberty to the captives and recovery of sight to the blind, to release the oppressed, ([[Isaiah 61 - BSB]]) ^18
 
-**19** to proclaim the year of the Lord’s favor.” ^19
+**19** to proclaim the year of the Lord’s favor.” ([[Isaiah 61 - BSB]]) ^19
 
 **20** Then He rolled up the scroll, returned it to the attendant, and sat down. The eyes of everyone in the synagogue were fixed on Him, ^20
 

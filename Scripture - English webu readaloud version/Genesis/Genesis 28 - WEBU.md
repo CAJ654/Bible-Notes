@@ -33,7 +33,7 @@ version: WEBU
 
 **13** Behold, the LORD stood above it, and said, “I am the LORD, the God of Abraham your father, and the God of Isaac. I will give the land you lie on to you and to your offspring. ^13
 
-**14** Your offspring will be as the dust of the earth, and you will spread abroad to the west, and to the east, and to the north, and to the south. In you and in your offspring, all the families of the earth will be blessed. ^14
+**14** Your offspring will be as the dust of the earth, and you will spread abroad to the west, and to the east, and to the north, and to the south. In you and in your offspring, all the families of the earth will be blessed. ([[Matthew 1 - WEBU]]; [[Luke 3 - WEBU]]; [[Revelation 22 - WEBU]]) ^14
 
 **15** Behold, I am with you, and will keep you, wherever you go, and will bring you again into this land. For I will not leave you until I have done that which I have spoken of to you.” ^15
 

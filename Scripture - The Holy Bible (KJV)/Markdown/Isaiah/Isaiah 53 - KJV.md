@@ -9,9 +9,9 @@ version: KJV
 
 **1** Who hath believed our report? and to whom is the arm of the LORD revealed? ^1
 
-**2** For he shall grow up before him as a tender plant, and as a root out of a dry ground: he hath no form nor comeliness; and when we shall see him, there is no beauty that we should desire him. ^2
+**2** For he shall grow up before him as a tender plant, and as a root out of a dry ground: he hath no form nor comeliness; and when we shall see him, there is no beauty that we should desire him. ([[Mark 6 - KJV]]; [[Luke 9 - KJV]]; [[John 1 - KJV]]; [[John 7 - KJV]]) ^2
 
-**3** He is despised and rejected of men; a man of sorrows, and acquainted with grief: and we hid as it were our faces from him; he was despised, and we esteemed him not. ^3
+**3** He is despised and rejected of men; a man of sorrows, and acquainted with grief: and we hid as it were our faces from him; he was despised, and we esteemed him not. ([[Mark 6 - KJV]]; [[Luke 9 - KJV]]; [[John 1 - KJV]]; [[John 7 - KJV]]) ^3
 
 **4** Surely he hath borne our griefs, and carried our sorrows: yet we did esteem him stricken, smitten of God, and afflicted. ^4
 
@@ -23,12 +23,12 @@ version: KJV
 
 **8** He was taken from prison and from judgment: and who shall declare his generation? for he was cut off out of the land of the living: for the transgression of my people was he stricken. ^8
 
-**9** And he made his grave with the wicked, and with the rich in his death; because he had done no violence, neither was any deceit in his mouth. ^9
+**9** And he made his grave with the wicked, and with the rich in his death; because he had done no violence, neither was any deceit in his mouth. ([[1 Peter 2 - KJV]]) ^9
 
 **10** Yet it pleased the LORD to bruise him; he hath put him to grief: when thou shalt make his soul an offering for sin, he shall see his seed, he shall prolong his days, and the pleasure of the LORD shall prosper in his hand. ^10
 
-**11** He shall see of the travail of his soul, and shall be satisfied: by his knowledge shall my righteous servant justify many; for he shall bear their iniquities. ^11
+**11** He shall see of the travail of his soul, and shall be satisfied: by his knowledge shall my righteous servant justify many; for he shall bear their iniquities. ([[Romans 15 - KJV]]) ^11
 
-**12** Therefore will I divide him a portion with the great, and he shall divide the spoil with the strong; because he hath poured out his soul unto death: and he was numbered with the transgressors; and he bare the sin of many, and made intercession for the transgressors. ^12
+**12** Therefore will I divide him a portion with the great, and he shall divide the spoil with the strong; because he hath poured out his soul unto death: and he was numbered with the transgressors; and he bare the sin of many, and made intercession for the transgressors. ([[Romans 15 - KJV]]) ^12
 
 ← [[Isaiah 52 - KJV]] | [[Isaiah 54 - KJV]] →

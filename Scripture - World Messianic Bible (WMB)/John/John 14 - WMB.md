@@ -7,6 +7,8 @@ version: WMB
 
 ← [[John 13 - WMB]] | [[John 15 - WMB]] →
 
+([[Micah 5 - WMB]])
+
 **1** “Don’t let your heart be troubled. Believe in God. Believe also in me. ^1
 
 **2** In my Father’s house are many homes. If it weren’t so, I would have told you. I am going to prepare a place for you. ^2

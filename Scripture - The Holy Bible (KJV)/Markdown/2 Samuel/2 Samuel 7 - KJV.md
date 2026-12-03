@@ -29,7 +29,7 @@ version: KJV
 
 **11** And as since the time that I commanded judges to be over my people Israel, and have caused thee to rest from all thine enemies. Also the LORD telleth thee that he will make thee an house. ^11
 
-**12** And when thy days be fulfilled, and thou shalt sleep with thy fathers, I will set up thy seed after thee, which shall proceed out of thy bowels, and I will establish his kingdom. ^12
+**12** And when thy days be fulfilled, and thou shalt sleep with thy fathers, I will set up thy seed after thee, which shall proceed out of thy bowels, and I will establish his kingdom. ([[Matthew 1 - KJV]]; [[Acts 13 - KJV]]; [[Romans 1 - KJV]]) ^12
 
 **13** He shall build an house for my name, and I will stablish the throne of his kingdom for ever. ^13
 

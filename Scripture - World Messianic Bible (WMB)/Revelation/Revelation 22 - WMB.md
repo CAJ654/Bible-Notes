@@ -37,7 +37,7 @@ version: WMB
 
 **15** Outside are the dogs, the sorcerers, the sexually immoral, the murderers, the idolaters, and everyone who loves and practices falsehood. ^15
 
-**16** I, Yeshua, have sent my angel to testify these things to you for the assemblies. I am the root and the offspring of David, the Bright and Morning Star.” ^16
+**16** I, Yeshua, have sent my angel to testify these things to you for the assemblies. I am the root and the offspring of David, the Bright and Morning Star.” ([[Genesis 28 - WMB]]; [[Numbers 24 - WMB]]) ^16
 
 **17** The Spirit and the bride say, “Come!” He who hears, let him say, “Come!” He who is thirsty, let him come. He who desires, let him take the water of life freely. ^17
 

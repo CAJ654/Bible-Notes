@@ -15,7 +15,7 @@ version: WEBU
 
 **4** I will set up shepherds over them who will feed them. They will no longer be afraid or dismayed, neither will any be lacking,” says the LORD. ^4
 
-**5** “Behold, the days come,” says the LORD, “that I will raise to David a righteous Branch; and he will reign as king and deal wisely, and will execute justice and righteousness in the land. ^5
+**5** “Behold, the days come,” says the LORD, “that I will raise to David a righteous Branch; and he will reign as king and deal wisely, and will execute justice and righteousness in the land. ([[Matthew 1 - WEBU]]; [[Acts 13 - WEBU]]; [[Romans 1 - WEBU]]) ^5
 
 **6** In his days Judah will be saved, and Israel will dwell safely. This is his name by which he will be called: The LORD our righteousness. ^6
 

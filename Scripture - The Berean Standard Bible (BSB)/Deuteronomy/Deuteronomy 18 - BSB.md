@@ -35,13 +35,13 @@ version: BSB
 
 **14** Though these nations, which you will dispossess, listen to conjurers and diviners, the LORD your God has not permitted you to do so. ^14
 
-**15** The LORD your God will raise up for you a prophet like me from among your brothers. You must listen to him. ^15
+**15** The LORD your God will raise up for you a prophet like me from among your brothers. You must listen to him. ([[Acts 3 - BSB]]) ^15
 
 **16** This is what you asked of the LORD your God at Horeb on the day of the assembly, when you said, “Let us not hear the voice of the LORD our God or see this great fire anymore, so that we will not die!” ^16
 
 **17** Then the LORD said to me, “They have spoken well. ^17
 
-**18** I will raise up for them a prophet like you from among their brothers. I will put My words in his mouth, and he will tell them everything I command him. ^18
+**18** I will raise up for them a prophet like you from among their brothers. I will put My words in his mouth, and he will tell them everything I command him. ([[Acts 3 - BSB]]) ^18
 
 **19** And I will hold accountable anyone who does not listen to My words that the prophet speaks in My name. ^19
 

@@ -11,7 +11,7 @@ version: KJV
 
 **2** And when the sabbath day was come, he began to teach in the synagogue: and many hearing him were astonished, saying, From whence hath this man these things? and what wisdom is this which is given unto him, that even such mighty works are wrought by his hands? ^2
 
-**3** Is not this the carpenter, the son of Mary, the brother of James, and Joses, and of Juda, and Simon? and are not his sisters here with us? And they were offended at him. ^3
+**3** Is not this the carpenter, the son of Mary, the brother of James, and Joses, and of Juda, and Simon? and are not his sisters here with us? And they were offended at him. ([[Isaiah 53 - KJV]]; [[Isaiah 63 - KJV]]; [[Psalms 69 - KJV]]) ^3
 
 **4** But Jesus said unto them, A prophet is not without honour, but in his own country, and among his own kin, and in his own house. ^4
 

@@ -39,11 +39,11 @@ version: BSB
 
 **16** the prophecy of one who hears the words of God, who has knowledge from the Most High, who sees a vision from the Almighty, who bows down with eyes wide open: ^16
 
-**17** I see him, but not now; I behold him, but not near. A star will come forth from Jacob, and a scepter will arise from Israel. He will crush the skulls of Moab and strike down all the sons of Sheth. ^17
+**17** I see him, but not now; I behold him, but not near. A star will come forth from Jacob, and a scepter will arise from Israel. He will crush the skulls of Moab and strike down all the sons of Sheth. ([[Matthew 1 - BSB]]; [[Luke 3 - BSB]]; [[Revelation 22 - BSB]]) ^17
 
 **18** Edom will become a possession, as will Seir, his enemy; but Israel will perform with valor. ^18
 
-**19** A ruler will come from Jacob and destroy the survivors of the city.” ^19
+**19** A ruler will come from Jacob and destroy the survivors of the city.” ([[Matthew 1 - BSB]]; [[Luke 3 - BSB]]; [[Revelation 22 - BSB]]) ^19
 
 **20** Then Balaam saw Amalek and lifted up an oracle, saying: “Amalek was first among the nations, but his end is destruction.” ^20
 

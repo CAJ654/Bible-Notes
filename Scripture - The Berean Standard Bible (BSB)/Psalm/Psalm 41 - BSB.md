@@ -23,7 +23,7 @@ version: BSB
 
 **8** “A vile disease has been poured into him; he will never get up from where he lies!” ^8
 
-**9** Even my close friend whom I trusted, the one who shared my bread, has lifted up his heel against me. ^9
+**9** Even my close friend whom I trusted, the one who shared my bread, has lifted up his heel against me. ([[Matthew 26 - BSB]]; [[John 13 - BSB]]; [[Acts 1 - BSB]]) ^9
 
 **10** But You, O LORD, be gracious to me and raise me up, that I may repay them. ^10
 

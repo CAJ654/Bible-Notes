@@ -121,7 +121,7 @@ version: KJV
 
 **57** Then said the Jews unto him, Thou art not yet fifty years old, and hast thou seen Abraham? ^57
 
-**58** Jesus said unto them, Verily, verily, I say unto you, Before Abraham was, I am. ^58
+**58** Jesus said unto them, Verily, verily, I say unto you, Before Abraham was, I am. ([[Micah 5 - KJV]]) ^58
 
 **59** Then took they up stones to cast at him: but Jesus hid himself, and went out of the temple, going through the midst of them, and so passed by. ^59
 

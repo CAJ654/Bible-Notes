@@ -37,7 +37,7 @@ version: BSB
 
 **15** Brothers, let me put this in human terms. Even a human covenant, once it is ratified, cannot be canceled or amended. ^15
 
-**16** The promises were spoken to Abraham and to his seed. The Scripture does not say, “and to seeds,” meaning many, but “and to your seed,” meaning One, who is Christ. ^16
+**16** The promises were spoken to Abraham and to his seed. The Scripture does not say, “and to seeds,” meaning many, but “and to your seed,” meaning One, who is Christ. ([[Genesis 12 - BSB]]) ^16
 
 **17** What I mean is this: The law that came 430 years later does not revoke the covenant previously established by God, so as to nullify the promise. ^17
 

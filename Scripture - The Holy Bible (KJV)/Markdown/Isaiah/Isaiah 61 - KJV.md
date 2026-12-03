@@ -7,9 +7,9 @@ version: KJV
 
 ← [[Isaiah 60 - KJV]] | [[Isaiah 62 - KJV]] →
 
-**1** The Spirit of the Lord GOD is upon me; because the LORD hath anointed me to preach good tidings unto the meek; he hath sent me to bind up the brokenhearted, to proclaim liberty to the captives, and the opening of the prison to them that are bound; ^1
+**1** The Spirit of the Lord GOD is upon me; because the LORD hath anointed me to preach good tidings unto the meek; he hath sent me to bind up the brokenhearted, to proclaim liberty to the captives, and the opening of the prison to them that are bound; ([[Matthew 3 - KJV]]; [[Luke 4 - KJV]]; [[John 3 - KJV]]; [[Acts 10 - KJV]]) ^1
 
-**2** To proclaim the acceptable year of the LORD, and the day of vengeance of our God; to comfort all that mourn; ^2
+**2** To proclaim the acceptable year of the LORD, and the day of vengeance of our God; to comfort all that mourn; ([[Luke 4 - KJV]]) ^2
 
 **3** To appoint unto them that mourn in Zion, to give unto them beauty for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness; that they might be called trees of righteousness, the planting of the LORD, that he might be glorified. ^3
 

@@ -11,9 +11,9 @@ version: KJV
 
 **2** Grace be to you, and peace, from God our Father, and from the Lord Jesus Christ. ^2
 
-**3** Blessed be the God and Father of our Lord Jesus Christ, who hath blessed us with all spiritual blessings in heavenly places in Christ: ^3
+**3** Blessed be the God and Father of our Lord Jesus Christ, who hath blessed us with all spiritual blessings in heavenly places in Christ: ([[Micah 5 - KJV]]) ^3
 
-**4** According as he hath chosen us in him before the foundation of the world, that we should be holy and without blame before him in love: ^4
+**4** According as he hath chosen us in him before the foundation of the world, that we should be holy and without blame before him in love: ([[Micah 5 - KJV]]) ^4
 
 **5** Having predestinated us unto the adoption of children by Jesus Christ to himself, according to the good pleasure of his will, ^5
 

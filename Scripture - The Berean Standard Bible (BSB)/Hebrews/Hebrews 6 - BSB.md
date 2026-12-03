@@ -45,6 +45,6 @@ version: BSB
 
 **19** We have this hope as an anchor for the soul, firm and secure. It enters the inner sanctuary behind the curtain, ^19
 
-**20** where Jesus our forerunner has entered on our behalf. He has become a high priest forever in the order of Melchizedek. ^20
+**20** where Jesus our forerunner has entered on our behalf. He has become a high priest forever in the order of Melchizedek. ([[Psalm 110 - BSB]]) ^20
 
 ← [[Hebrews 5 - BSB]] | [[Hebrews 7 - BSB]] →

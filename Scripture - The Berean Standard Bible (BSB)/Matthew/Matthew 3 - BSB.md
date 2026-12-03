@@ -7,11 +7,11 @@ version: BSB
 
 ← [[Matthew 2 - BSB]] | [[Matthew 4 - BSB]] →
 
-**1** In those days John the Baptist came, preaching in the wilderness of Judea ^1
+**1** In those days John the Baptist came, preaching in the wilderness of Judea ([[Isaiah 40 - BSB]]; [[Malachi 3 - BSB]]; [[Isaiah 11 - BSB]]; [[Isaiah 61 - BSB]]; [[Psalm 45 - BSB]]) ^1
 
-**2** and saying, “Repent, for the kingdom of heaven is near.” ^2
+**2** and saying, “Repent, for the kingdom of heaven is near.” ([[Isaiah 40 - BSB]]; [[Malachi 3 - BSB]]; [[Isaiah 11 - BSB]]; [[Isaiah 61 - BSB]]; [[Psalm 45 - BSB]]) ^2
 
-**3** This is he who was spoken of through the prophet Isaiah: “A voice of one calling in the wilderness, ‘Prepare the way for the Lord, make straight paths for Him.’” ^3
+**3** This is he who was spoken of through the prophet Isaiah: “A voice of one calling in the wilderness, ‘Prepare the way for the Lord, make straight paths for Him.’” ([[Isaiah 40 - BSB]]; [[Malachi 3 - BSB]]; [[Isaiah 11 - BSB]]; [[Isaiah 61 - BSB]]; [[Psalm 45 - BSB]]) ^3
 
 **4** John wore a garment of camel’s hair, with a leather belt around his waist. His food was locusts and wild honey. ^4
 
@@ -37,8 +37,8 @@ version: BSB
 
 **15** “Let it be so now,” Jesus replied. “It is fitting for us to fulfill all righteousness in this way.” Then John permitted Him. ^15
 
-**16** As soon as Jesus was baptized, He went up out of the water. Suddenly the heavens were opened, and He saw the Spirit of God descending like a dove and resting on Him. ^16
+**16** As soon as Jesus was baptized, He went up out of the water. Suddenly the heavens were opened, and He saw the Spirit of God descending like a dove and resting on Him. ([[Isaiah 11 - BSB]]; [[Isaiah 61 - BSB]]; [[Psalm 45 - BSB]]) ^16
 
-**17** And a voice from heaven said, “This is My beloved Son, in whom I am well pleased!” ^17
+**17** And a voice from heaven said, “This is My beloved Son, in whom I am well pleased!” ([[Psalm 2 - BSB]]; [[Proverbs 30 - BSB]]) ^17
 
 ← [[Matthew 2 - BSB]] | [[Matthew 4 - BSB]] →

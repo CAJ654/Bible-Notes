@@ -49,9 +49,9 @@ version: KJV
 
 **21** And afterward they desired a king: and God gave unto them Saul the son of Cis, a man of the tribe of Benjamin, by the space of forty years. ^21
 
-**22** And when he had removed him, he raised up unto them David to be their king; to whom also he gave testimony, and said, I have found David the son of Jesse, a man after mine own heart, which shall fulfil all my will. ^22
+**22** And when he had removed him, he raised up unto them David to be their king; to whom also he gave testimony, and said, I have found David the son of Jesse, a man after mine own heart, which shall fulfil all my will. ([[2 Samuel 7 - KJV]]; [[Isaiah 9 - KJV]]; [[Isaiah 11 - KJV]]; [[Jeremiah 23 - KJV]]) ^22
 
-**23** Of this man's seed hath God according to his promise raised unto Israel a Saviour, Jesus: ^23
+**23** Of this man's seed hath God according to his promise raised unto Israel a Saviour, Jesus: ([[2 Samuel 7 - KJV]]; [[Isaiah 9 - KJV]]; [[Isaiah 11 - KJV]]; [[Jeremiah 23 - KJV]]) ^23
 
 **24** When John had first preached before his coming the baptism of repentance to all the people of Israel. ^24
 

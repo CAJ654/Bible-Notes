@@ -7,27 +7,27 @@ version: KJV
 
 ← [[Matthew 1 - KJV]] | [[Matthew 3 - KJV]] →
 
-**1** Now when Jesus was born in Bethlehem of Judaea in the days of Herod the king, behold, there came wise men from the east to Jerusalem, ^1
+**1** Now when Jesus was born in Bethlehem of Judaea in the days of Herod the king, behold, there came wise men from the east to Jerusalem, ([[Micah 5 - KJV]], [[Daniel 9 - KJV]]; [[Isaiah 7 - KJV]]; [[Psalms 72 - KJV]]) ^1
 
-**2** Saying, Where is he that is born King of the Jews? for we have seen his star in the east, and are come to worship him. ^2
+**2** Saying, Where is he that is born King of the Jews? for we have seen his star in the east, and are come to worship him. ([[Psalms 72 - KJV]]) ^2
 
-**3** When Herod the king had heard these things, he was troubled, and all Jerusalem with him. ^3
+**3** When Herod the king had heard these things, he was troubled, and all Jerusalem with him. ([[Psalms 72 - KJV]]) ^3
 
-**4** And when he had gathered all the chief priests and scribes of the people together, he demanded of them where Christ should be born. ^4
+**4** And when he had gathered all the chief priests and scribes of the people together, he demanded of them where Christ should be born. ([[Psalms 72 - KJV]]) ^4
 
-**5** And they said unto him, In Bethlehem of Judaea: for thus it is written by the prophet, ^5
+**5** And they said unto him, In Bethlehem of Judaea: for thus it is written by the prophet, ([[Psalms 72 - KJV]]) ^5
 
-**6** And thou Bethlehem, in the land of Juda, art not the least among the princes of Juda: for out of thee shall come a Governor, that shall rule my people Israel. ^6
+**6** And thou Bethlehem, in the land of Juda, art not the least among the princes of Juda: for out of thee shall come a Governor, that shall rule my people Israel. ([[Psalms 72 - KJV]]) ^6
 
-**7** Then Herod, when he had privily called the wise men, enquired of them diligently what time the star appeared. ^7
+**7** Then Herod, when he had privily called the wise men, enquired of them diligently what time the star appeared. ([[Psalms 72 - KJV]]) ^7
 
-**8** And he sent them to Bethlehem, and said, Go and search diligently for the young child; and when ye have found him, bring me word again, that I may come and worship him also. ^8
+**8** And he sent them to Bethlehem, and said, Go and search diligently for the young child; and when ye have found him, bring me word again, that I may come and worship him also. ([[Psalms 72 - KJV]]) ^8
 
-**9** When they had heard the king, they departed; and, lo, the star, which they saw in the east, went before them, till it came and stood over where the young child was. ^9
+**9** When they had heard the king, they departed; and, lo, the star, which they saw in the east, went before them, till it came and stood over where the young child was. ([[Psalms 72 - KJV]]) ^9
 
-**10** When they saw the star, they rejoiced with exceeding great joy. ^10
+**10** When they saw the star, they rejoiced with exceeding great joy. ([[Psalms 72 - KJV]]) ^10
 
-**11** And when they were come into the house, they saw the young child with Mary his mother, and fell down, and worshipped him: and when they had opened their treasures, they presented unto him gifts; gold, and frankincense, and myrrh. ^11
+**11** And when they were come into the house, they saw the young child with Mary his mother, and fell down, and worshipped him: and when they had opened their treasures, they presented unto him gifts; gold, and frankincense, and myrrh. ([[Psalms 72 - KJV]]) ^11
 
 **12** And being warned of God in a dream that they should not return to Herod, they departed into their own country another way. ^12
 
@@ -37,13 +37,13 @@ version: KJV
 
 **15** And was there until the death of Herod: that it might be fulfilled which was spoken of the Lord by the prophet, saying, Out of Egypt have I called my son. ^15
 
-**16** Then Herod, when he saw that he was mocked of the wise men, was exceeding wroth, and sent forth, and slew all the children that were in Bethlehem, and in all the coasts thereof, from two years old and under, according to the time which he had diligently enquired of the wise men. ^16
+**16** Then Herod, when he saw that he was mocked of the wise men, was exceeding wroth, and sent forth, and slew all the children that were in Bethlehem, and in all the coasts thereof, from two years old and under, according to the time which he had diligently enquired of the wise men. ([[Daniel 9 - KJV]]) ^16
 
 **17** Then was fulfilled that which was spoken by Jeremy the prophet, saying, ^17
 
 **18** In Rama was there a voice heard, lamentation, and weeping, and great mourning, Rachel weeping for her children, and would not be comforted, because they are not. ^18
 
-**19** But when Herod was dead, behold, an angel of the Lord appeareth in a dream to Joseph in Egypt, ^19
+**19** But when Herod was dead, behold, an angel of the Lord appeareth in a dream to Joseph in Egypt, ([[Daniel 9 - KJV]]) ^19
 
 **20** Saying, Arise, and take the young child and his mother, and go into the land of Israel: for they are dead which sought the young child's life. ^20
 

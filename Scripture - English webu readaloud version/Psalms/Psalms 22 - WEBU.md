@@ -19,9 +19,9 @@ version: WEBU
 
 **6** But I am a worm, and no man; a reproach of men, and despised by the people. ^6
 
-**7** All those who see me mock me. They insult me with their lips. They shake their heads, saying, ^7
+**7** All those who see me mock me. They insult me with their lips. They shake their heads, saying, ([[Matthew 26 - WEBU]]; [[Matthew 27 - WEBU]]) ^7
 
-**8** “He trusts in the LORD. Let him deliver him. Let him rescue him, since he delights in him.” ^8
+**8** “He trusts in the LORD. Let him deliver him. Let him rescue him, since he delights in him.” ([[Matthew 26 - WEBU]]; [[Matthew 27 - WEBU]]) ^8
 
 **9** But you brought me out of the womb. You made me trust while at my mother’s breasts. ^9
 

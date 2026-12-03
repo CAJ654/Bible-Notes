@@ -11,11 +11,11 @@ version: WEBU
 
 **2** Now the feast of the Jews, the Feast of Booths, was at hand. ^2
 
-**3** His brothers therefore said to him, “Depart from here and go into Judea, that your disciples also may see your works which you do. ^3
+**3** His brothers therefore said to him, “Depart from here and go into Judea, that your disciples also may see your works which you do. ([[Mark 6 - WEBU]]; [[Luke 9 - WEBU]]; [[John 1 - WEBU]]; [[John 7 - WEBU]]) ^3
 
-**4** For no one does anything in secret while he seeks to be known openly. If you do these things, reveal yourself to the world.” ^4
+**4** For no one does anything in secret while he seeks to be known openly. If you do these things, reveal yourself to the world.” ([[Mark 6 - WEBU]]; [[Luke 9 - WEBU]]; [[John 1 - WEBU]]; [[John 7 - WEBU]]) ^4
 
-**5** For even his brothers didn’t believe in him. ^5
+**5** For even his brothers didn’t believe in him. ([[Mark 6 - WEBU]]; [[Luke 9 - WEBU]]; [[John 1 - WEBU]]; [[John 7 - WEBU]]) ^5
 
 **6** Jesus therefore said to them, “My time has not yet come, but your time is always ready. ^6
 
@@ -101,7 +101,7 @@ version: WEBU
 
 **47** The Pharisees therefore answered them, “You aren’t also led astray, are you? ^47
 
-**48** Have any of the rulers or any of the Pharisees believed in him? ^48
+**48** Have any of the rulers or any of the Pharisees believed in him? ([[Psalms 118 - WEBU]]) ^48
 
 **49** But this multitude that doesn’t know the law is cursed.” ^49
 

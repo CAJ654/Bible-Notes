@@ -7,7 +7,7 @@ version: KJV
 
 ← [[Malachi 2 - KJV]] | [[Malachi 4 - KJV]] →
 
-**1** Behold, I will send my messenger, and he shall prepare the way before me: and the Lord, whom ye seek, shall suddenly come to his temple, even the messenger of the covenant, whom ye delight in: behold, he shall come, saith the LORD of hosts. ^1
+**1** Behold, I will send my messenger, and he shall prepare the way before me: and the Lord, whom ye seek, shall suddenly come to his temple, even the messenger of the covenant, whom ye delight in: behold, he shall come, saith the LORD of hosts. ([[Matthew 3 - KJV]]; [[Matthew 21 - KJV]]; [[Matthew 22 - KJV]]; [[Matthew 23 - KJV]]; [[Matthew 24 - KJV]]; [[Luke 1 - KJV]]; [[Luke 2 - KJV]]; [[Luke 3 - KJV]]) ^1
 
 **2** But who may abide the day of his coming? and who shall stand when he appeareth? for he is like a refiner's fire, and like fullers' sope: ^2
 

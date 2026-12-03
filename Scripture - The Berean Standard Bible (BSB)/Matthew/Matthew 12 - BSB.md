@@ -35,17 +35,17 @@ version: BSB
 
 **14** But the Pharisees went out and plotted how they might kill Jesus. ^14
 
-**15** Aware of this, Jesus withdrew from that place. Large crowds followed Him, and He healed them all, ^15
+**15** Aware of this, Jesus withdrew from that place. Large crowds followed Him, and He healed them all, ([[Isaiah 40 - BSB]]; [[Isaiah 42 - BSB]]) ^15
 
-**16** warning them not to make Him known. ^16
+**16** warning them not to make Him known. ([[Isaiah 42 - BSB]]) ^16
 
 **17** This was to fulfill what was spoken through the prophet Isaiah: ^17
 
 **18** “Here is My Servant, whom I have chosen, My beloved, in whom My soul delights. I will put My Spirit on Him, and He will proclaim justice to the nations. ^18
 
-**19** He will not quarrel or cry out; no one will hear His voice in the streets. ^19
+**19** He will not quarrel or cry out; no one will hear His voice in the streets. ([[Isaiah 42 - BSB]]) ^19
 
-**20** A bruised reed He will not break, and a smoldering wick He will not extinguish, till He leads justice to victory. ^20
+**20** A bruised reed He will not break, and a smoldering wick He will not extinguish, till He leads justice to victory. ([[Isaiah 40 - BSB]]; [[Isaiah 42 - BSB]]) ^20
 
 **21** In His name the nations will put their hope.” ^21
 

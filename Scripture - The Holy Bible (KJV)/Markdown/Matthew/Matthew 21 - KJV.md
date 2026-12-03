@@ -7,37 +7,37 @@ version: KJV
 
 ← [[Matthew 20 - KJV]] | [[Matthew 22 - KJV]] →
 
-**1** And when they drew nigh unto Jerusalem, and were come to Bethphage, unto the mount of Olives, then sent Jesus two disciples, ^1
+**1** And when they drew nigh unto Jerusalem, and were come to Bethphage, unto the mount of Olives, then sent Jesus two disciples, ([[Zechariah 9 - KJV]]) ^1
 
-**2** Saying unto them, Go into the village over against you, and straightway ye shall find an ass tied, and a colt with her: loose them, and bring them unto me. ^2
+**2** Saying unto them, Go into the village over against you, and straightway ye shall find an ass tied, and a colt with her: loose them, and bring them unto me. ([[Zechariah 9 - KJV]]) ^2
 
-**3** And if any man say ought unto you, ye shall say, The Lord hath need of them; and straightway he will send them. ^3
+**3** And if any man say ought unto you, ye shall say, The Lord hath need of them; and straightway he will send them. ([[Zechariah 9 - KJV]]) ^3
 
-**4** All this was done, that it might be fulfilled which was spoken by the prophet, saying, ^4
+**4** All this was done, that it might be fulfilled which was spoken by the prophet, saying, ([[Zechariah 9 - KJV]]) ^4
 
-**5** Tell ye the daughter of Sion, Behold, thy King cometh unto thee, meek, and sitting upon an ass, and a colt the foal of an ass. ^5
+**5** Tell ye the daughter of Sion, Behold, thy King cometh unto thee, meek, and sitting upon an ass, and a colt the foal of an ass. ([[Zechariah 9 - KJV]]) ^5
 
-**6** And the disciples went, and did as Jesus commanded them, ^6
+**6** And the disciples went, and did as Jesus commanded them, ([[Zechariah 9 - KJV]]) ^6
 
-**7** And brought the ass, and the colt, and put on them their clothes, and they set him thereon. ^7
+**7** And brought the ass, and the colt, and put on them their clothes, and they set him thereon. ([[Zechariah 9 - KJV]]) ^7
 
-**8** And a very great multitude spread their garments in the way; others cut down branches from the trees, and strawed them in the way. ^8
+**8** And a very great multitude spread their garments in the way; others cut down branches from the trees, and strawed them in the way. ([[Zechariah 9 - KJV]]) ^8
 
-**9** And the multitudes that went before, and that followed, cried, saying, Hosanna to the Son of David: Blessed is he that cometh in the name of the Lord; Hosanna in the highest. ^9
+**9** And the multitudes that went before, and that followed, cried, saying, Hosanna to the Son of David: Blessed is he that cometh in the name of the Lord; Hosanna in the highest. ([[Zechariah 9 - KJV]]) ^9
 
-**10** And when he was come into Jerusalem, all the city was moved, saying, Who is this? ^10
+**10** And when he was come into Jerusalem, all the city was moved, saying, Who is this? ([[Zechariah 9 - KJV]]) ^10
 
-**11** And the multitude said, This is Jesus the prophet of Nazareth of Galilee. ^11
+**11** And the multitude said, This is Jesus the prophet of Nazareth of Galilee. ([[Zechariah 9 - KJV]]) ^11
 
-**12** And Jesus went into the temple of God, and cast out all them that sold and bought in the temple, and overthrew the tables of the moneychangers, and the seats of them that sold doves, ^12
+**12** And Jesus went into the temple of God, and cast out all them that sold and bought in the temple, and overthrew the tables of the moneychangers, and the seats of them that sold doves, ([[Malachi 3 - KJV]]) ^12
 
-**13** And said unto them, It is written, My house shall be called the house of prayer; but ye have made it a den of thieves. ^13
+**13** And said unto them, It is written, My house shall be called the house of prayer; but ye have made it a den of thieves. ([[Malachi 3 - KJV]]) ^13
 
-**14** And the blind and the lame came to him in the temple; and he healed them. ^14
+**14** And the blind and the lame came to him in the temple; and he healed them. ([[Malachi 3 - KJV]]) ^14
 
-**15** And when the chief priests and scribes saw the wonderful things that he did, and the children crying in the temple, and saying, Hosanna to the Son of David; they were sore displeased, ^15
+**15** And when the chief priests and scribes saw the wonderful things that he did, and the children crying in the temple, and saying, Hosanna to the Son of David; they were sore displeased, ([[Malachi 3 - KJV]]) ^15
 
-**16** And said unto him, I--learest thou what these say? And Jesus saith unto them, Yea; have ye never read, Out of the mouth of babes and sucklings thou hast perfected praise? ^16
+**16** And said unto him, I--learest thou what these say? And Jesus saith unto them, Yea; have ye never read, Out of the mouth of babes and sucklings thou hast perfected praise? ([[Malachi 3 - KJV]]) ^16
 
 **17** And he left them, and went out of the city into Bethany; and he lodged there. ^17
 
@@ -89,7 +89,7 @@ version: KJV
 
 **41** They say unto him, He will miserably destroy those wicked men, and will let out his vineyard unto other husbandmen, which shall render him the fiuits in their seasons. ^41
 
-**42** Jesus saith unto them, Did ye never read in the scriptures, The stone which the builders rejected, the same is become the head of the corner: this is the Lord's doing, and it is marvellous in our eyes? ^42
+**42** Jesus saith unto them, Did ye never read in the scriptures, The stone which the builders rejected, the same is become the head of the corner: this is the Lord's doing, and it is marvellous in our eyes? ([[Psalms 118 - KJV]]) ^42
 
 **43** Therefore say I unto you, The kingdom of God shall be taken from you, and given to a nation bringing forth the fruits thereof. ^43
 

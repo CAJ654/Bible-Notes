@@ -31,25 +31,25 @@ version: WEBU
 
 **12** After this, he went down to Capernaum, he, and his mother, his brothers, and his disciples; and they stayed there a few days. ^12
 
-**13** The Passover of the Jews was at hand, and Jesus went up to Jerusalem. ^13
+**13** The Passover of the Jews was at hand, and Jesus went up to Jerusalem. ([[Malachi 3 - WEBU]]) ^13
 
-**14** He found in the temple those who sold oxen, sheep, and doves, and the changers of money sitting. ^14
+**14** He found in the temple those who sold oxen, sheep, and doves, and the changers of money sitting. ([[Malachi 3 - WEBU]]) ^14
 
-**15** He made a whip of cords and drove all out of the temple, both the sheep and the oxen; and he poured out the changers’ money and overthrew their tables. ^15
+**15** He made a whip of cords and drove all out of the temple, both the sheep and the oxen; and he poured out the changers’ money and overthrew their tables. ([[Malachi 3 - WEBU]]) ^15
 
-**16** To those who sold the doves, he said, “Take these things out of here! Don’t make my Father’s house a marketplace!” ^16
+**16** To those who sold the doves, he said, “Take these things out of here! Don’t make my Father’s house a marketplace!” ([[Malachi 3 - WEBU]]) ^16
 
-**17** His disciples remembered that it was written, “Zeal for your house will eat me up.” ^17
+**17** His disciples remembered that it was written, “Zeal for your house will eat me up.” ([[Malachi 3 - WEBU]]) ^17
 
-**18** The Jews therefore answered him, “What sign do you show us, seeing that you do these things?” ^18
+**18** The Jews therefore answered him, “What sign do you show us, seeing that you do these things?” ([[Malachi 3 - WEBU]]) ^18
 
-**19** Jesus answered them, “Destroy this temple, and in three days I will raise it up.” ^19
+**19** Jesus answered them, “Destroy this temple, and in three days I will raise it up.” ([[Malachi 3 - WEBU]]) ^19
 
-**20** The Jews therefore said, “It took forty-six years to build this temple! Will you raise it up in three days?” ^20
+**20** The Jews therefore said, “It took forty-six years to build this temple! Will you raise it up in three days?” ([[Malachi 3 - WEBU]]) ^20
 
-**21** But he spoke of the temple of his body. ^21
+**21** But he spoke of the temple of his body. ([[Malachi 3 - WEBU]]) ^21
 
-**22** When therefore he was raised from the dead, his disciples remembered that he said this, and they believed the Scripture and the word which Jesus had said. ^22
+**22** When therefore he was raised from the dead, his disciples remembered that he said this, and they believed the Scripture and the word which Jesus had said. ([[Malachi 3 - WEBU]]) ^22
 
 **23** Now when he was in Jerusalem at the Passover, during the feast, many believed in his name, observing his signs which he did. ^23
 

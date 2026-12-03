@@ -81,7 +81,7 @@ version: WEBU
 
 **37** you yourselves know what happened, which was proclaimed throughout all Judea, beginning from Galilee, after the baptism which John preached; ^37
 
-**38** how God anointed Jesus of Nazareth with the Holy Spirit and with power, who went about doing good and healing all who were oppressed by the devil, for God was with him. ^38
+**38** how God anointed Jesus of Nazareth with the Holy Spirit and with power, who went about doing good and healing all who were oppressed by the devil, for God was with him. ([[Isaiah 11 - WEBU]]; [[Isaiah 61 - WEBU]]; [[Psalms 45 - WEBU]]) ^38
 
 **39** We are witnesses of everything he did both in the country of the Jews and in Jerusalem; whom they also killed, hanging him on a tree. ^39
 

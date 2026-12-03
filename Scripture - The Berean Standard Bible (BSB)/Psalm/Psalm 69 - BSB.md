@@ -13,7 +13,7 @@ version: BSB
 
 **3** I am weary from my crying; my throat is parched. My eyes fail, looking for my God. ^3
 
-**4** Those who hate me without cause outnumber the hairs of my head; many are those who would destroy me—my enemies for no reason. Though I did not steal, I must repay. ^4
+**4** Those who hate me without cause outnumber the hairs of my head; many are those who would destroy me—my enemies for no reason. Though I did not steal, I must repay. ([[John 15 - BSB]]) ^4
 
 **5** You know my folly, O God, and my guilt is not hidden from You. ^5
 
@@ -21,11 +21,11 @@ version: BSB
 
 **7** For I have endured scorn for Your sake, and shame has covered my face. ^7
 
-**8** I have become a stranger to my brothers and a foreigner to my mother’s sons, ^8
+**8** I have become a stranger to my brothers and a foreigner to my mother’s sons, ([[Mark 6 - BSB]]; [[Luke 9 - BSB]]; [[John 1 - BSB]]; [[John 7 - BSB]]) ^8
 
 **9** because zeal for Your house has consumed me, and the insults of those who insult You have fallen on me. ^9
 
-**10** I wept and fasted, but it brought me reproach. ^10
+**10** I wept and fasted, but it brought me reproach. ([[Romans 15 - BSB]]) ^10
 
 **11** I made sackcloth my clothing, and I was sport to them. ^11
 

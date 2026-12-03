@@ -9,9 +9,9 @@ version: KJV
 
 **1** Behold my servant, whom I uphold; mine elect, in whom my soul delighteth; I have put my spirit upon him: he shall bring forth judgment to the Gentiles. ^1
 
-**2** He shall not cry, nor lift up, nor cause his voice to be heard in the street. ^2
+**2** He shall not cry, nor lift up, nor cause his voice to be heard in the street. ([[Matthew 12 - KJV]]) ^2
 
-**3** A bruised reed shall he not break, and the smoking flax shall he not quench: he shall bring forth judgment unto truth. ^3
+**3** A bruised reed shall he not break, and the smoking flax shall he not quench: he shall bring forth judgment unto truth. ([[Matthew 12 - KJV]]; [[Hebrews 4 - KJV]]) ^3
 
 **4** He shall not fail nor be discouraged, till he have set judgment in the earth: and the isles shall wait for his law. ^4
 
@@ -41,7 +41,7 @@ version: KJV
 
 **17** They shall be turned back, they shall be greatly ashamed, that trust in graven images, that say to the molten images, Ye are our gods. ^17
 
-**18** Hear, ye deaf; and look, ye blind, that ye may see. ^18
+**18** Hear, ye deaf; and look, ye blind, that ye may see. ([[Matthew 11 - KJV]]; [[Matthew (Mattityahu)]]; [[Luke]]; [[Mark]]; [[John (Yochanan)]]) ^18
 
 **19** Who is blind, but my servant? or deaf, as my messenger that I sent? who is blind as he that is perfect, and blind as the LORD'S servant? ^19
 

@@ -11,7 +11,7 @@ version: BSB
 
 **2** the gospel He promised beforehand through His prophets in the Holy Scriptures, ^2
 
-**3** regarding His Son, who was a descendant of David according to the flesh, ^3
+**3** regarding His Son, who was a descendant of David according to the flesh, ([[2 Samuel 7 - BSB]]; [[Isaiah 9 - BSB]]; [[Isaiah 11 - BSB]]; [[Jeremiah 23 - BSB]]) ^3
 
 **4** and who through the Spirit of holiness was declared with power to be the Son of God by His resurrection from the dead: Jesus Christ our Lord. ^4
 

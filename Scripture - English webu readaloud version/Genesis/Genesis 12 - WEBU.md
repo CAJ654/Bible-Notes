@@ -31,7 +31,7 @@ version: WEBU
 
 **12** It will happen that when the Egyptians see you, they will say, ‘This is his wife.’ They will kill me, but they will save you alive. ^12
 
-**13** Please say that you are my sister, that it may be well with me for your sake, and that my soul may live because of you.” ^13
+**13** Please say that you are my sister, that it may be well with me for your sake, and that my soul may live because of you.” ([[Matthew 1 - WEBU]]; [[Acts 3 - WEBU]]; [[Galatians 3 - WEBU]]) ^13
 
 **14** When Abram had come into Egypt, some Egyptians saw that the woman was very beautiful. ^14
 

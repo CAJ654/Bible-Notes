@@ -7,6 +7,8 @@ version: KJV
 
 ← [[John 13 - KJV]] | [[John 15 - KJV]] →
 
+([[Micah 5 - KJV]])
+
 **1** Let not your heart be troubled: ye believe in God, believe also in me. ^1
 
 **2** In my Father's house are many mansions: if it were not so, I would have told you. I go to prepare a place for you. ^2

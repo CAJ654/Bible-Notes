@@ -17,9 +17,9 @@ version: KJV
 
 **5** And he cast down the pieces of silver in the temple, and departed, and went and hanged himself. ^5
 
-**6** And the chief priests took the silver pieces, and said, It is not lawful for to put them into the treasury, because it is the price of blood. ^6
+**6** And the chief priests took the silver pieces, and said, It is not lawful for to put them into the treasury, because it is the price of blood. ([[Zechariah 11 - KJV]]) ^6
 
-**7** And they took counsel, and bought with them the potter's field, to bury strangers in. ^7
+**7** And they took counsel, and bought with them the potter's field, to bury strangers in. ([[Zechariah 11 - KJV]]) ^7
 
 **8** Wherefore that field was called, The field of blood, unto this day. ^8
 
@@ -65,9 +65,9 @@ version: KJV
 
 **29** And when they had platted a crown of thorns, they put it upon his head, and a reed in his right hand: and they bowed the knee before him, and mocked him, saying, Hail, King of the Jews! ^29
 
-**30** And they spit upon him, and took the reed, and smote him on the head. ^30
+**30** And they spit upon him, and took the reed, and smote him on the head. ([[Micah 5 - KJV]]; [[Isaiah 50 - KJV]]) ^30
 
-**31** And after that they had mocked him, they took the robe off from him, and put his own raiment on him, and led him away to crucify him. ^31
+**31** And after that they had mocked him, they took the robe off from him, and put his own raiment on him, and led him away to crucify him. ([[Psalms 22 - KJV]]) ^31
 
 **32** And as they came out, they found a man of Cyrene, Simon by name: him they compelled to bear his cross. ^32
 
@@ -83,17 +83,17 @@ version: KJV
 
 **38** Then were there two thieves crucified with him, one on the right hand, and another on the left. ^38
 
-**39** And they that passed by reviled him, wagging their heads, ^39
+**39** And they that passed by reviled him, wagging their heads, ([[Psalms 22 - KJV]]) ^39
 
-**40** And saying, Thou that destroyest the temple, and buildest it in three days, save thyself. If thou be the Son of God, come down from the cross. ^40
+**40** And saying, Thou that destroyest the temple, and buildest it in three days, save thyself. If thou be the Son of God, come down from the cross. ([[Psalms 22 - KJV]]) ^40
 
-**41** Likewise also the chief priests mocking him, with the scribes and elders, said, ^41
+**41** Likewise also the chief priests mocking him, with the scribes and elders, said, ([[Psalms 22 - KJV]]) ^41
 
-**42** He saved others; himself he cannot save. If he be the King of Israel, let him now come down from the cross, and we will believe him. ^42
+**42** He saved others; himself he cannot save. If he be the King of Israel, let him now come down from the cross, and we will believe him. ([[Psalms 22 - KJV]]) ^42
 
-**43** He trusted in God; let him deliver him now, if he will have him: for he said, I am the Son of God. ^43
+**43** He trusted in God; let him deliver him now, if he will have him: for he said, I am the Son of God. ([[Psalms 22 - KJV]]) ^43
 
-**44** The thieves also, which were crucified with him, cast the same in his teeth. ^44
+**44** The thieves also, which were crucified with him, cast the same in his teeth. ([[Psalms 22 - KJV]]) ^44
 
 **45** Now from the sixth hour there was darkness over all the land unto the ninth hour. ^45
 

@@ -11,7 +11,7 @@ version: WMB
 
 **2** When the Sabbath had come, he began to teach in the synagogue, and many hearing him were astonished, saying, “Where did this man get these things?” and, “What is the wisdom that is given to this man, that such mighty works come about by his hands? ^2
 
-**3** Isn’t this the carpenter, the son of Miriam and brother of Jacob, Yosi, Judah, and Simon? Aren’t his sisters here with us?” So they were offended at him. ^3
+**3** Isn’t this the carpenter, the son of Miriam and brother of Jacob, Yosi, Judah, and Simon? Aren’t his sisters here with us?” So they were offended at him. ([[Isaiah 53 - WMB]]; [[Isaiah 63 - WMB]]; [[Psalms 69 - WMB]]) ^3
 
 **4** Yeshua said to them, “A prophet is not without honor, except in his own country, and among his own relatives, and in his own house.” ^4
 

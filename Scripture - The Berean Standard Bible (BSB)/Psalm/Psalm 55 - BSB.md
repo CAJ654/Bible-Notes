@@ -29,11 +29,11 @@ version: BSB
 
 **11** Destruction is within; oppression and deceit never leave the streets. ^11
 
-**12** For it is not an enemy who insults me; that I could endure. It is not a foe who rises against me; from him I could hide. ^12
+**12** For it is not an enemy who insults me; that I could endure. It is not a foe who rises against me; from him I could hide. ([[Matthew 26 - BSB]]; [[John 13 - BSB]]; [[Acts 1 - BSB]]) ^12
 
-**13** But it is you, a man like myself, my companion and close friend. ^13
+**13** But it is you, a man like myself, my companion and close friend. ([[Matthew 26 - BSB]]; [[John 13 - BSB]]; [[Acts 1 - BSB]]) ^13
 
-**14** We shared sweet fellowship together; we walked with the crowd into the house of God. ^14
+**14** We shared sweet fellowship together; we walked with the crowd into the house of God. ([[Matthew 26 - BSB]]; [[John 13 - BSB]]; [[Acts 1 - BSB]]) ^14
 
 **15** Let death seize them by surprise; let them go down to Sheol alive, for evil is with them in their homes. ^15
 

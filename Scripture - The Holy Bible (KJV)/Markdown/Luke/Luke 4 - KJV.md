@@ -41,9 +41,9 @@ version: KJV
 
 **17** And there was delivered unto him the book of the prophet Esaias. And when he had opened the book, he found the place where it was written, ^17
 
-**18** The Spirit of the Lord is upon me, because he hath anointed me to preach the gospel to the poor; he hath sent me to heal the brokenhearted, to preach deliverance to the captives, and recovering of sight to the blind, to set at liberty them that are bruised, ^18
+**18** The Spirit of the Lord is upon me, because he hath anointed me to preach the gospel to the poor; he hath sent me to heal the brokenhearted, to preach deliverance to the captives, and recovering of sight to the blind, to set at liberty them that are bruised, ([[Isaiah 61 - KJV]]) ^18
 
-**19** To preach the acceptable year of the Lord. ^19
+**19** To preach the acceptable year of the Lord. ([[Isaiah 61 - KJV]]) ^19
 
 **20** And he closed the book, and he gave it again to the minister, and sat down. And the eyes of all them that were in the synagogue were fastened on him. ^20
 

@@ -45,17 +45,17 @@ version: KJV
 
 **19** Repent ye therefore, and be converted, that your sins may be blotted out, when the times of refreshing shall come from the presence of the Lord; ^19
 
-**20** And he shall send Jesus Christ, which before was preached unto you: ^20
+**20** And he shall send Jesus Christ, which before was preached unto you: ([[Deuteronomy 18 - KJV]]) ^20
 
-**21** Whom the heaven must receive until the times of restitution of all things, which God hath spoken by the mouth of all his holy prophets since the world began. ^21
+**21** Whom the heaven must receive until the times of restitution of all things, which God hath spoken by the mouth of all his holy prophets since the world began. ([[Deuteronomy 18 - KJV]]) ^21
 
-**22** For Moses truly said unto the fathers, A prophet shall the Lord your God raise up unto you of your brethren, like unto me; him shall ye hear in all things whatsoever he shall say unto you. ^22
+**22** For Moses truly said unto the fathers, A prophet shall the Lord your God raise up unto you of your brethren, like unto me; him shall ye hear in all things whatsoever he shall say unto you. ([[Deuteronomy 18 - KJV]]) ^22
 
 **23** And it shall come to pass, that every soul, which will not hear that prophet, shall be destroyed from among the people. ^23
 
 **24** Yea, and all the prophets from Samuel and those that follow after, as many as have spoken, have likewise foretold of these days. ^24
 
-**25** Ye are the children of the prophets, and of the covenant which God made with our fathers, saying unto Abraham, And in thy seed shall all the kindreds of the earth be blessed. ^25
+**25** Ye are the children of the prophets, and of the covenant which God made with our fathers, saying unto Abraham, And in thy seed shall all the kindreds of the earth be blessed. ([[Genesis 12 - KJV]]) ^25
 
 **26** Unto you first God, having raised up his Son Jesus, sent him to bless you, in turning away every one of you from his iniquities. ^26
 

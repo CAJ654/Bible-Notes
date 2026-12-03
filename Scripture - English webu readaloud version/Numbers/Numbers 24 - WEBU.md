@@ -39,11 +39,11 @@ version: WEBU
 
 **16** he says, who hears the words of God, knows the knowledge of the Most High, and who sees the vision of the Almighty, falling down, and having his eyes open: ^16
 
-**17** I see him, but not now. I see him, but not near. A star will come out of Jacob. A scepter will rise out of Israel, and shall strike through the corners of Moab, and crush all the sons of Sheth. ^17
+**17** I see him, but not now. I see him, but not near. A star will come out of Jacob. A scepter will rise out of Israel, and shall strike through the corners of Moab, and crush all the sons of Sheth. ([[Matthew 1 - WEBU]]; [[Luke 3 - WEBU]]; [[Revelation 22 - WEBU]]) ^17
 
 **18** Edom shall be a possession. Seir, his enemy, also shall be a possession, while Israel does valiantly. ^18
 
-**19** Out of Jacob shall one have dominion, and shall destroy the remnant from the city.” ^19
+**19** Out of Jacob shall one have dominion, and shall destroy the remnant from the city.” ([[Matthew 1 - WEBU]]; [[Luke 3 - WEBU]]; [[Revelation 22 - WEBU]]) ^19
 
 **20** He looked at Amalek, and took up his parable, and said, “Amalek was the first of the nations, but his latter end shall come to destruction.” ^20
 

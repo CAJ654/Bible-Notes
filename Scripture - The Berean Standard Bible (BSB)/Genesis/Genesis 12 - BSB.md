@@ -31,7 +31,7 @@ version: BSB
 
 **12** and when the Egyptians see you, they will say, ‘This is his wife.’ Then they will kill me but will let you live. ^12
 
-**13** Please say you are my sister, so that I will be treated well for your sake, and on account of you my life will be spared.” ^13
+**13** Please say you are my sister, so that I will be treated well for your sake, and on account of you my life will be spared.” ([[Matthew 1 - BSB]]; [[Acts 3 - BSB]]; [[Galatians 3 - BSB]]) ^13
 
 **14** So when Abram entered Egypt, the Egyptians saw that the woman was very beautiful. ^14
 

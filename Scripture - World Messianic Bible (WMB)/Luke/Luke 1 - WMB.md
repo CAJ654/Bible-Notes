@@ -39,7 +39,7 @@ version: WMB
 
 **16** He will turn many of the children of Israel to the Lord their God. ^16
 
-**17** He will go before him in the spirit and power of Elijah, ‘to turn the hearts of the fathers to the children,’ and the disobedient to the wisdom of the just; to prepare a people prepared for the Lord.” ^17
+**17** He will go before him in the spirit and power of Elijah, ‘to turn the hearts of the fathers to the children,’ and the disobedient to the wisdom of the just; to prepare a people prepared for the Lord.” ([[Isaiah 40 - WMB]]; [[Malachi 3 - WMB]]) ^17
 
 **18** Zechariah said to the angel, “How can I be sure of this? For I am an old man, and my wife is well advanced in years.” ^18
 
@@ -57,25 +57,25 @@ version: WMB
 
 **25** “Thus has the Lord done to me in the days in which he looked at me, to take away my reproach among men.” ^25
 
-**26** Now in the sixth month, the angel Gabriel was sent from God to a city of Galilee named Nazareth, ^26
+**26** Now in the sixth month, the angel Gabriel was sent from God to a city of Galilee named Nazareth, ([[Isaiah 7 - WMB]]) ^26
 
-**27** to a virgin pledged to be married to a man whose name was Joseph, of David’s house. The virgin’s name was Miriam. ^27
+**27** to a virgin pledged to be married to a man whose name was Joseph, of David’s house. The virgin’s name was Miriam. ([[Isaiah 7 - WMB]]) ^27
 
-**28** Having come in, the angel said to her, “Rejoice, you highly favored one! The Lord is with you. Blessed are you among women!” ^28
+**28** Having come in, the angel said to her, “Rejoice, you highly favored one! The Lord is with you. Blessed are you among women!” ([[Isaiah 7 - WMB]]) ^28
 
-**29** But when she saw him, she was greatly troubled at the saying, and considered what kind of salutation this might be. ^29
+**29** But when she saw him, she was greatly troubled at the saying, and considered what kind of salutation this might be. ([[Isaiah 7 - WMB]]) ^29
 
-**30** The angel said to her, “Don’t be afraid, Miriam, for you have found favor with God. ^30
+**30** The angel said to her, “Don’t be afraid, Miriam, for you have found favor with God. ([[Isaiah 7 - WMB]]) ^30
 
-**31** Behold, you will conceive in your womb and give birth to a son, and shall name him ‘Yeshua.’ ^31
+**31** Behold, you will conceive in your womb and give birth to a son, and shall name him ‘Yeshua.’ ([[Isaiah 7 - WMB]]) ^31
 
-**32** He will be great and will be called the Son of the Most High. The Lord God will give him the throne of his father David, ^32
+**32** He will be great and will be called the Son of the Most High. The Lord God will give him the throne of his father David, ([[Psalms 2 - WMB]]; [[Proverbs 30 - WMB]]; [[Isaiah 7 - WMB]]) ^32
 
-**33** and he will reign over the house of Jacob forever. There will be no end to his Kingdom.” ^33
+**33** and he will reign over the house of Jacob forever. There will be no end to his Kingdom.” ([[Isaiah 7 - WMB]]) ^33
 
-**34** Miriam said to the angel, “How can this be, seeing I am a virgin?” ^34
+**34** Miriam said to the angel, “How can this be, seeing I am a virgin?” ([[Isaiah 7 - WMB]]) ^34
 
-**35** The angel answered her, “The Holy Spirit will come on you, and the power of the Most High will overshadow you. Therefore also the holy one who is born from you will be called the Son of God. ^35
+**35** The angel answered her, “The Holy Spirit will come on you, and the power of the Most High will overshadow you. Therefore also the holy one who is born from you will be called the Son of God. ([[Isaiah 7 - WMB]]) ^35
 
 **36** Behold, Elisheva your relative also has conceived a son in her old age; and this is the sixth month with her who was called barren. ^36
 

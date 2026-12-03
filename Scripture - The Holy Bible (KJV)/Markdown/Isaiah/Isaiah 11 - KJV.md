@@ -7,15 +7,15 @@ version: KJV
 
 ← [[Isaiah 10 - KJV]] | [[Isaiah 12 - KJV]] →
 
-**1** And there shall come forth a rod out of the stem of Jesse, and a Branch shall grow out of his roots: ^1
+**1** And there shall come forth a rod out of the stem of Jesse, and a Branch shall grow out of his roots: ([[Matthew 1 - KJV]]; [[Acts 13 - KJV]]; [[Romans 1 - KJV]]) ^1
 
-**2** And the spirit of the LORD shall rest upon him, the spirit of wisdom and understanding, the spirit of counsel and might, the spirit of knowledge and of the fear of the LORD; ^2
+**2** And the spirit of the LORD shall rest upon him, the spirit of wisdom and understanding, the spirit of counsel and might, the spirit of knowledge and of the fear of the LORD; ([[Matthew 1 - KJV]]; [[Acts 13 - KJV]]; [[Romans 1 - KJV]]; [[Matthew 3 - KJV]]; [[John 3 - KJV]]; [[Acts 10 - KJV]]) ^2
 
-**3** And shall make him of quick understanding in the fear of the LORD: and he shall not judge after the sight of his eyes, neither reprove after the hearing of his ears: ^3
+**3** And shall make him of quick understanding in the fear of the LORD: and he shall not judge after the sight of his eyes, neither reprove after the hearing of his ears: ([[Matthew 1 - KJV]]; [[Acts 13 - KJV]]; [[Romans 1 - KJV]]) ^3
 
-**4** But with righteousness shall he judge the poor, and reprove with equity for the meek of the earth: and he shall smite the earth with the rod of his mouth, and with the breath of his lips shall he slay the wicked. ^4
+**4** But with righteousness shall he judge the poor, and reprove with equity for the meek of the earth: and he shall smite the earth with the rod of his mouth, and with the breath of his lips shall he slay the wicked. ([[Matthew 1 - KJV]]; [[Acts 13 - KJV]]; [[Romans 1 - KJV]]) ^4
 
-**5** And righteousness shall be the girdle of his loins, and faithfulness the girdle of his reins. ^5
+**5** And righteousness shall be the girdle of his loins, and faithfulness the girdle of his reins. ([[Matthew 1 - KJV]]; [[Acts 13 - KJV]]; [[Romans 1 - KJV]]) ^5
 
 **6** The wolf also shall dwell with the lamb, and the leopard shall lie down with the kid; and the calf and the young lion and the fatling together; and a little child shall lead them. ^6
 

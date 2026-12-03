@@ -19,9 +19,9 @@ version: KJV
 
 **6** But I am a worm, and no man; a reproach of men, and despised of the people. ^6
 
-**7** All they that see me laugh me to scorn: they shoot out the lip, they shake the head, saying, ^7
+**7** All they that see me laugh me to scorn: they shoot out the lip, they shake the head, saying, ([[Matthew 26 - KJV]]; [[Matthew 27 - KJV]]) ^7
 
-**8** He trusted on the LORD that he would deliver him: let him deliver him, seeing he delighted in him. ^8
+**8** He trusted on the LORD that he would deliver him: let him deliver him, seeing he delighted in him. ([[Matthew 26 - KJV]]; [[Matthew 27 - KJV]]) ^8
 
 **9** But thou art he that took me out of the womb: thou didst make me hope when I was upon my mother's breasts. ^9
 

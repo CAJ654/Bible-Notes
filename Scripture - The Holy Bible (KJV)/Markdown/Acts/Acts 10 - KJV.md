@@ -81,7 +81,7 @@ version: KJV
 
 **37** That word, I say, ye know, which was published throughout all Judaea, and began from Galilee, after the baptism which John preached; ^37
 
-**38** How God anointed Jesus of Nazareth with the Holy Ghost and with power: who went about doing good, and healing all that were oppressed of the devil; for God was with him. ^38
+**38** How God anointed Jesus of Nazareth with the Holy Ghost and with power: who went about doing good, and healing all that were oppressed of the devil; for God was with him. ([[Isaiah 11 - KJV]]; [[Isaiah 61 - KJV]]; [[Psalms 45 - KJV]]) ^38
 
 **39** And we are witnesses of all things which he did both in the land of the Jews, and in Jerusalem; whom they slew and hanged on a tree: ^39
 

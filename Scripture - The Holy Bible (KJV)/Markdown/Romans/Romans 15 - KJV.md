@@ -11,7 +11,7 @@ version: KJV
 
 **2** Let every one of us please his neighbour for his good to edification. ^2
 
-**3** For even Christ pleased not himself; but, as it is written, The reproaches of them that reproached thee fell on me. ^3
+**3** For even Christ pleased not himself; but, as it is written, The reproaches of them that reproached thee fell on me. ([[Isaiah 53 - KJV]]; [[Psalms 69 - KJV]]) ^3
 
 **4** For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope. ^4
 

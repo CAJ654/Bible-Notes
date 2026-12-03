@@ -19,7 +19,7 @@ version: WMB
 
 **6** Indeed, he says, “It is too light a thing that you should be my servant to raise up the tribes of Jacob, and to restore the preserved of Israel. I will also give you as a light to the nations, that you may be my salvation to the end of the earth.” ^6
 
-**7** The LORD, the Redeemer of Israel, and his Holy One, says to him whom man despises, to him whom the nation abhors, to a servant of rulers: “Kings shall see and rise up, princes, and they shall worship, because of the LORD who is faithful, even the Holy One of Israel, who has chosen you.” ^7
+**7** The LORD, the Redeemer of Israel, and his Holy One, says to him whom man despises, to him whom the nation abhors, to a servant of rulers: “Kings shall see and rise up, princes, and they shall worship, because of the LORD who is faithful, even the Holy One of Israel, who has chosen you.” ([[John 15 - WMB]]) ^7
 
 **8** The LORD says, “I have answered you in an acceptable time. I have helped you in a day of salvation. I will preserve you and give you for a covenant of the people, to raise up the land, to make them inherit the desolate heritage, ^8
 

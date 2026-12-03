@@ -39,7 +39,7 @@ version: KJV
 
 **16** And many of the children of Israel shall he turn to the Lord their God. ^16
 
-**17** And he shall go before him in the spirit and power of Elias, to turn the hearts of the fathers to the children, and the disobedient to the wisdom of the just; to make ready a people prepared for the Lord. ^17
+**17** And he shall go before him in the spirit and power of Elias, to turn the hearts of the fathers to the children, and the disobedient to the wisdom of the just; to make ready a people prepared for the Lord. ([[Isaiah 40 - KJV]]; [[Malachi 3 - KJV]]) ^17
 
 **18** And Zacharias said unto the angel, Whereby shall I know this? for I am an old man, and my wife well stricken in years. ^18
 
@@ -57,25 +57,25 @@ version: KJV
 
 **25** Thus hath the Lord dealt with me in the days wherein he looked on me, to take away my reproach among men. ^25
 
-**26** And in the sixth month the angel Gabriel was sent from God unto a city of Galilee, named Nazareth, ^26
+**26** And in the sixth month the angel Gabriel was sent from God unto a city of Galilee, named Nazareth, ([[Isaiah 7 - KJV]]) ^26
 
-**27** To a virgin espoused to a man whose name was Joseph, of the house of David; and the virgin's name was Mary. ^27
+**27** To a virgin espoused to a man whose name was Joseph, of the house of David; and the virgin's name was Mary. ([[Isaiah 7 - KJV]]) ^27
 
-**28** And the angel came in unto her, and said, Hail, thou that art highly favoured, the Lord is with thee: blessed art thou among women. ^28
+**28** And the angel came in unto her, and said, Hail, thou that art highly favoured, the Lord is with thee: blessed art thou among women. ([[Isaiah 7 - KJV]]) ^28
 
-**29** And when she saw him, she was troubled at his saying, and cast in her mind what manner of salutation this should be. ^29
+**29** And when she saw him, she was troubled at his saying, and cast in her mind what manner of salutation this should be. ([[Isaiah 7 - KJV]]) ^29
 
-**30** And the angel said unto her, Fear not, Mary: for thou hast found favour with God. ^30
+**30** And the angel said unto her, Fear not, Mary: for thou hast found favour with God. ([[Isaiah 7 - KJV]]) ^30
 
-**31** And, behold, thou shalt conceive in thy womb, and bring forth a son, and shalt call his name JESUS. ^31
+**31** And, behold, thou shalt conceive in thy womb, and bring forth a son, and shalt call his name JESUS. ([[Isaiah 7 - KJV]]) ^31
 
-**32** He shall be great, and shall be called the Son of the Highest: and the Lord God shall give unto him the throne of his father David: ^32
+**32** He shall be great, and shall be called the Son of the Highest: and the Lord God shall give unto him the throne of his father David: ([[Psalms 2 - KJV]]; [[Proverbs 30 - KJV]]; [[Isaiah 7 - KJV]]) ^32
 
-**33** And he shall reign over the house of Jacob for ever; and of his kingdom there shall be no end. ^33
+**33** And he shall reign over the house of Jacob for ever; and of his kingdom there shall be no end. ([[Isaiah 7 - KJV]]) ^33
 
-**34** Then said Mary unto the angel, How shall this be, seeing I know not a man? ^34
+**34** Then said Mary unto the angel, How shall this be, seeing I know not a man? ([[Isaiah 7 - KJV]]) ^34
 
-**35** And the angel answered and said unto her, The Holy Ghost shall come upon thee, and the power of the Highest shall overshadow thee: therefore also that holy thing which shall be born of thee shall be called the Son of God. ^35
+**35** And the angel answered and said unto her, The Holy Ghost shall come upon thee, and the power of the Highest shall overshadow thee: therefore also that holy thing which shall be born of thee shall be called the Son of God. ([[Isaiah 7 - KJV]]) ^35
 
 **36** And, behold, thy cousin Elisabeth, she hath also conceived a son in her old age: and this is the sixth month with her, who was called barren. ^36
 

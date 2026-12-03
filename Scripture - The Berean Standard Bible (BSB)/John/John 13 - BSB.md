@@ -41,13 +41,13 @@ version: BSB
 
 **17** If you know these things, you will be blessed if you do them. ^17
 
-**18** I am not speaking about all of you; I know whom I have chosen. But this is to fulfill the Scripture: ‘The one who shares My bread has lifted up his heel against Me.’ ^18
+**18** I am not speaking about all of you; I know whom I have chosen. But this is to fulfill the Scripture: ‘The one who shares My bread has lifted up his heel against Me.’ ([[Psalm 41 - BSB]]; [[Psalm 55 - BSB]]) ^18
 
-**19** I am telling you now before it happens, so that when it comes to pass, you will believe that I am He. ^19
+**19** I am telling you now before it happens, so that when it comes to pass, you will believe that I am He. ([[Psalm 41 - BSB]]; [[Psalm 55 - BSB]]) ^19
 
-**20** Truly, truly, I tell you, whoever receives the one I send receives Me, and whoever receives Me receives the One who sent Me.” ^20
+**20** Truly, truly, I tell you, whoever receives the one I send receives Me, and whoever receives Me receives the One who sent Me.” ([[Psalm 41 - BSB]]; [[Psalm 55 - BSB]]) ^20
 
-**21** After Jesus had said this, He became troubled in spirit and testified, “Truly, truly, I tell you, one of you will betray Me.” ^21
+**21** After Jesus had said this, He became troubled in spirit and testified, “Truly, truly, I tell you, one of you will betray Me.” ([[Psalm 41 - BSB]]; [[Psalm 55 - BSB]]) ^21
 
 **22** The disciples looked at one another, perplexed as to which of them He meant. ^22
 

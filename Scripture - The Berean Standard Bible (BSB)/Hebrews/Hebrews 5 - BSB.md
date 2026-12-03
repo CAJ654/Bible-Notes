@@ -15,9 +15,9 @@ version: BSB
 
 **4** No one takes this honor upon himself; he must be called by God, just as Aaron was. ^4
 
-**5** So also Christ did not take upon Himself the glory of becoming a high priest, but He was called by the One who said to Him: “You are My Son; today I have become Your Father.” ^5
+**5** So also Christ did not take upon Himself the glory of becoming a high priest, but He was called by the One who said to Him: “You are My Son; today I have become Your Father.” ([[Psalm 110 - BSB]]) ^5
 
-**6** And in another passage God says: “You are a priest forever in the order of Melchizedek.” ^6
+**6** And in another passage God says: “You are a priest forever in the order of Melchizedek.” ([[Psalm 110 - BSB]]) ^6
 
 **7** During the days of Jesus’ earthly life, He offered up prayers and petitions with loud cries and tears to the One who could save Him from death, and He was heard because of His reverence. ^7
 

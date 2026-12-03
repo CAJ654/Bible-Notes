@@ -45,17 +45,17 @@ version: BSB
 
 **19** Repent, then, and turn back, so that your sins may be wiped away, ^19
 
-**20** that times of refreshing may come from the presence of the Lord, and that He may send Jesus, the Christ, who has been appointed for you. ^20
+**20** that times of refreshing may come from the presence of the Lord, and that He may send Jesus, the Christ, who has been appointed for you. ([[Deuteronomy 18 - BSB]]) ^20
 
-**21** Heaven must take Him in until the time comes for the restoration of all things, which God announced long ago through His holy prophets. ^21
+**21** Heaven must take Him in until the time comes for the restoration of all things, which God announced long ago through His holy prophets. ([[Deuteronomy 18 - BSB]]) ^21
 
-**22** For Moses said, ‘The Lord your God will raise up for you a prophet like me from among your brothers. You must listen to Him in everything He tells you. ^22
+**22** For Moses said, ‘The Lord your God will raise up for you a prophet like me from among your brothers. You must listen to Him in everything He tells you. ([[Deuteronomy 18 - BSB]]) ^22
 
 **23** Everyone who does not listen to Him will be completely cut off from among his people.’ ^23
 
 **24** Indeed, all the prophets from Samuel on, as many as have spoken, have proclaimed these days. ^24
 
-**25** And you are sons of the prophets and of the covenant God made with your fathers when He said to Abraham, ‘Through your offspring all the families of the earth will be blessed.’ ^25
+**25** And you are sons of the prophets and of the covenant God made with your fathers when He said to Abraham, ‘Through your offspring all the families of the earth will be blessed.’ ([[Genesis 12 - BSB]]) ^25
 
 **26** When God raised up His Servant, He sent Him first to you to bless you by turning each of you from your wicked ways.” ^26
 

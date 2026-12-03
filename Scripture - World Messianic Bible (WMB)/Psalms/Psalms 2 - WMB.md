@@ -7,9 +7,9 @@ version: WMB
 
 ← [[Psalms 1 - WMB]] | [[Psalms 3 - WMB]] →
 
-**1** Why do the nations rage, and the peoples plot a vain thing? ^1
+**1** Why do the nations rage, and the peoples plot a vain thing? ([[Acts 4 - WMB]]) ^1
 
-**2** The kings of the earth take a stand, and the rulers take counsel together, against the LORD, and against his Anointed, saying, ^2
+**2** The kings of the earth take a stand, and the rulers take counsel together, against the LORD, and against his Anointed, saying, ([[Acts 4 - WMB]]) ^2
 
 **3** “Let’s break their bonds apart, and cast their cords from us.” ^3
 
@@ -19,7 +19,7 @@ version: WMB
 
 **6** “Yet I have set my King on my holy hill of Zion.” ^6
 
-**7** I will tell of the decree: The LORD said to me, “You are my son. Today I have become your father. ^7
+**7** I will tell of the decree: The LORD said to me, “You are my son. Today I have become your father. ([[Matthew 3 - WMB]]; [[Luke 1 - WMB]]) ^7
 
 **8** Ask of me, and I will give the nations for your inheritance, the uttermost parts of the earth for your possession. ^8
 

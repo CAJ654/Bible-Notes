@@ -11,11 +11,11 @@ version: KJV
 
 **2** Now the Jews' feast of tabernacles was at hand. ^2
 
-**3** His brethren therefore said unto him, Depart hence, and go into Judaea, that thy disciples also may see the works that thou doest. ^3
+**3** His brethren therefore said unto him, Depart hence, and go into Judaea, that thy disciples also may see the works that thou doest. ([[Mark 6 - KJV]]; [[Luke 9 - KJV]]; [[John 1 - KJV]]; [[John 7 - KJV]]) ^3
 
-**4** For there is no man that doeth any thing in secret, and he himself seeketh to be known openly. If thou do these things, shew thyself to the world. ^4
+**4** For there is no man that doeth any thing in secret, and he himself seeketh to be known openly. If thou do these things, shew thyself to the world. ([[Mark 6 - KJV]]; [[Luke 9 - KJV]]; [[John 1 - KJV]]; [[John 7 - KJV]]) ^4
 
-**5** For neither did his brethren believe in him. ^5
+**5** For neither did his brethren believe in him. ([[Mark 6 - KJV]]; [[Luke 9 - KJV]]; [[John 1 - KJV]]; [[John 7 - KJV]]) ^5
 
 **6** Then Jesus said unto them, My time is not yet come: but your time is alway ready. ^6
 
@@ -101,7 +101,7 @@ version: KJV
 
 **47** Then answered them the Pharisees, Are ye also deceived? ^47
 
-**48** Have any of the rulers or of the Pharisees believed on him? ^48
+**48** Have any of the rulers or of the Pharisees believed on him? ([[Psalms 118 - KJV]]) ^48
 
 **49** But this people who knoweth not the law are cursed. ^49
 

@@ -45,6 +45,6 @@ version: WEBU
 
 **19** This hope we have as an anchor of the soul, a hope both sure and steadfast and entering into that which is within the veil, ^19
 
-**20** where as a forerunner Jesus entered for us, having become a high priest forever after the order of Melchizedek. ^20
+**20** where as a forerunner Jesus entered for us, having become a high priest forever after the order of Melchizedek. ([[Psalms 110 - WEBU]]) ^20
 
 ← [[Hebrews 5 - WEBU]] | [[Hebrews 7 - WEBU]] →

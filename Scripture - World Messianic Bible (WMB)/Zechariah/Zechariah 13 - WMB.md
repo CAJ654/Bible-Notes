@@ -19,7 +19,7 @@ version: WMB
 
 **6** One will say to him, ‘What are these wounds between your arms?’ Then he will answer, ‘Those with which I was wounded in the house of my friends.’ ^6
 
-**7** “Awake, sword, against my shepherd, and against the man who is close to me,” says the LORD of Hosts. “Strike the shepherd, and the sheep will be scattered; and I will turn my hand against the little ones. ^7
+**7** “Awake, sword, against my shepherd, and against the man who is close to me,” says the LORD of Hosts. “Strike the shepherd, and the sheep will be scattered; and I will turn my hand against the little ones. ([[Matthew 26 - WMB]]) ^7
 
 **8** It shall happen that in all the land,” says the LORD, “two parts in it will be cut off and die; but the third will be left in it. ^8
 

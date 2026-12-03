@@ -11,9 +11,9 @@ version: WEBU
 
 **2** Grace to you and peace from God our Father and the Lord Jesus Christ. ^2
 
-**3** Blessed be the God and Father of our Lord Jesus Christ, who has blessed us with every spiritual blessing in the heavenly places in Christ, ^3
+**3** Blessed be the God and Father of our Lord Jesus Christ, who has blessed us with every spiritual blessing in the heavenly places in Christ, ([[Micah 5 - WEBU]]) ^3
 
-**4** even as he chose us in him before the foundation of the world, that we would be holy and without defect before him in love, ^4
+**4** even as he chose us in him before the foundation of the world, that we would be holy and without defect before him in love, ([[Micah 5 - WEBU]]) ^4
 
 **5** having predestined us for adoption as children through Jesus Christ to himself, according to the good pleasure of his desire, ^5
 

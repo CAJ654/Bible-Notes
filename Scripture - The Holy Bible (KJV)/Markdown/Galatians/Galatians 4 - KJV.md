@@ -13,7 +13,7 @@ version: KJV
 
 **3** Even so we, when we were children, were in bondage under the elements of the world: ^3
 
-**4** But when the fulness of the time was come, God sent forth his Son, made of a woman, made under the law, ^4
+**4** But when the fulness of the time was come, God sent forth his Son, made of a woman, made under the law, ([[Genesis 3 - KJV]]) ^4
 
 **5** To redeem them that were under the law, that we might receive the adoption of sons. ^5
 

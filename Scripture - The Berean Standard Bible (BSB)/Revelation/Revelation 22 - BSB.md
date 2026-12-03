@@ -37,7 +37,7 @@ version: BSB
 
 **15** But outside are the dogs, the sorcerers, the sexually immoral, the murderers, the idolaters, and everyone who loves and practices falsehood. ^15
 
-**16** “I, Jesus, have sent My angel to give you this testimony for the churches. I am the Root and the Offspring of David, the bright Morning Star.” ^16
+**16** “I, Jesus, have sent My angel to give you this testimony for the churches. I am the Root and the Offspring of David, the bright Morning Star.” ([[Genesis 28 - BSB]]; [[Numbers 24 - BSB]]) ^16
 
 **17** The Spirit and the bride say, “Come!” Let the one who hears say, “Come!” And let the one who is thirsty come, and the one who desires the water of life drink freely. ^17
 

@@ -37,7 +37,7 @@ version: KJV
 
 **15** For without are dogs, and sorcerers, and whoremongers, and murderers, and idolaters, and whosoever loveth and maketh a lie. ^15
 
-**16** I Jesus have sent mine angel to testify unto you these things in the churches. I am the root and the offspring of David, and the bright and morning star. ^16
+**16** I Jesus have sent mine angel to testify unto you these things in the churches. I am the root and the offspring of David, and the bright and morning star. ([[Genesis 28 - KJV]]; [[Numbers 24 - KJV]]) ^16
 
 **17** And the Spirit and the bride say, Come. And let him that heareth say, Come. And let him that is athirst come. And whosoever will, let him take the water of life freely. ^17
 

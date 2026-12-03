@@ -29,9 +29,9 @@ version: KJV
 
 **11** And it was broken in that day: and so the poor of the flock that waited upon me knew that it was the word of the LORD. ^11
 
-**12** And I said unto them, If ye think good, give me my price; and if not, forbear. So they weighed for my price thirty pieces of silver. ^12
+**12** And I said unto them, If ye think good, give me my price; and if not, forbear. So they weighed for my price thirty pieces of silver. ([[Matthew 26 - KJV]]) ^12
 
-**13** And the LORD said unto me, Cast it unto the potter: a goodly price that I was prised at of them. And I took the thirty pieces of silver, and cast them to the potter in the house of the LORD. ^13
+**13** And the LORD said unto me, Cast it unto the potter: a goodly price that I was prised at of them. And I took the thirty pieces of silver, and cast them to the potter in the house of the LORD. ([[Matthew 27 - KJV]]) ^13
 
 **14** Then I cut asunder mine other staff, even Bands, that I might break the brotherhood between Judah and Israel. ^14
 

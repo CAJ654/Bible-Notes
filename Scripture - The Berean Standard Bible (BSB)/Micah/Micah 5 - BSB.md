@@ -7,9 +7,9 @@ version: BSB
 
 ← [[Micah 4 - BSB]] | [[Micah 6 - BSB]] →
 
-**1** Now, O daughter of troops, mobilize your troops; for a siege is laid against us! With a rod they will strike the cheek of the judge of Israel. ^1
+**1** Now, O daughter of troops, mobilize your troops; for a siege is laid against us! With a rod they will strike the cheek of the judge of Israel. ([[John 1 - BSB]]; [[John 8 - BSB]]; [[John 14 - BSB]]; [[Ephesians 1 - BSB]]; [[Colossians 1 - BSB]]; [[Revelation 1 - BSB]]; [[Matthew 27 - BSB]]) ^1
 
-**2** But you, Bethlehem Ephrathah, who are small among the clans of Judah, out of you will come forth for Me One to be ruler over Israel—One whose origins are of old, from the days of eternity. ^2
+**2** But you, Bethlehem Ephrathah, who are small among the clans of Judah, out of you will come forth for Me One to be ruler over Israel—One whose origins are of old, from the days of eternity. ([[Matthew 2 - BSB]]; [[Luke 2 - BSB]]) ^2
 
 **3** Therefore Israel will be abandoned until she who is in labor has given birth; then the rest of His brothers will return to the children of Israel. ^3
 

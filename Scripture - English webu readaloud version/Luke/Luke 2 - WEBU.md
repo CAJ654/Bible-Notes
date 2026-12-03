@@ -13,13 +13,13 @@ version: WEBU
 
 **3** All went to enroll themselves, everyone to his own city. ^3
 
-**4** Joseph also went up from Galilee, out of the city of Nazareth, into Judea, to David’s city, which is called Bethlehem, because he was of the house and family of David, ^4
+**4** Joseph also went up from Galilee, out of the city of Nazareth, into Judea, to David’s city, which is called Bethlehem, because he was of the house and family of David, ([[Micah 5 - WEBU]]) ^4
 
-**5** to enroll himself with Mary, who was pledged to be married to him as wife, being pregnant. ^5
+**5** to enroll himself with Mary, who was pledged to be married to him as wife, being pregnant. ([[Micah 5 - WEBU]]) ^5
 
-**6** While they were there, the day had come for her to give birth. ^6
+**6** While they were there, the day had come for her to give birth. ([[Micah 5 - WEBU]]) ^6
 
-**7** She gave birth to her firstborn son. She wrapped him in bands of cloth and laid him in a feeding trough, because there was no room for them in the inn. ^7
+**7** She gave birth to her firstborn son. She wrapped him in bands of cloth and laid him in a feeding trough, because there was no room for them in the inn. ([[Micah 5 - WEBU]]) ^7
 
 **8** There were shepherds in the same country staying in the field, and keeping watch by night over their flock. ^8
 
@@ -59,29 +59,29 @@ version: WEBU
 
 **26** It had been revealed to him by the Holy Spirit that he should not see death before he had seen the Lord’s Christ. ^26
 
-**27** He came in the Spirit into the temple. When the parents brought in the child, Jesus, that they might do concerning him according to the custom of the law, ^27
+**27** He came in the Spirit into the temple. When the parents brought in the child, Jesus, that they might do concerning him according to the custom of the law, ([[Malachi 3 - WEBU]]) ^27
 
-**28** then he received him into his arms and blessed God, and said, ^28
+**28** then he received him into his arms and blessed God, and said, ([[Malachi 3 - WEBU]]) ^28
 
-**29** “Now you are releasing your servant, Master, according to your word, in peace; ^29
+**29** “Now you are releasing your servant, Master, according to your word, in peace; ([[Malachi 3 - WEBU]]) ^29
 
-**30** for my eyes have seen your salvation, ^30
+**30** for my eyes have seen your salvation, ([[Malachi 3 - WEBU]]) ^30
 
-**31** which you have prepared before the face of all peoples; ^31
+**31** which you have prepared before the face of all peoples; ([[Malachi 3 - WEBU]]) ^31
 
-**32** a light for revelation to the nations, and the glory of your people Israel.” ^32
+**32** a light for revelation to the nations, and the glory of your people Israel.” ([[Malachi 3 - WEBU]]) ^32
 
-**33** Joseph and his mother were marveling at the things which were spoken concerning him. ^33
+**33** Joseph and his mother were marveling at the things which were spoken concerning him. ([[Malachi 3 - WEBU]]) ^33
 
-**34** Simeon blessed them, and said to Mary, his mother, “Behold, this child is appointed for the falling and the rising of many in Israel, and for a sign which is spoken against. ^34
+**34** Simeon blessed them, and said to Mary, his mother, “Behold, this child is appointed for the falling and the rising of many in Israel, and for a sign which is spoken against. ([[Malachi 3 - WEBU]]) ^34
 
-**35** Yes, a sword will pierce through your own soul, that the thoughts of many hearts may be revealed.” ^35
+**35** Yes, a sword will pierce through your own soul, that the thoughts of many hearts may be revealed.” ([[Malachi 3 - WEBU]]) ^35
 
-**36** There was one Anna, a prophetess, the daughter of Phanuel, of the tribe of Asher (she was of a great age, having lived with a husband seven years from her virginity, ^36
+**36** There was one Anna, a prophetess, the daughter of Phanuel, of the tribe of Asher (she was of a great age, having lived with a husband seven years from her virginity, ([[Malachi 3 - WEBU]]) ^36
 
-**37** and she had been a widow for about eighty-four years), who didn’t depart from the temple, worshiping with fastings and petitions night and day. ^37
+**37** and she had been a widow for about eighty-four years), who didn’t depart from the temple, worshiping with fastings and petitions night and day. ([[Malachi 3 - WEBU]]) ^37
 
-**38** Coming up at that very hour, she gave thanks to the Lord, and spoke of him to all those who were looking for redemption in Jerusalem. ^38
+**38** Coming up at that very hour, she gave thanks to the Lord, and spoke of him to all those who were looking for redemption in Jerusalem. ([[Malachi 3 - WEBU]]) ^38
 
 **39** When they had accomplished all things that were according to the law of the Lord, they returned into Galilee, to their own city, Nazareth. ^39
 
@@ -95,17 +95,17 @@ version: WEBU
 
 **44** but supposing him to be in the company, they went a day’s journey; and they looked for him among their relatives and acquaintances. ^44
 
-**45** When they didn’t find him, they returned to Jerusalem, looking for him. ^45
+**45** When they didn’t find him, they returned to Jerusalem, looking for him. ([[Malachi 3 - WEBU]]) ^45
 
-**46** After three days they found him in the temple, sitting in the middle of the teachers, both listening to them and asking them questions. ^46
+**46** After three days they found him in the temple, sitting in the middle of the teachers, both listening to them and asking them questions. ([[Malachi 3 - WEBU]]) ^46
 
-**47** All who heard him were amazed at his understanding and his answers. ^47
+**47** All who heard him were amazed at his understanding and his answers. ([[Malachi 3 - WEBU]]) ^47
 
-**48** When they saw him, they were astonished; and his mother said to him, “Son, why have you treated us this way? Behold, your father and I were anxiously looking for you.” ^48
+**48** When they saw him, they were astonished; and his mother said to him, “Son, why have you treated us this way? Behold, your father and I were anxiously looking for you.” ([[Malachi 3 - WEBU]]) ^48
 
-**49** He said to them, “Why were you looking for me? Didn’t you know that I must be in my Father’s house?” ^49
+**49** He said to them, “Why were you looking for me? Didn’t you know that I must be in my Father’s house?” ([[Malachi 3 - WEBU]]) ^49
 
-**50** They didn’t understand the saying which he spoke to them. ^50
+**50** They didn’t understand the saying which he spoke to them. ([[Malachi 3 - WEBU]]) ^50
 
 **51** And he went down with them and came to Nazareth. He was subject to them, and his mother kept all these sayings in her heart. ^51
 

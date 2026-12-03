@@ -11,11 +11,11 @@ version: WMB
 
 **2** “Speak comfortably to Jerusalem, and call out to her that her warfare is accomplished, that her iniquity is pardoned, that she has received of the LORD’s hand double for all her sins.” ^2
 
-**3** The voice of one who calls out, “Prepare the way of the LORD in the wilderness! Make a level highway in the desert for our God. ^3
+**3** The voice of one who calls out, “Prepare the way of the LORD in the wilderness! Make a level highway in the desert for our God. ([[Matthew 3 - WMB]]; [[Luke 1 - WMB]]; [[Luke 3 - WMB]]) ^3
 
-**4** Every valley shall be exalted, and every mountain and hill shall be made low. The uneven shall be made level, and the rough places a plain. ^4
+**4** Every valley shall be exalted, and every mountain and hill shall be made low. The uneven shall be made level, and the rough places a plain. ([[Matthew 3 - WMB]]; [[Luke 1 - WMB]]; [[Luke 3 - WMB]]) ^4
 
-**5** The LORD’s glory shall be revealed, and all flesh shall see it together; for the mouth of the LORD has spoken it.” ^5
+**5** The LORD’s glory shall be revealed, and all flesh shall see it together; for the mouth of the LORD has spoken it.” ([[Matthew 3 - WMB]]; [[Luke 1 - WMB]]; [[Luke 3 - WMB]]) ^5
 
 **6** The voice of one saying, “Cry out!” One said, “What shall I cry?” “All flesh is like grass, and all its glory is like the flower of the field. ^6
 
@@ -27,7 +27,7 @@ version: WMB
 
 **10** Behold, the Lord GOD will come as a mighty one, and his arm will rule for him. Behold, his reward is with him, and his recompense before him. ^10
 
-**11** He will feed his flock like a shepherd. He will gather the lambs in his arm, and carry them in his bosom. He will gently lead those who have their young. ^11
+**11** He will feed his flock like a shepherd. He will gather the lambs in his arm, and carry them in his bosom. He will gently lead those who have their young. ([[Matthew 12 - WMB]]; [[Hebrews 4 - WMB]]) ^11
 
 **12** Who has measured the waters in the hollow of his hand, and marked off the sky with his span, and calculated the dust of the earth in a measuring basket, and weighed the mountains in scales, and the hills in a balance? ^12
 

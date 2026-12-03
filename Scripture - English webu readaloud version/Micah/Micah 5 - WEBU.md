@@ -7,9 +7,9 @@ version: WEBU
 
 ← [[Micah 4 - WEBU]] | [[Micah 6 - WEBU]] →
 
-**1** Now you shall gather yourself in troops, daughter of troops. He has laid siege against us. They will strike the judge of Israel with a rod on the cheek. ^1
+**1** Now you shall gather yourself in troops, daughter of troops. He has laid siege against us. They will strike the judge of Israel with a rod on the cheek. ([[John 1 - WEBU]]; [[John 8 - WEBU]]; [[John 14 - WEBU]]; [[Ephesians 1 - WEBU]]; [[Colossians 1 - WEBU]]; [[Revelation 1 - WEBU]]; [[Matthew 27 - WEBU]]) ^1
 
-**2** But you, Bethlehem Ephrathah, being small among the clans of Judah, out of you one will come out to me who is to be ruler in Israel; whose goings out are from of old, from ancient times. ^2
+**2** But you, Bethlehem Ephrathah, being small among the clans of Judah, out of you one will come out to me who is to be ruler in Israel; whose goings out are from of old, from ancient times. ([[Matthew 2 - WEBU]]; [[Luke 2 - WEBU]]) ^2
 
 **3** Therefore he will abandon them until the time that she who is in labor gives birth. Then the rest of his brothers will return to the children of Israel. ^3
 

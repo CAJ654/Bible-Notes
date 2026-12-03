@@ -53,9 +53,9 @@ version: BSB
 
 **23** Whoever hates Me hates My Father as well. ^23
 
-**24** If I had not done among them the works that no one else did, they would not be guilty of sin; but now they have seen and hated both Me and My Father. ^24
+**24** If I had not done among them the works that no one else did, they would not be guilty of sin; but now they have seen and hated both Me and My Father. ([[Isaiah 49 - BSB]]; [[Psalm 69 - BSB]]) ^24
 
-**25** But this is to fulfill what is written in their Law: ‘They hated Me without reason.’ ^25
+**25** But this is to fulfill what is written in their Law: ‘They hated Me without reason.’ ([[Isaiah 49 - BSB]]; [[Psalm 69 - BSB]]) ^25
 
 **26** When the Advocate comes, whom I will send to you from the Father—the Spirit of truth who proceeds from the Father—He will testify about Me. ^26
 

@@ -39,11 +39,11 @@ version: KJV
 
 **16** He hath said, which heard the words of God, and knew the knowledge of the most High, which saw the vision of the Almighty, falling into a trance, but having his eyes open: ^16
 
-**17** I shall see him, but not now: I shall behold him, but not nigh: there shall come a Star out of Jacob, and a Sceptre shall rise out of Israel, and shall smite the corners of Moab, and destroy all the children of Sheth. ^17
+**17** I shall see him, but not now: I shall behold him, but not nigh: there shall come a Star out of Jacob, and a Sceptre shall rise out of Israel, and shall smite the corners of Moab, and destroy all the children of Sheth. ([[Matthew 1 - KJV]]; [[Luke 3 - KJV]]; [[Revelation 22 - KJV]]) ^17
 
 **18** And Edom shall be a possession, Seir also shall be a possession for his enemies; and Israel shall do valiantly. ^18
 
-**19** Out of Jacob shall come he that shall have dominion, and shall destroy him that remaineth of the city. ^19
+**19** Out of Jacob shall come he that shall have dominion, and shall destroy him that remaineth of the city. ([[Matthew 1 - KJV]]; [[Luke 3 - KJV]]; [[Revelation 22 - KJV]]) ^19
 
 **20** And when he looked on Amalek, he took up his parable, and said, Amalek was the first of the nations; but his latter end shall be that he perish for ever. ^20
 

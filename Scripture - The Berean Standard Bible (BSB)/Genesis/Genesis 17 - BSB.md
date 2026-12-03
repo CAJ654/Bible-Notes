@@ -43,7 +43,7 @@ version: BSB
 
 **18** And Abraham said to God, “O that Ishmael might live under Your blessing!” ^18
 
-**19** But God replied, “Your wife Sarah will indeed bear you a son, and you are to name him Isaac. I will establish My covenant with him as an everlasting covenant for his descendants after him. ^19
+**19** But God replied, “Your wife Sarah will indeed bear you a son, and you are to name him Isaac. I will establish My covenant with him as an everlasting covenant for his descendants after him. ([[Matthew 1 - BSB]]; [[Luke 3 - BSB]]; [[Hebrews 11 - BSB]]) ^19
 
 **20** As for Ishmael, I have heard you, and I will surely bless him; I will make him fruitful and multiply him greatly. He will become the father of twelve rulers, and I will make him into a great nation. ^20
 

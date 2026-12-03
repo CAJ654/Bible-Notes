@@ -13,7 +13,7 @@ version: WEBU
 
 **3** I am weary with my crying. My throat is dry. My eyes fail looking for my God. ^3
 
-**4** Those who hate me without a cause are more than the hairs of my head. Those who want to cut me off, being my enemies wrongfully, are mighty. I have to restore what I didn’t take away. ^4
+**4** Those who hate me without a cause are more than the hairs of my head. Those who want to cut me off, being my enemies wrongfully, are mighty. I have to restore what I didn’t take away. ([[John 15 - WEBU]]) ^4
 
 **5** God, you know my foolishness. My sins aren’t hidden from you. ^5
 
@@ -21,11 +21,11 @@ version: WEBU
 
 **7** Because for your sake, I have borne reproach. Shame has covered my face. ^7
 
-**8** I have become a stranger to my brothers, an alien to my mother’s children. ^8
+**8** I have become a stranger to my brothers, an alien to my mother’s children. ([[Mark 6 - WEBU]]; [[Luke 9 - WEBU]]; [[John 1 - WEBU]]; [[John 7 - WEBU]]) ^8
 
 **9** For the zeal of your house consumes me. The reproaches of those who reproach you have fallen on me. ^9
 
-**10** When I wept and I fasted, that was to my reproach. ^10
+**10** When I wept and I fasted, that was to my reproach. ([[Romans 15 - WEBU]]) ^10
 
 **11** When I made sackcloth my clothing, I became a byword to them. ^11
 

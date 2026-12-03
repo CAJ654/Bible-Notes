@@ -13,7 +13,7 @@ version: WMB
 
 **3** So we also, when we were children, were held in bondage under the elemental principles of the world. ^3
 
-**4** But when the fullness of the time came, God sent out his Son, born to a woman, born under the law, ^4
+**4** But when the fullness of the time came, God sent out his Son, born to a woman, born under the law, ([[Genesis 3 - WMB]]) ^4
 
 **5** that he might redeem those who were under the law, that we might receive the adoption as children. ^5
 

@@ -7,27 +7,27 @@ version: KJV
 
 ← [[Mark 10 - KJV]] | [[Mark 12 - KJV]] →
 
-**1** And when they came nigh to Jerusalem, unto Bethphage and Bethany, at the mount of Olives, he sendeth forth two of his disciples, ^1
+**1** And when they came nigh to Jerusalem, unto Bethphage and Bethany, at the mount of Olives, he sendeth forth two of his disciples, ([[Zechariah 9 - KJV]]) ^1
 
-**2** And saith unto them, Go your way into the village over against you: and as soon as ye be entered into it, ye shall find a colt tied, whereon never man sat; loose him, and bring him. ^2
+**2** And saith unto them, Go your way into the village over against you: and as soon as ye be entered into it, ye shall find a colt tied, whereon never man sat; loose him, and bring him. ([[Zechariah 9 - KJV]]) ^2
 
-**3** And if any man say unto you, Why do ye this? say ye that the Lord hath need of him; and straightway he will send him hither. ^3
+**3** And if any man say unto you, Why do ye this? say ye that the Lord hath need of him; and straightway he will send him hither. ([[Zechariah 9 - KJV]]) ^3
 
-**4** And they went their way, and found the colt tied by the door without in a place where two ways met; and they loose him. ^4
+**4** And they went their way, and found the colt tied by the door without in a place where two ways met; and they loose him. ([[Zechariah 9 - KJV]]) ^4
 
-**5** And certain of them that stood there said unto them, What do ye, loosing the colt? ^5
+**5** And certain of them that stood there said unto them, What do ye, loosing the colt? ([[Zechariah 9 - KJV]]) ^5
 
-**6** And they said unto them even as Jesus had commanded: and they let them go. ^6
+**6** And they said unto them even as Jesus had commanded: and they let them go. ([[Zechariah 9 - KJV]]) ^6
 
-**7** And they brought the colt to Jesus, and cast their garments on him; and he sat upon him. ^7
+**7** And they brought the colt to Jesus, and cast their garments on him; and he sat upon him. ([[Zechariah 9 - KJV]]) ^7
 
-**8** And many spread their garments in the way: and others cut down branches off the trees, and strawed them in the way. ^8
+**8** And many spread their garments in the way: and others cut down branches off the trees, and strawed them in the way. ([[Zechariah 9 - KJV]]) ^8
 
-**9** And they that went before, and they that followed, cried, saying, Hosanna; Blessed is he that cometh in the name of the Lord: ^9
+**9** And they that went before, and they that followed, cried, saying, Hosanna; Blessed is he that cometh in the name of the Lord: ([[Zechariah 9 - KJV]]) ^9
 
-**10** Blessed be the kingdom of our father David, that cometh in the name of the Lord: Hosanna in the highest. ^10
+**10** Blessed be the kingdom of our father David, that cometh in the name of the Lord: Hosanna in the highest. ([[Zechariah 9 - KJV]]) ^10
 
-**11** And Jesus entered into Jerusalem, and into the temple: and when he had looked round about upon all things, and now the eventide was come, he went out unto Bethany with the twelve. ^11
+**11** And Jesus entered into Jerusalem, and into the temple: and when he had looked round about upon all things, and now the eventide was come, he went out unto Bethany with the twelve. ([[Zechariah 9 - KJV]]) ^11
 
 **12** And on the morrow, when they were come from Bethany, he was hungry: ^12
 

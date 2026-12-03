@@ -35,15 +35,15 @@ version: BSB
 
 **14** in whom we have redemption, the forgiveness of sins. ^14
 
-**15** The Son is the image of the invisible God, the firstborn over all creation. ^15
+**15** The Son is the image of the invisible God, the firstborn over all creation. ([[Micah 5 - BSB]]) ^15
 
-**16** For in Him all things were created, things in heaven and on earth, visible and invisible, whether thrones or dominions or rulers or authorities. All things were created through Him and for Him. ^16
+**16** For in Him all things were created, things in heaven and on earth, visible and invisible, whether thrones or dominions or rulers or authorities. All things were created through Him and for Him. ([[Micah 5 - BSB]]) ^16
 
-**17** He is before all things, and in Him all things hold together. ^17
+**17** He is before all things, and in Him all things hold together. ([[Micah 5 - BSB]]) ^17
 
-**18** And He is the head of the body, the church; He is the beginning and firstborn from among the dead, so that in all things He may have preeminence. ^18
+**18** And He is the head of the body, the church; He is the beginning and firstborn from among the dead, so that in all things He may have preeminence. ([[Micah 5 - BSB]]) ^18
 
-**19** For God was pleased to have all His fullness dwell in Him, ^19
+**19** For God was pleased to have all His fullness dwell in Him, ([[Micah 5 - BSB]]) ^19
 
 **20** and through Him to reconcile to Himself all things, whether things on earth or things in heaven, by making peace through the blood of His cross. ^20
 

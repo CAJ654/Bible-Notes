@@ -35,7 +35,7 @@ version: BSB
 
 **14** So the LORD God said to the serpent: “Because you have done this, cursed are you above all livestock and every beast of the field! On your belly will you go, and dust you will eat, all the days of your life. ^14
 
-**15** And I will put enmity between you and the woman, and between your seed and her seed. He will crush your head, and you will strike his heel.” ^15
+**15** And I will put enmity between you and the woman, and between your seed and her seed. He will crush your head, and you will strike his heel.” ([[Galatians 4 - BSB]]; [[1 John 3 - BSB]]) ^15
 
 **16** To the woman He said: “I will sharply increase your pain in childbirth; in pain you will bring forth children. Your desire will be for your husband, and he will rule over you.” ^16
 

@@ -29,7 +29,7 @@ version: KJV
 
 **11** And the thing was very grievous in Abraham's sight because of his son. ^11
 
-**12** And God said unto Abraham, Let it not be grievous in thy sight because of the lad, and because of thy bondwoman; in all that Sarah hath said unto thee, hearken unto her voice; for in Isaac shall thy seed be called. ^12
+**12** And God said unto Abraham, Let it not be grievous in thy sight because of the lad, and because of thy bondwoman; in all that Sarah hath said unto thee, hearken unto her voice; for in Isaac shall thy seed be called. ([[Matthew 1 - KJV]]; [[Luke 3 - KJV]]; [[Hebrews 11 - KJV]]) ^12
 
 **13** And also of the son of the bondwoman will I make a nation, because he is thy seed. ^13
 

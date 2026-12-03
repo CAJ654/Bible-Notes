@@ -15,7 +15,7 @@ version: BSB
 
 **4** I will raise up shepherds over them who will tend them, and they will no longer be afraid or dismayed, nor will any go missing, declares the LORD. ^4
 
-**5** Behold, the days are coming, declares the LORD, when I will raise up for David a righteous Branch, and He will reign wisely as King and will administer justice and righteousness in the land. ^5
+**5** Behold, the days are coming, declares the LORD, when I will raise up for David a righteous Branch, and He will reign wisely as King and will administer justice and righteousness in the land. ([[Matthew 1 - BSB]]; [[Acts 13 - BSB]]; [[Romans 1 - BSB]]) ^5
 
 **6** In His days Judah will be saved, and Israel will dwell securely. And this is His name by which He will be called: The LORD Our Righteousness. ^6
 

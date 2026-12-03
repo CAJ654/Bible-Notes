@@ -13,7 +13,7 @@ version: BSB
 
 **3** So also, when we were children, we were enslaved under the basic principles of the world. ^3
 
-**4** But when the time had fully come, God sent His Son, born of a woman, born under the law, ^4
+**4** But when the time had fully come, God sent His Son, born of a woman, born under the law, ([[Genesis 3 - BSB]]) ^4
 
 **5** to redeem those under the law, that we might receive our adoption as sons. ^5
 

@@ -31,7 +31,7 @@ version: KJV
 
 **12** Therefore it shall come to pass, when the Egyptians shall see thee, that they shall say, This is his wife: and they will kill me, but they will save thee alive. ^12
 
-**13** Say, I pray thee, thou art my sister: that it may be well with me for thy sake; and my soul shall live because of thee. ^13
+**13** Say, I pray thee, thou art my sister: that it may be well with me for thy sake; and my soul shall live because of thee. ([[Matthew 1 - KJV]]; [[Acts 3 - KJV]]; [[Galatians 3 - KJV]]) ^13
 
 **14** And it came to pass, that, when Abram was come into Egypt, the Egyptians beheld the woman that she was very fair. ^14
 

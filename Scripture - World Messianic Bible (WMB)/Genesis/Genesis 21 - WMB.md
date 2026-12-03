@@ -29,7 +29,7 @@ version: WMB
 
 **11** The thing was very grievous in Abraham’s sight on account of his son. ^11
 
-**12** God said to Abraham, “Don’t let it be grievous in your sight because of the boy, and because of your servant. In all that Sarah says to you, listen to her voice. For your offspring will be named through Isaac. ^12
+**12** God said to Abraham, “Don’t let it be grievous in your sight because of the boy, and because of your servant. In all that Sarah says to you, listen to her voice. For your offspring will be named through Isaac. ([[Matthew 1 - WMB]]; [[Luke 3 - WMB]]; [[Hebrews 11 - WMB]]) ^12
 
 **13** I will also make a nation of the son of the servant, because he is your child.” ^13
 

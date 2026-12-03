@@ -11,11 +11,11 @@ version: KJV
 
 **2** Speak ye comfortably to Jerusalem, and cry unto her, that her warfare is accomplished, that her iniquity is pardoned: for she hath received of the LORD'S hand double for all her sins. ^2
 
-**3** The voice of him that crieth in the wilderness, Prepare ye the way of the LORD, make straight in the desert a highway for our God. ^3
+**3** The voice of him that crieth in the wilderness, Prepare ye the way of the LORD, make straight in the desert a highway for our God. ([[Matthew 3 - KJV]]; [[Luke 1 - KJV]]; [[Luke 3 - KJV]]) ^3
 
-**4** Every valley shall be exalted, and every mountain and hill shall be made low: and the crooked shall be made straight, and the rough places plain: ^4
+**4** Every valley shall be exalted, and every mountain and hill shall be made low: and the crooked shall be made straight, and the rough places plain: ([[Matthew 3 - KJV]]; [[Luke 1 - KJV]]; [[Luke 3 - KJV]]) ^4
 
-**5** And the glory of the LORD shall be revealed, and all flesh shall see it together: for the mouth of the LORD hath spoken it. ^5
+**5** And the glory of the LORD shall be revealed, and all flesh shall see it together: for the mouth of the LORD hath spoken it. ([[Matthew 3 - KJV]]; [[Luke 1 - KJV]]; [[Luke 3 - KJV]]) ^5
 
 **6** The voice said, Cry. And he said, What shall I cry? All flesh is grass, and all the goodliness thereof is as the flower of the field: ^6
 
@@ -27,7 +27,7 @@ version: KJV
 
 **10** Behold, the Lord GOD will come with strong hand, and his arm shall rule for him: behold, his reward is with him, and his work before him. ^10
 
-**11** He shall feed his flock like a shepherd: he shall gather the lambs with his arm, and carry them in his bosom, and shall gently lead those that are with young. ^11
+**11** He shall feed his flock like a shepherd: he shall gather the lambs with his arm, and carry them in his bosom, and shall gently lead those that are with young. ([[Matthew 12 - KJV]]; [[Hebrews 4 - KJV]]) ^11
 
 **12** Who hath measured the waters in the hollow of his hand, and meted out heaven with the span, and comprehended the dust of the earth in a measure, and weighed the mountains in scales, and the hills in a balance? ^12
 

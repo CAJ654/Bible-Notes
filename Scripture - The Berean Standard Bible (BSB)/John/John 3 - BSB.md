@@ -73,7 +73,7 @@ version: BSB
 
 **33** Whoever accepts His testimony has certified that God is truthful. ^33
 
-**34** For the One whom God has sent speaks the words of God, for God gives the Spirit without limit. ^34
+**34** For the One whom God has sent speaks the words of God, for God gives the Spirit without limit. ([[Isaiah 11 - BSB]]; [[Isaiah 61 - BSB]]; [[Psalm 45 - BSB]]) ^34
 
 **35** The Father loves the Son and has placed all things in His hands. ^35
 

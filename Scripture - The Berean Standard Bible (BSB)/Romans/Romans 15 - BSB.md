@@ -11,7 +11,7 @@ version: BSB
 
 **2** Each of us should please his neighbor for his good, to build him up. ^2
 
-**3** For even Christ did not please Himself, but as it is written: “The insults of those who insult You have fallen on Me.” ^3
+**3** For even Christ did not please Himself, but as it is written: “The insults of those who insult You have fallen on Me.” ([[Isaiah 53 - BSB]]; [[Psalm 69 - BSB]]) ^3
 
 **4** For everything that was written in the past was written for our instruction, so that through endurance and the encouragement of the Scriptures, we might have hope. ^4
 

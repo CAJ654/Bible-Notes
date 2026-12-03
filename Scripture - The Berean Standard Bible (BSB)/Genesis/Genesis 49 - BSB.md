@@ -25,7 +25,7 @@ version: BSB
 
 **9** Judah is a young lion—my son, you return from the prey. Like a lion he crouches and lies down; like a lioness, who dares to rouse him? ^9
 
-**10** The scepter will not depart from Judah, nor the staff from between his feet, until Shiloh comes and the allegiance of the nations is his. ^10
+**10** The scepter will not depart from Judah, nor the staff from between his feet, until Shiloh comes and the allegiance of the nations is his. ([[Matthew 1 - BSB]]; [[Luke 3 - BSB]]; [[Hebrews 7 - BSB]]) ^10
 
 **11** He ties his donkey to the vine, his colt to the choicest branch. He washes his garments in wine, his robes in the blood of grapes. ^11
 

@@ -23,7 +23,7 @@ version: KJV
 
 **8** An evil disease, say they, cleaveth fast unto him: and now that he lieth he shall rise up no more. ^8
 
-**9** Yea, mine own familiar friend, in whom I trusted, which did eat of my bread, hath lifted up his heel against me. ^9
+**9** Yea, mine own familiar friend, in whom I trusted, which did eat of my bread, hath lifted up his heel against me. ([[Matthew 26 - KJV]]; [[John 13 - KJV]]; [[Acts 1 - KJV]]) ^9
 
 **10** But thou, O LORD, be merciful unto me, and raise me up, that I may requite them. ^10
 

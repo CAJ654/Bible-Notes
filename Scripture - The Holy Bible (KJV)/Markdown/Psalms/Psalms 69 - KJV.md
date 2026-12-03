@@ -13,7 +13,7 @@ version: KJV
 
 **3** I am weary of my crying: my throat is dried: mine eyes fail while I wait for my God. ^3
 
-**4** They that hate me without a cause are more than the hairs of mine head: they that would destroy me, being mine enemies wrongfully, are mighty: then I restored that which I took not away. ^4
+**4** They that hate me without a cause are more than the hairs of mine head: they that would destroy me, being mine enemies wrongfully, are mighty: then I restored that which I took not away. ([[John 15 - KJV]]) ^4
 
 **5** O God, thou knowest my foolishness; and my sins are not hid from thee. ^5
 
@@ -21,11 +21,11 @@ version: KJV
 
 **7** Because for thy sake I have borne reproach; shame hath covered my face. ^7
 
-**8** I am become a stranger unto my brethren, and an alien unto my mother's children. ^8
+**8** I am become a stranger unto my brethren, and an alien unto my mother's children. ([[Mark 6 - KJV]]; [[Luke 9 - KJV]]; [[John 1 - KJV]]; [[John 7 - KJV]]) ^8
 
 **9** For the zeal of thine house hath eaten me up; and the reproaches of them that reproached thee are fallen upon me. ^9
 
-**10** When I wept, and chastened my soul with fasting, that was to my reproach. ^10
+**10** When I wept, and chastened my soul with fasting, that was to my reproach. ([[Romans 15 - KJV]]) ^10
 
 **11** I made sackcloth also my garment; and I became a proverb to them. ^11
 

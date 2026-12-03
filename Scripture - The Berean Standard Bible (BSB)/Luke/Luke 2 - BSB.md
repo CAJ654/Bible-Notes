@@ -13,13 +13,13 @@ version: BSB
 
 **3** And everyone went to his own town to register. ^3
 
-**4** So Joseph also went up from Nazareth in Galilee to Judea, to the city of David called Bethlehem, since he was from the house and line of David. ^4
+**4** So Joseph also went up from Nazareth in Galilee to Judea, to the city of David called Bethlehem, since he was from the house and line of David. ([[Micah 5 - BSB]]) ^4
 
-**5** He went there to register with Mary, who was pledged to him in marriage and was expecting a child. ^5
+**5** He went there to register with Mary, who was pledged to him in marriage and was expecting a child. ([[Micah 5 - BSB]]) ^5
 
-**6** While they were there, the time came for her Child to be born. ^6
+**6** While they were there, the time came for her Child to be born. ([[Micah 5 - BSB]]) ^6
 
-**7** And she gave birth to her firstborn, a Son. She wrapped Him in swaddling cloths and laid Him in a manger, because there was no room for them in the inn. ^7
+**7** And she gave birth to her firstborn, a Son. She wrapped Him in swaddling cloths and laid Him in a manger, because there was no room for them in the inn. ([[Micah 5 - BSB]]) ^7
 
 **8** And there were shepherds residing in the fields nearby, keeping watch over their flocks by night. ^8
 
@@ -59,29 +59,29 @@ version: BSB
 
 **26** The Holy Spirit had revealed to him that he would not see death before he had seen the Lord’s Christ. ^26
 
-**27** Led by the Spirit, he went into the temple courts. And when the parents brought in the child Jesus to do for Him what was customary under the Law, ^27
+**27** Led by the Spirit, he went into the temple courts. And when the parents brought in the child Jesus to do for Him what was customary under the Law, ([[Malachi 3 - BSB]]) ^27
 
-**28** Simeon took Him in his arms and blessed God, saying: ^28
+**28** Simeon took Him in his arms and blessed God, saying: ([[Malachi 3 - BSB]]) ^28
 
-**29** “Sovereign Lord, as You have promised, You now dismiss Your servant in peace. ^29
+**29** “Sovereign Lord, as You have promised, You now dismiss Your servant in peace. ([[Malachi 3 - BSB]]) ^29
 
-**30** For my eyes have seen Your salvation, ^30
+**30** For my eyes have seen Your salvation, ([[Malachi 3 - BSB]]) ^30
 
-**31** which You have prepared in the sight of all people, ^31
+**31** which You have prepared in the sight of all people, ([[Malachi 3 - BSB]]) ^31
 
-**32** a light for revelation to the Gentiles, and for glory to Your people Israel.” ^32
+**32** a light for revelation to the Gentiles, and for glory to Your people Israel.” ([[Malachi 3 - BSB]]) ^32
 
-**33** The Child’s father and mother were amazed at what was spoken about Him. ^33
+**33** The Child’s father and mother were amazed at what was spoken about Him. ([[Malachi 3 - BSB]]) ^33
 
-**34** Then Simeon blessed them and said to His mother Mary: “Behold, this Child is appointed to cause the rise and fall of many in Israel, and to be a sign that will be spoken against, ^34
+**34** Then Simeon blessed them and said to His mother Mary: “Behold, this Child is appointed to cause the rise and fall of many in Israel, and to be a sign that will be spoken against, ([[Malachi 3 - BSB]]) ^34
 
-**35** so that the thoughts of many hearts will be revealed—and a sword will pierce your soul as well.” ^35
+**35** so that the thoughts of many hearts will be revealed—and a sword will pierce your soul as well.” ([[Malachi 3 - BSB]]) ^35
 
-**36** There was also a prophetess named Anna, the daughter of Phanuel, of the tribe of Asher, who was well along in years. She had been married for seven years, ^36
+**36** There was also a prophetess named Anna, the daughter of Phanuel, of the tribe of Asher, who was well along in years. She had been married for seven years, ([[Malachi 3 - BSB]]) ^36
 
-**37** and then was a widow to the age of eighty-four. She never left the temple, but worshiped night and day, fasting and praying. ^37
+**37** and then was a widow to the age of eighty-four. She never left the temple, but worshiped night and day, fasting and praying. ([[Malachi 3 - BSB]]) ^37
 
-**38** Coming forward at that moment, she gave thanks to God and spoke about the Child to all who were waiting for the redemption of Jerusalem. ^38
+**38** Coming forward at that moment, she gave thanks to God and spoke about the Child to all who were waiting for the redemption of Jerusalem. ([[Malachi 3 - BSB]]) ^38
 
 **39** When Jesus’ parents had done everything required by the Law of the Lord, they returned to Galilee, to their own town of Nazareth. ^39
 
@@ -95,17 +95,17 @@ version: BSB
 
 **44** Assuming He was in their company, they traveled on for a day before they began to look for Him among their relatives and friends. ^44
 
-**45** When they could not find Him, they returned to Jerusalem to search for Him. ^45
+**45** When they could not find Him, they returned to Jerusalem to search for Him. ([[Malachi 3 - BSB]]) ^45
 
-**46** Finally, after three days they found Him in the temple courts, sitting among the teachers, listening to them and asking them questions. ^46
+**46** Finally, after three days they found Him in the temple courts, sitting among the teachers, listening to them and asking them questions. ([[Malachi 3 - BSB]]) ^46
 
-**47** And all who heard Him were astounded at His understanding and His answers. ^47
+**47** And all who heard Him were astounded at His understanding and His answers. ([[Malachi 3 - BSB]]) ^47
 
-**48** When His parents saw Him, they were astonished. “Child, why have You done this to us?” His mother asked. “Your father and I have been anxiously searching for You.” ^48
+**48** When His parents saw Him, they were astonished. “Child, why have You done this to us?” His mother asked. “Your father and I have been anxiously searching for You.” ([[Malachi 3 - BSB]]) ^48
 
-**49** “Why were you looking for Me?” He asked. “Did you not know that I had to be in My Father’s house?” ^49
+**49** “Why were you looking for Me?” He asked. “Did you not know that I had to be in My Father’s house?” ([[Malachi 3 - BSB]]) ^49
 
-**50** But they did not understand the statement He was making to them. ^50
+**50** But they did not understand the statement He was making to them. ([[Malachi 3 - BSB]]) ^50
 
 **51** Then He went down to Nazareth with them and was obedient to them. But His mother treasured up all these things in her heart. ^51
 

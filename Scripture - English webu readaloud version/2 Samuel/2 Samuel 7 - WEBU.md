@@ -29,7 +29,7 @@ version: WEBU
 
 **11** and as from the day that I commanded judges to be over my people Israel. I will cause you to rest from all your enemies. Moreover the LORD tells you that the LORD will make you a house. ^11
 
-**12** When your days are fulfilled and you sleep with your fathers, I will set up your offspring after you, who will proceed out of your body, and I will establish his kingdom. ^12
+**12** When your days are fulfilled and you sleep with your fathers, I will set up your offspring after you, who will proceed out of your body, and I will establish his kingdom. ([[Matthew 1 - WEBU]]; [[Acts 13 - WEBU]]; [[Romans 1 - WEBU]]) ^12
 
 **13** He will build a house for my name, and I will establish the throne of his kingdom forever. ^13
 

@@ -35,15 +35,15 @@ version: WEBU
 
 **14** in whom we have our redemption, the forgiveness of our sins. ^14
 
-**15** He is the image of the invisible God, the firstborn of all creation. ^15
+**15** He is the image of the invisible God, the firstborn of all creation. ([[Micah 5 - WEBU]]) ^15
 
-**16** For by him all things were created in the heavens and on the earth, visible things and invisible things, whether thrones or dominions or principalities or powers. All things have been created through him and for him. ^16
+**16** For by him all things were created in the heavens and on the earth, visible things and invisible things, whether thrones or dominions or principalities or powers. All things have been created through him and for him. ([[Micah 5 - WEBU]]) ^16
 
-**17** He is before all things, and in him all things are held together. ^17
+**17** He is before all things, and in him all things are held together. ([[Micah 5 - WEBU]]) ^17
 
-**18** He is the head of the body, the assembly, who is the beginning, the firstborn from the dead, that in all things he might have the preeminence. ^18
+**18** He is the head of the body, the assembly, who is the beginning, the firstborn from the dead, that in all things he might have the preeminence. ([[Micah 5 - WEBU]]) ^18
 
-**19** For all the fullness was pleased to dwell in him, ^19
+**19** For all the fullness was pleased to dwell in him, ([[Micah 5 - WEBU]]) ^19
 
 **20** and through him to reconcile all things to himself by him, whether things on the earth or things in the heavens, having made peace through the blood of his cross. ^20
 

@@ -29,11 +29,11 @@ version: KJV
 
 **11** Wickedness is in the midst thereof: deceit and guile depart not from her streets. ^11
 
-**12** For it was not an enemy that reproached me; then I could have borne it: neither was it he that hated me that did magnify himself against me; then I would have hid myself from him: ^12
+**12** For it was not an enemy that reproached me; then I could have borne it: neither was it he that hated me that did magnify himself against me; then I would have hid myself from him: ([[Matthew 26 - KJV]]; [[John 13 - KJV]]; [[Acts 1 - KJV]]) ^12
 
-**13** But it was thou, a man mine equal, my guide, and mine acquaintance. ^13
+**13** But it was thou, a man mine equal, my guide, and mine acquaintance. ([[Matthew 26 - KJV]]; [[John 13 - KJV]]; [[Acts 1 - KJV]]) ^13
 
-**14** We took sweet counsel together, and walked unto the house of God in company. ^14
+**14** We took sweet counsel together, and walked unto the house of God in company. ([[Matthew 26 - KJV]]; [[John 13 - KJV]]; [[Acts 1 - KJV]]) ^14
 
 **15** Let death seize upon them, and let them go down quick into hell: for wickedness is in their dwellings, and among them. ^15
 

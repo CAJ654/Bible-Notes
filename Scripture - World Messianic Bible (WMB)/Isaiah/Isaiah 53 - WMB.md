@@ -9,9 +9,9 @@ version: WMB
 
 **1** Who has believed our message? To whom has the LORD’s arm been revealed? ^1
 
-**2** For he grew up before him as a tender plant, and as a root out of dry ground. He has no good looks or majesty. When we see him, there is no beauty that we should desire him. ^2
+**2** For he grew up before him as a tender plant, and as a root out of dry ground. He has no good looks or majesty. When we see him, there is no beauty that we should desire him. ([[Mark 6 - WMB]]; [[Luke 9 - WMB]]; [[John 1 - WMB]]; [[John 7 - WMB]]) ^2
 
-**3** He was despised and rejected by men, a man of suffering and acquainted with disease. He was despised as one from whom men hide their face; and we didn’t respect him. ^3
+**3** He was despised and rejected by men, a man of suffering and acquainted with disease. He was despised as one from whom men hide their face; and we didn’t respect him. ([[Mark 6 - WMB]]; [[Luke 9 - WMB]]; [[John 1 - WMB]]; [[John 7 - WMB]])  ^3
 
 **4** Surely he has borne our sickness and carried our suffering; yet we considered him plagued, struck by God, and afflicted. ^4
 
@@ -23,10 +23,10 @@ version: WMB
 
 **8** He was taken away by oppression and judgment. As for his generation, who considered that he was cut off out of the land of the living and stricken for the disobedience of my people? ^8
 
-**9** They made his grave with the wicked, and with a rich man in his death, although he had done no violence, nor was any deceit in his mouth. ^9
+**9** They made his grave with the wicked, and with a rich man in his death, although he had done no violence, nor was any deceit in his mouth. ([[1 Peter 2 - WMB]]) ^9
 
 **10** Yet it pleased the LORD to bruise him. He has caused him to suffer. When you make his soul an offering for sin, he will see his offspring. He will prolong his days and the LORD’s pleasure will prosper in his hand. ^10
 
-**11** After the suffering of his soul, he will see the light and be satisfied. My righteous servant will justify many by the knowledge of himself; and he will bear their iniquities. ^11
+**11** After the suffering of his soul, he will see the light and be satisfied. My righteous servant will justify many by the knowledge of himself; and he will bear their iniquities. ([[Romans 15 - WMB]]) ^11
 
-**12** Therefore I will give him a portion with the great. He will divide the plunder with the strong, because he poured out his soul to death and was counted with the transgressors; yet he bore the sins of many and made intercession for the transgressors. ^12
+**12** Therefore I will give him a portion with the great. He will divide the plunder with the strong, because he poured out his soul to death and was counted with the transgressors; yet he bore the sins of many and made intercession for the transgressors. ([[Romans 15 - WMB]]) ^12

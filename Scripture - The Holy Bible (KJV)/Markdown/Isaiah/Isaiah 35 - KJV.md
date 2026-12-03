@@ -15,9 +15,9 @@ version: KJV
 
 **4** Say to them that are of a fearful heart, Be strong, fear not: behold, your God will come with vengeance, even God with a recompence; he will come and save you. ^4
 
-**5** Then the eyes of the blind shall be opened, and the ears of the deaf shall be unstopped. ^5
+**5** Then the eyes of the blind shall be opened, and the ears of the deaf shall be unstopped. ([[Matthew 11 - KJV]]; [[Matthew (Mattityahu)]]; [[Luke]]; [[Mark]]; [[John (Yochanan)]]) ^5
 
-**6** Then shall the lame man leap as an hart, and the tongue of the dumb sing: for in the wilderness shall waters break out, and streams in the desert. ^6
+**6** Then shall the lame man leap as an hart, and the tongue of the dumb sing: for in the wilderness shall waters break out, and streams in the desert. ([[Matthew 11 - KJV]]; [[Matthew (Mattityahu)]]; [[Luke]]; [[Mark]]; [[John (Yochanan)]]) ^6
 
 **7** And the parched ground shall become a pool, and the thirsty land springs of water: in the habitation of dragons, where each lay, shall be grass with reeds and rushes. ^7
 

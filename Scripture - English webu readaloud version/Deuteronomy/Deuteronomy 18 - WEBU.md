@@ -35,13 +35,13 @@ version: WEBU
 
 **14** For these nations that you shall dispossess listen to those who practice sorcery and to diviners; but as for you, the LORD your God has not allowed you so to do. ^14
 
-**15** The LORD your God will raise up to you a prophet from among you, of your brothers, like me. You shall listen to him. ^15
+**15** The LORD your God will raise up to you a prophet from among you, of your brothers, like me. You shall listen to him. ([[Acts 3 - WEBU]]) ^15
 
 **16** This is according to all that you desired of the LORD your God in Horeb in the day of the assembly, saying, “Let me not hear again the LORD my God’s voice, neither let me see this great fire any more, that I not die.” ^16
 
 **17** The LORD said to me, “They have well said that which they have spoken. ^17
 
-**18** I will raise them up a prophet from among their brothers, like you. I will put my words in his mouth, and he shall speak to them all that I shall command him. ^18
+**18** I will raise them up a prophet from among their brothers, like you. I will put my words in his mouth, and he shall speak to them all that I shall command him. ([[Acts 3 - WEBU]]) ^18
 
 **19** It shall happen, that whoever will not listen to my words which he shall speak in my name, I will require it of him. ^19
 

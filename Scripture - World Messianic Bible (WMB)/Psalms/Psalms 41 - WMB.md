@@ -23,7 +23,7 @@ version: WMB
 
 **8** “An evil disease”, they say, “has afflicted him. Now that he lies he shall rise up no more.” ^8
 
-**9** Yes, my own familiar friend, in whom I trusted, who ate bread with me, has lifted up his heel against me. ^9
+**9** Yes, my own familiar friend, in whom I trusted, who ate bread with me, has lifted up his heel against me. ([[Matthew 26 - WMB]]; [[John 13 - WMB]]; [[Acts 1 - WMB]]) ^9
 
 **10** But you, LORD, have mercy on me, and raise me up, that I may repay them. ^10
 

@@ -7,17 +7,17 @@ version: BSB
 
 ← [[Luke 2 - BSB]] | [[Luke 4 - BSB]] →
 
-**1** In the fifteenth year of the reign of Tiberius Caesar, while Pontius Pilate was governor of Judea, Herod tetrarch of Galilee, his brother Philip tetrarch of Ituraea and Trachonitis, and Lysanias tetrarch of Abilene, ^1
+**1** In the fifteenth year of the reign of Tiberius Caesar, while Pontius Pilate was governor of Judea, Herod tetrarch of Galilee, his brother Philip tetrarch of Ituraea and Trachonitis, and Lysanias tetrarch of Abilene, ([[Daniel 9 - BSB]]) ^1
 
-**2** during the high priesthood of Annas and Caiaphas, the word of God came to John son of Zechariah in the wilderness. ^2
+**2** during the high priesthood of Annas and Caiaphas, the word of God came to John son of Zechariah in the wilderness. ([[Isaiah 40 - BSB]]; [[Malachi 3 - BSB]]) ^2
 
-**3** He went into all the region around the Jordan, preaching a baptism of repentance for the forgiveness of sins, ^3
+**3** He went into all the region around the Jordan, preaching a baptism of repentance for the forgiveness of sins, ([[Isaiah 40 - BSB]]; [[Malachi 3 - BSB]]) ^3
 
-**4** as it is written in the book of the words of Isaiah the prophet: “A voice of one calling in the wilderness, ‘Prepare the way for the Lord, make straight paths for Him. ^4
+**4** as it is written in the book of the words of Isaiah the prophet: “A voice of one calling in the wilderness, ‘Prepare the way for the Lord, make straight paths for Him. ([[Isaiah 40 - BSB]]; [[Malachi 3 - BSB]]) ^4
 
-**5** Every valley shall be filled in, and every mountain and hill made low. The crooked ways shall be made straight, and the rough ways smooth. ^5
+**5** Every valley shall be filled in, and every mountain and hill made low. The crooked ways shall be made straight, and the rough ways smooth. ([[Isaiah 40 - BSB]]; [[Malachi 3 - BSB]]) ^5
 
-**6** And all humanity will see God’s salvation.’” ^6
+**6** And all humanity will see God’s salvation.’” ([[Isaiah 40 - BSB]]; [[Malachi 3 - BSB]]) ^6
 
 **7** Then John said to the crowds coming out to be baptized by him, “You brood of vipers, who warned you to flee from the coming wrath? ^7
 
@@ -51,7 +51,7 @@ version: BSB
 
 **22** and the Holy Spirit descended on Him in a bodily form like a dove. And a voice came from heaven: “You are My beloved Son; in You I am well pleased.” ^22
 
-**23** Jesus Himself was about thirty years old when He began His ministry. He was regarded as the son of Joseph, the son of Heli, ^23
+**23** Jesus Himself was about thirty years old when He began His ministry. He was regarded as the son of Joseph, the son of Heli, ([[Daniel 9 - BSB]]) ^23
 
 **24** the son of Matthat, the son of Levi, the son of Melchi, the son of Jannai, the son of Joseph, ^24
 
@@ -73,7 +73,7 @@ version: BSB
 
 **33** the son of Amminadab, the son of Admin, the son of Arni, the son of Hezron, the son of Perez, the son of Judah, ^33
 
-**34** the son of Jacob, the son of Isaac, the son of Abraham, the son of Terah, the son of Nahor, ^34
+**34** the son of Jacob, the son of Isaac, the son of Abraham, the son of Terah, the son of Nahor, ([[Genesis 17 - BSB]]; [[Genesis 21 - BSB]]; [[Genesis 28 - BSB]]; [[Genesis 49 - BSB]]; [[Numbers 24 - BSB]]) ^34
 
 **35** the son of Serug, the son of Reu, the son of Peleg, the son of Eber, the son of Shelah, ^35
 

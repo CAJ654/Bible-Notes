@@ -13,7 +13,7 @@ version: BSB
 
 **3** Your people shall be willing on Your day of battle. Arrayed in holy splendor, from the womb of the dawn, to You belongs the dew of Your youth. ^3
 
-**4** The LORD has sworn and will not change His mind: “You are a priest forever in the order of Melchizedek.” ^4
+**4** The LORD has sworn and will not change His mind: “You are a priest forever in the order of Melchizedek.” ([[Hebrews 5 - BSB]]; [[Hebrews 6 - BSB]]; [[Hebrews 7 - BSB]]) ^4
 
 **5** The Lord is at Your right hand; He will crush kings in the day of His wrath. ^5
 

@@ -4,7 +4,6 @@ chapter: 1
 version: KJV
 ---
 # Genesis 1 (KJV)
-
 [[Genesis 2 - KJV]] →
 
 **1** In the beginning God created the heaven and the earth. ^1

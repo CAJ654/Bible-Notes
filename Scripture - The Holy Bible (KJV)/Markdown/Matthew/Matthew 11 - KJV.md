@@ -15,7 +15,7 @@ version: KJV
 
 **4** Jesus answered and said unto them, Go and shew John again those things which ye do hear and see: ^4
 
-**5** The blind receive their sight, and the lame walk, the lepers are cleansed, and the deaf hear, the dead are raised up, and the poor have the gospel preached to them. ^5
+**5** The blind receive their sight, and the lame walk, the lepers are cleansed, and the deaf hear, the dead are raised up, and the poor have the gospel preached to them. ([[Isaiah 35 - KJV]]; [[Isaiah 42 - KJV]]) ^5
 
 **6** And blessed is he, whosoever shall not be offended in me. ^6
 

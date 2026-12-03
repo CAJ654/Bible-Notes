@@ -7,11 +7,11 @@ version: WEBU
 
 ← [[Matthew 2 - WEBU]] | [[Matthew 4 - WEBU]] →
 
-**1** In those days, John the Baptizer came, preaching in the wilderness of Judea, saying, ^1
+**1** In those days, John the Baptizer came, preaching in the wilderness of Judea, saying, ([[Isaiah 40 - WEBU]]; [[Malachi 3 - WEBU]]; [[Isaiah 11 - WEBU]]; [[Isaiah 61 - WEBU]]; [[Psalms 45 - WEBU]]) ^1
 
-**2** “Repent, for the Kingdom of Heaven is at hand!” ^2
+**2** “Repent, for the Kingdom of Heaven is at hand!” ([[Isaiah 40 - WEBU]]; [[Malachi 3 - WEBU]]; [[Isaiah 11 - WEBU]]; [[Isaiah 61 - WEBU]]; [[Psalms 45 - WEBU]]) ^2
 
-**3** For this is he who was spoken of by Isaiah the prophet, saying, “The voice of one crying in the wilderness, make the way of the Lord ready! Make his paths straight!” ^3
+**3** For this is he who was spoken of by Isaiah the prophet, saying, “The voice of one crying in the wilderness, make the way of the Lord ready! Make his paths straight!” ([[Isaiah 40 - WEBU]]; [[Malachi 3 - WEBU]]; [[Isaiah 11 - WEBU]]; [[Isaiah 61 - WEBU]]; [[Psalms 45 - WEBU]]) ^3
 
 **4** Now John himself wore clothing made of camel’s hair with a leather belt around his waist. His food was locusts and wild honey. ^4
 
@@ -37,8 +37,8 @@ version: WEBU
 
 **15** But Jesus, answering, said to him, “Allow it now, for this is the fitting way for us to fulfill all righteousness.” Then he allowed him. ^15
 
-**16** Jesus, when he was baptized, went up directly from the water: and behold, the heavens were opened to him. He saw the Spirit of God descending as a dove, and coming on him. ^16
+**16** Jesus, when he was baptized, went up directly from the water: and behold, the heavens were opened to him. He saw the Spirit of God descending as a dove, and coming on him. ([[Isaiah 11 - WEBU]]; [[Isaiah 61 - WEBU]]; [[Psalms 45 - WEBU]]) ^16
 
-**17** Behold, a voice out of the heavens said, “This is my beloved Son, with whom I am well pleased.” ^17
+**17** Behold, a voice out of the heavens said, “This is my beloved Son, with whom I am well pleased.” ([[Psalms 2 - WEBU]]; [[Proverbs 30 - WEBU]]) ^17
 
 ← [[Matthew 2 - WEBU]] | [[Matthew 4 - WEBU]] →

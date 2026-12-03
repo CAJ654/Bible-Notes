@@ -11,7 +11,7 @@ version: WEBU
 
 **2** Let each one of us please his neighbor for that which is good, to be building him up. ^2
 
-**3** For even Christ didn’t please himself. But, as it is written, “The reproaches of those who reproached you fell on me.” ^3
+**3** For even Christ didn’t please himself. But, as it is written, “The reproaches of those who reproached you fell on me.” ([[Isaiah 53 - WEBU]]; [[Psalms 69 - WEBU]]) ^3
 
 **4** For whatever things were written before were written for our learning, that through perseverance and through encouragement of the Scriptures we might have hope. ^4
 

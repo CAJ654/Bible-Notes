@@ -49,7 +49,7 @@ version: BSB
 
 **21** For to this you were called, because Christ also suffered for you, leaving you an example, that you should follow in His footsteps: ^21
 
-**22** “He committed no sin, and no deceit was found in His mouth.” ^22
+**22** “He committed no sin, and no deceit was found in His mouth.” ([[Isaiah 53 - BSB]]) ^22
 
 **23** When they heaped abuse on Him, He did not retaliate; when He suffered, He made no threats, but entrusted Himself to Him who judges justly. ^23
 

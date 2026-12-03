@@ -21,7 +21,7 @@ version: KJV
 
 **7** Thou lovest righteousness, and hatest wickedness: therefore God, thy God, hath anointed thee with the oil of gladness above thy fellows. ^7
 
-**8** All thy garments smell of myrrh, and aloes, and cassia, out of the ivory palaces, whereby they have made thee glad. ^8
+**8** All thy garments smell of myrrh, and aloes, and cassia, out of the ivory palaces, whereby they have made thee glad. ([[Matthew 3 - KJV]]; [[John 3 - KJV]]; [[Acts 10 - KJV]]) ^8
 
 **9** Kings' daughters were among thy honourable women: upon thy right hand did stand the queen in gold of Ophir. ^9
 

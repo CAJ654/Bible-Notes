@@ -53,9 +53,9 @@ version: KJV
 
 **23** He that hateth me hateth my Father also. ^23
 
-**24** If I had not done among them the works which none other man did, they had not had sin: but now have they both seen and hated both me and my Father. ^24
+**24** If I had not done among them the works which none other man did, they had not had sin: but now have they both seen and hated both me and my Father. ([[Isaiah 49 - KJV]]; [[Psalms 69 - KJV]]) ^24
 
-**25** But this cometh to pass, that the word might be fulfilled that is written in their law, They hated me without a cause. ^25
+**25** But this cometh to pass, that the word might be fulfilled that is written in their law, They hated me without a cause. ([[Isaiah 49 - KJV]]; [[Psalms 69 - KJV]]) ^25
 
 **26** But when the Comforter is come, whom I will send unto you from the Father, even the Spirit of truth, which proceedeth from the Father, he shall testify of me: ^26
 

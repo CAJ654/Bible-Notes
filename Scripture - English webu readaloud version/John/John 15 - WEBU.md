@@ -53,9 +53,9 @@ version: WEBU
 
 **23** He who hates me, hates my Father also. ^23
 
-**24** If I hadn’t done among them the works which no one else did, they wouldn’t have had sin. But now they have seen and also hated both me and my Father. ^24
+**24** If I hadn’t done among them the works which no one else did, they wouldn’t have had sin. But now they have seen and also hated both me and my Father. ([[Isaiah 49 - WEBU]]; [[Psalms 69 - WEBU]]) ^24
 
-**25** But this happened so that the word may be fulfilled which was written in their law, ‘They hated me without a cause.’ ^25
+**25** But this happened so that the word may be fulfilled which was written in their law, ‘They hated me without a cause.’ ([[Isaiah 49 - WEBU]]; [[Psalms 69 - WEBU]]) ^25
 
 **26** “When the Counselor has come, whom I will send to you from the Father, the Spirit of truth, who proceeds from the Father, he will testify about me. ^26
 

@@ -7,9 +7,9 @@ version: WMB
 
 ← [[Micah 4 - WMB]] | [[Micah 6 - WMB]] →
 
-**1** Now you shall gather yourself in troops, daughter of troops. He has laid siege against us. They will strike the judge of Israel with a rod on the cheek. ^1
+**1** Now you shall gather yourself in troops, daughter of troops. He has laid siege against us. They will strike the judge of Israel with a rod on the cheek. ([[John 1 - WMB]]; [[John 8 - WMB]]; [[John 14 - WMB]]; [[Ephesians 1 - WMB]]; [[Colossians 1 - WMB]]; [[Revelation 1 - WMB]]; [[Matthew 27 - WMB]]) ^1
 
-**2** But you, Bethlehem Ephrathah, being small among the clans of Judah, out of you one will come out to me who is to be ruler in Israel; whose goings out are from of old, from ancient times. ^2
+**2** But you, Bethlehem Ephrathah, being small among the clans of Judah, out of you one will come out to me who is to be ruler in Israel; whose goings out are from of old, from ancient times. ([[Matthew 2 - WMB]]; [[Luke 2 - WMB]]) ^2
 
 **3** Therefore he will abandon them until the time that she who is in labor gives birth. Then the rest of his brothers will return to the children of Israel. ^3
 

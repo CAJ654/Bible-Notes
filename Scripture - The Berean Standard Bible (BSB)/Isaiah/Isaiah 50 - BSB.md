@@ -17,7 +17,7 @@ version: BSB
 
 **5** The Lord GOD has opened My ears, and I have not been rebellious, nor have I turned back. ^5
 
-**6** I offered My back to those who struck Me, and My cheeks to those who tore out My beard. I did not hide My face from scorn and spittle. ^6
+**6** I offered My back to those who struck Me, and My cheeks to those who tore out My beard. I did not hide My face from scorn and spittle. ([[Matthew 26 - BSB]]; [[Matthew 27 - BSB]]) ^6
 
 **7** Because the Lord GOD helps Me, I have not been disgraced; therefore I have set My face like flint, and I know that I will not be put to shame. ^7
 

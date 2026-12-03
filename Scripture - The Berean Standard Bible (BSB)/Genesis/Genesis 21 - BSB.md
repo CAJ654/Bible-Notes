@@ -29,7 +29,7 @@ version: BSB
 
 **11** Now this matter distressed Abraham greatly because it concerned his son Ishmael. ^11
 
-**12** But God said to Abraham, “Do not be distressed about the boy and your maidservant. Listen to everything that Sarah tells you, for through Isaac your offspring will be reckoned. ^12
+**12** But God said to Abraham, “Do not be distressed about the boy and your maidservant. Listen to everything that Sarah tells you, for through Isaac your offspring will be reckoned. ([[Matthew 1 - BSB]]; [[Luke 3 - BSB]]; [[Hebrews 11 - BSB]]) ^12
 
 **13** But I will also make a nation of the slave woman’s son, because he is your offspring.” ^13
 

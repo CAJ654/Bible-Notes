@@ -7,17 +7,17 @@ version: WEBU
 
 ← [[Luke 2 - WEBU]] | [[Luke 4 - WEBU]] →
 
-**1** Now in the fifteenth year of the reign of Tiberius Caesar, Pontius Pilate being governor of Judea, and Herod being tetrarch of Galilee, and his brother Philip tetrarch of the region of Ituraea and Trachonitis, and Lysanias tetrarch of Abilene, ^1
+**1** Now in the fifteenth year of the reign of Tiberius Caesar, Pontius Pilate being governor of Judea, and Herod being tetrarch of Galilee, and his brother Philip tetrarch of the region of Ituraea and Trachonitis, and Lysanias tetrarch of Abilene, ([[Daniel 9 - WEBU]]) ^1
 
-**2** during the high priesthood of Annas and Caiaphas, the word of God came to John, the son of Zacharias, in the wilderness. ^2
+**2** during the high priesthood of Annas and Caiaphas, the word of God came to John, the son of Zacharias, in the wilderness. ([[Isaiah 40 - WEBU]]; [[Malachi 3 - WEBU]]) ^2
 
-**3** He came into all the region around the Jordan, preaching the baptism of repentance for remission of sins. ^3
+**3** He came into all the region around the Jordan, preaching the baptism of repentance for remission of sins. ([[Isaiah 40 - WEBU]]; [[Malachi 3 - WEBU]]) ^3
 
-**4** As it is written in the book of the words of Isaiah the prophet, “The voice of one crying in the wilderness, ‘Make ready the way of the Lord. Make his paths straight. ^4
+**4** As it is written in the book of the words of Isaiah the prophet, “The voice of one crying in the wilderness, ‘Make ready the way of the Lord. Make his paths straight. ([[Isaiah 40 - WEBU]]; [[Malachi 3 - WEBU]]) ^4
 
-**5** Every valley will be filled. Every mountain and hill will be brought low. The crooked will become straight, and the rough ways smooth. ^5
+**5** Every valley will be filled. Every mountain and hill will be brought low. The crooked will become straight, and the rough ways smooth. ([[Isaiah 40 - WEBU]]; [[Malachi 3 - WEBU]]) ^5
 
-**6** All flesh will see God’s salvation.’” ^6
+**6** All flesh will see God’s salvation.’” ([[Isaiah 40 - WEBU]]; [[Malachi 3 - WEBU]]) ^6
 
 **7** He said therefore to the multitudes who went out to be baptized by him, “You offspring of vipers, who warned you to flee from the wrath to come? ^7
 
@@ -51,7 +51,7 @@ version: WEBU
 
 **22** and the Holy Spirit descended in a bodily form like a dove on him; and a voice came out of the sky, saying “You are my beloved Son. In you I am well pleased.” ^22
 
-**23** Jesus himself, when he began to teach, was about thirty years old, being the son (as was supposed) of Joseph, the son of Heli, ^23
+**23** Jesus himself, when he began to teach, was about thirty years old, being the son (as was supposed) of Joseph, the son of Heli, ([[Daniel 9 - WEBU]]) ^23
 
 **24** the son of Matthat, the son of Levi, the son of Melchi, the son of Jannai, the son of Joseph, ^24
 
@@ -73,7 +73,7 @@ version: WEBU
 
 **33** the son of Amminadab, the son of Aram, the son of Hezron, the son of Perez, the son of Judah, ^33
 
-**34** the son of Jacob, the son of Isaac, the son of Abraham, the son of Terah, the son of Nahor, ^34
+**34** the son of Jacob, the son of Isaac, the son of Abraham, the son of Terah, the son of Nahor, ([[Genesis 17 - WEBU]]; [[Genesis 21 - WEBU]]; [[Genesis 28 - WEBU]]; [[Genesis 49 - WEBU]]; [[Numbers 24 - WEBU]]) ^34
 
 **35** the son of Serug, the son of Reu, the son of Peleg, the son of Eber, the son of Shelah, ^35
 

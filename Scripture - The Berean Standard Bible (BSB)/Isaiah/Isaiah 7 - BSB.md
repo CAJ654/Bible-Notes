@@ -33,7 +33,7 @@ version: BSB
 
 **13** Then Isaiah said, “Hear now, O house of David! Is it not enough to try the patience of men? Will you try the patience of my God as well? ^13
 
-**14** Therefore the Lord Himself will give you a sign: Behold, the virgin will be with child and give birth to a son, and will call Him Immanuel. ^14
+**14** Therefore the Lord Himself will give you a sign: Behold, the virgin will be with child and give birth to a son, and will call Him Immanuel. ([[Matthew 1 - BSB]]; [[Matthew 2 - BSB]]; [[Luke 1 - BSB]]) ^14
 
 **15** By the time He knows enough to reject evil and choose good, He will be eating curds and honey. ^15
 

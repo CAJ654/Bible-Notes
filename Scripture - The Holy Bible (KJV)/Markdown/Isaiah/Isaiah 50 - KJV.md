@@ -17,7 +17,7 @@ version: KJV
 
 **5** The Lord GOD hath opened mine ear, and I was not rebellious, neither turned away back. ^5
 
-**6** I gave my back to the smiters, and my cheeks to them that plucked off the hair: I hid not my face from shame and spitting. ^6
+**6** I gave my back to the smiters, and my cheeks to them that plucked off the hair: I hid not my face from shame and spitting. ([[Matthew 26 - KJV]]; [[Matthew 27 - KJV]]) ^6
 
 **7** For the Lord GOD will help me; therefore shall I not be confounded: therefore have I set my face like a flint, and I know that I shall not be ashamed. ^7
 

@@ -13,13 +13,13 @@ version: KJV
 
 **3** And all went to be taxed, every one into his own city. ^3
 
-**4** And Joseph also went up from Galilee, out of the city of Nazareth, into Judaea, unto the city of David, which is called Bethlehem; (because he was of the house and lineage of David:) ^4
+**4** And Joseph also went up from Galilee, out of the city of Nazareth, into Judaea, unto the city of David, which is called Bethlehem; (because he was of the house and lineage of David:) ([[Micah 5 - KJV]]) ^4
 
-**5** To be taxed with Mary his espoused wife, being great with child. ^5
+**5** To be taxed with Mary his espoused wife, being great with child. ([[Micah 5 - KJV]]) ^5
 
-**6** And so it was, that, while they were there, the days were accomplished that she should be delivered. ^6
+**6** And so it was, that, while they were there, the days were accomplished that she should be delivered. ([[Micah 5 - KJV]]) ^6
 
-**7** And she brought forth her firstborn son, and wrapped him in swaddling clothes, and laid him in a manger; because there was no room for them in the inn. ^7
+**7** And she brought forth her firstborn son, and wrapped him in swaddling clothes, and laid him in a manger; because there was no room for them in the inn. ([[Micah 5 - KJV]]) ^7
 
 **8** And there were in the same country shepherds abiding in the field, keeping watch over their flock by night. ^8
 
@@ -59,29 +59,29 @@ version: KJV
 
 **26** And it was revealed unto him by the Holy Ghost, that he should not see death, before he had seen the Lord's Christ. ^26
 
-**27** And he came by the Spirit into the temple: and when the parents brought in the child Jesus, to do for him after the custom of the law, ^27
+**27** And he came by the Spirit into the temple: and when the parents brought in the child Jesus, to do for him after the custom of the law, ([[Malachi 3 - KJV]]) ^27
 
-**28** Then took he him up in his arms, and blessed God, and said, ^28
+**28** Then took he him up in his arms, and blessed God, and said, ([[Malachi 3 - KJV]]) ^28
 
-**29** Lord, now lettest thou thy servant depart in peace, according to thy word: ^29
+**29** Lord, now lettest thou thy servant depart in peace, according to thy word: ([[Malachi 3 - KJV]]) ^29
 
-**30** For mine eyes have seen thy salvation, ^30
+**30** For mine eyes have seen thy salvation, ([[Malachi 3 - KJV]]) ^30
 
-**31** Which thou hast prepared before the face of all people; ^31
+**31** Which thou hast prepared before the face of all people; ([[Malachi 3 - KJV]]) ^31
 
-**32** A light to lighten the Gentiles, and the glory of thy people Israel. ^32
+**32** A light to lighten the Gentiles, and the glory of thy people Israel. ([[Malachi 3 - KJV]]) ^32
 
-**33** And Joseph and his mother marvelled at those things which were spoken of him. ^33
+**33** And Joseph and his mother marvelled at those things which were spoken of him. ([[Malachi 3 - KJV]]) ^33
 
-**34** And Simeon blessed them, and said unto Mary his mother, Behold, this child is set for the fall and rising again of many in Israel; and for a sign which shall be spoken against; ^34
+**34** And Simeon blessed them, and said unto Mary his mother, Behold, this child is set for the fall and rising again of many in Israel; and for a sign which shall be spoken against; ([[Malachi 3 - KJV]]) ^34
 
-**35** (Yea, a sword shall pierce through thy own soul also,) that the thoughts of many hearts may be revealed. ^35
+**35** (Yea, a sword shall pierce through thy own soul also,) that the thoughts of many hearts may be revealed. ([[Malachi 3 - KJV]]) ^35
 
-**36** And there was one Anna, a prophetess, the daughter of Phanuel, of the tribe of Aser: she was of a great age, and had lived with an husband seven years from her virginity; ^36
+**36** And there was one Anna, a prophetess, the daughter of Phanuel, of the tribe of Aser: she was of a great age, and had lived with an husband seven years from her virginity; ([[Malachi 3 - KJV]]) ^36
 
-**37** And she was a widow of about fourscore and four years, which departed not from the temple, but served God with fastings and prayers night and day. ^37
+**37** And she was a widow of about fourscore and four years, which departed not from the temple, but served God with fastings and prayers night and day. ([[Malachi 3 - KJV]]) ^37
 
-**38** And she coming in that instant gave thanks likewise unto the Lord, and spake of him to all them that looked for redemption in Jerusalem. ^38
+**38** And she coming in that instant gave thanks likewise unto the Lord, and spake of him to all them that looked for redemption in Jerusalem. ([[Malachi 3 - KJV]]) ^38
 
 **39** And when they had performed all things according to the law of the Lord, they returned into Galilee, to their own city Nazareth. ^39
 
@@ -95,17 +95,17 @@ version: KJV
 
 **44** But they, supposing him to have been in the company, went a day's journey; and they sought him among their kinsfolk and acquaintance. ^44
 
-**45** And when they found him not, they turned back again to Jerusalem, seeking him. ^45
+**45** And when they found him not, they turned back again to Jerusalem, seeking him. ([[Malachi 3 - KJV]]) ^45
 
-**46** And it came to pass, that after three days they found him in the temple, sitting in the midst of the doctors, both hearing them, and asking them questions. ^46
+**46** And it came to pass, that after three days they found him in the temple, sitting in the midst of the doctors, both hearing them, and asking them questions. ([[Malachi 3 - KJV]]) ^46
 
-**47** And all that heard him were astonished at his understanding and answers. ^47
+**47** And all that heard him were astonished at his understanding and answers. ([[Malachi 3 - KJV]]) ^47
 
-**48** And when they saw him, they were amazed: and his mother said unto him, Son, why hast thou thus dealt with us? behold, thy father and I have sought thee sorrowing. ^48
+**48** And when they saw him, they were amazed: and his mother said unto him, Son, why hast thou thus dealt with us? behold, thy father and I have sought thee sorrowing. ([[Malachi 3 - KJV]]) ^48
 
-**49** And he said unto them, How is it that ye sought me? wist ye not that I must be about my Father's business? ^49
+**49** And he said unto them, How is it that ye sought me? wist ye not that I must be about my Father's business? ([[Malachi 3 - KJV]]) ^49
 
-**50** And they understood not the saying which he spake unto them. ^50
+**50** And they understood not the saying which he spake unto them. ([[Malachi 3 - KJV]]) ^50
 
 **51** And he went down with them, and came to Nazareth, and was subject unto them: but his mother kept all these sayings in her heart. ^51
 

@@ -29,9 +29,9 @@ version: BSB
 
 **11** It was revoked on that day, and so the afflicted of the flock who were watching me knew that it was the word of the LORD. ^11
 
-**12** Then I told them, “If it seems right to you, give me my wages; but if not, keep them.” So they weighed out my wages, thirty pieces of silver. ^12
+**12** Then I told them, “If it seems right to you, give me my wages; but if not, keep them.” So they weighed out my wages, thirty pieces of silver. ([[Matthew 26 - BSB]]) ^12
 
-**13** And the LORD said to me, “Throw it to the potter”—this magnificent price at which they valued me. So I took the thirty pieces of silver and threw them to the potter in the house of the LORD. ^13
+**13** And the LORD said to me, “Throw it to the potter”—this magnificent price at which they valued me. So I took the thirty pieces of silver and threw them to the potter in the house of the LORD. ([[Matthew 27 - BSB]]) ^13
 
 **14** Then I cut in two my second staff called Union, breaking the brotherhood between Judah and Israel. ^14
 

@@ -11,9 +11,9 @@ version: BSB
 
 **2** Grace and peace to you from God our Father and the Lord Jesus Christ. ^2
 
-**3** Blessed be the God and Father of our Lord Jesus Christ, who has blessed us in Christ with every spiritual blessing in the heavenly realms. ^3
+**3** Blessed be the God and Father of our Lord Jesus Christ, who has blessed us in Christ with every spiritual blessing in the heavenly realms. ([[Micah 5 - BSB]]) ^3
 
-**4** For He chose us in Him before the foundation of the world to be holy and blameless in His presence. In love ^4
+**4** For He chose us in Him before the foundation of the world to be holy and blameless in His presence. In love ([[Micah 5 - BSB]]) ^4
 
 **5** He predestined us for adoption as His sons through Jesus Christ, according to the good pleasure of His will, ^5
 

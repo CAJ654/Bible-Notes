@@ -15,7 +15,7 @@ version: BSB
 
 **4** Jesus replied, “Go back and report to John what you hear and see: ^4
 
-**5** The blind receive sight, the lame walk, the lepers are cleansed, the deaf hear, the dead are raised, and the good news is preached to the poor. ^5
+**5** The blind receive sight, the lame walk, the lepers are cleansed, the deaf hear, the dead are raised, and the good news is preached to the poor. ([[Isaiah 35 - BSB]]; [[Isaiah 42 - BSB]]) ^5
 
 **6** Blessed is the one who does not fall away on account of Me.” ^6
 

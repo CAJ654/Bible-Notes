@@ -45,6 +45,6 @@ version: KJV
 
 **19** Which hope we have as an anchor of the soul, both sure and stedfast, and which entereth into that within the veil; ^19
 
-**20** Whither the forerunner is for us entered, even Jesus, made an high priest for ever after the order of Melchisedec. ^20
+**20** Whither the forerunner is for us entered, even Jesus, made an high priest for ever after the order of Melchisedec. ([[Psalms 110 - KJV]]) ^20
 
 ← [[Hebrews 5 - KJV]] | [[Hebrews 7 - KJV]] →

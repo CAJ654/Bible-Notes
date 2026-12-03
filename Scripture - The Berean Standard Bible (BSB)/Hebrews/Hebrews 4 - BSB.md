@@ -35,7 +35,7 @@ version: BSB
 
 **14** Therefore, since we have a great high priest who has passed through the heavens, Jesus the Son of God, let us hold firmly to what we profess. ^14
 
-**15** For we do not have a high priest who is unable to sympathize with our weaknesses, but we have one who was tempted in every way that we are, yet was without sin. ^15
+**15** For we do not have a high priest who is unable to sympathize with our weaknesses, but we have one who was tempted in every way that we are, yet was without sin. ([[Isaiah 40 - BSB]]; [[Isaiah 42 - BSB]]) ^15
 
 **16** Let us then approach the throne of grace with confidence, so that we may receive mercy and find grace to help us in our time of need. ^16
 

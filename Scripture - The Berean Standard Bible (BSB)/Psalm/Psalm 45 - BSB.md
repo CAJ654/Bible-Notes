@@ -21,7 +21,7 @@ version: BSB
 
 **7** You have loved righteousness and hated wickedness; therefore God, your God, has anointed you above your companions with the oil of joy. ^7
 
-**8** All your garments are fragrant with myrrh and aloes and cassia; from palaces of ivory the harps make you glad. ^8
+**8** All your garments are fragrant with myrrh and aloes and cassia; from palaces of ivory the harps make you glad. ([[Matthew 3 - BSB]]; [[John 3 - BSB]]; [[Acts 10 - BSB]]) ^8
 
 **9** The daughters of kings are among your honored women; the queen stands at your right hand, adorned with the gold of Ophir. ^9
 

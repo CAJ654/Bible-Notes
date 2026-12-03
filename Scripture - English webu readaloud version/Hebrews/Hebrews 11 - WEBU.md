@@ -39,11 +39,11 @@ version: WEBU
 
 **16** But now they desire a better country, that is, a heavenly one. Therefore God is not ashamed of them, to be called their God, for he has prepared a city for them. ^16
 
-**17** By faith, Abraham, being tested, offered up Isaac. Yes, he who had gladly received the promises was offering up his only born son, ^17
+**17** By faith, Abraham, being tested, offered up Isaac. Yes, he who had gladly received the promises was offering up his only born son, ([[Genesis 17 - WEBU]]; [[Genesis 21 - WEBU]]) ^17
 
-**18** to whom it was said, “Your offspring will be accounted as from Isaac,” ^18
+**18** to whom it was said, “Your offspring will be accounted as from Isaac,” ([[Genesis 17 - WEBU]]; [[Genesis 21 - WEBU]]) ^18
 
-**19** concluding that God is able to raise up even from the dead. Figuratively speaking, he also did receive him back from the dead. ^19
+**19** concluding that God is able to raise up even from the dead. Figuratively speaking, he also did receive him back from the dead. ([[Genesis 17 - WEBU]]; [[Genesis 21 - WEBU]]) ^19
 
 **20** By faith Isaac blessed Jacob and Esau, even concerning things to come. ^20
 

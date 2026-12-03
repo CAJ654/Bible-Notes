@@ -25,9 +25,9 @@ version: BSB
 
 **9** May the nomads bow before him, and his enemies lick the dust. ^9
 
-**10** May the kings of Tarshish and distant shores bring tribute; may the kings of Sheba and Seba offer gifts. ^10
+**10** May the kings of Tarshish and distant shores bring tribute; may the kings of Sheba and Seba offer gifts. ([[Matthew 2 - BSB]]) ^10
 
-**11** May all kings bow down to him and all nations serve him. ^11
+**11** May all kings bow down to him and all nations serve him. ([[Matthew 2 - BSB]]) ^11
 
 **12** For he will deliver the needy who cry out and the afflicted who have no helper. ^12
 

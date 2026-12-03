@@ -35,15 +35,15 @@ version: KJV
 
 **14** In whom we have redemption through his blood, even the forgiveness of sins: ^14
 
-**15** Who is the image of the invisible God, the firstborn of every creature: ^15
+**15** Who is the image of the invisible God, the firstborn of every creature: ([[Micah 5 - KJV]]) ^15
 
-**16** For by him were all things created, that are in heaven, and that are in earth, visible and invisible, whether they be thrones, or dominions, or principalities, or powers: all things were created by him, and for him: ^16
+**16** For by him were all things created, that are in heaven, and that are in earth, visible and invisible, whether they be thrones, or dominions, or principalities, or powers: all things were created by him, and for him: ([[Micah 5 - KJV]]) ^16
 
-**17** And he is before all things, and by him all things consist. ^17
+**17** And he is before all things, and by him all things consist. ([[Micah 5 - KJV]]) ^17
 
-**18** And he is the head of the body, the church: who is the beginning, the firstborn from the dead; that in all things he might have the preeminence. ^18
+**18** And he is the head of the body, the church: who is the beginning, the firstborn from the dead; that in all things he might have the preeminence. ([[Micah 5 - KJV]]) ^18
 
-**19** For it pleased the Father that in him should all fulness dwell; ^19
+**19** For it pleased the Father that in him should all fulness dwell; ([[Micah 5 - KJV]]) ^19
 
 **20** And, having made peace through the blood of his cross, by him to reconcile all things unto himself; by him, I say, whether they be things in earth, or things in heaven. ^20
 

@@ -7,37 +7,37 @@ version: BSB
 
 ← [[Matthew 20 - BSB]] | [[Matthew 22 - BSB]] →
 
-**1** As they approached Jerusalem and came to Bethphage on the Mount of Olives, Jesus sent out two disciples, ^1
+**1** As they approached Jerusalem and came to Bethphage on the Mount of Olives, Jesus sent out two disciples, ([[Zechariah 9 - BSB]]) ^1
 
-**2** saying to them, “Go into the village ahead of you, and at once you will find a donkey tied there, with her colt beside her. Untie them and bring them to Me. ^2
+**2** saying to them, “Go into the village ahead of you, and at once you will find a donkey tied there, with her colt beside her. Untie them and bring them to Me. ([[Zechariah 9 - BSB]]) ^2
 
-**3** If anyone questions you, tell him that the Lord needs them, and he will send them right away.” ^3
+**3** If anyone questions you, tell him that the Lord needs them, and he will send them right away.” ([[Zechariah 9 - BSB]]) ^3
 
-**4** This took place to fulfill what was spoken through the prophet: ^4
+**4** This took place to fulfill what was spoken through the prophet: ([[Zechariah 9 - BSB]]) ^4
 
-**5** “Say to the Daughter of Zion, ‘See, your King comes to you, gentle and riding on a donkey, on a colt, the foal of a donkey.’” ^5
+**5** “Say to the Daughter of Zion, ‘See, your King comes to you, gentle and riding on a donkey, on a colt, the foal of a donkey.’” ([[Zechariah 9 - BSB]]) ^5
 
-**6** So the disciples went and did as Jesus had directed them. ^6
+**6** So the disciples went and did as Jesus had directed them. ([[Zechariah 9 - BSB]]) ^6
 
-**7** They brought the donkey and the colt and laid their cloaks on them, and Jesus sat on them. ^7
+**7** They brought the donkey and the colt and laid their cloaks on them, and Jesus sat on them. ([[Zechariah 9 - BSB]]) ^7
 
-**8** A massive crowd spread their cloaks on the road, while others cut branches from the trees and spread them on the road. ^8
+**8** A massive crowd spread their cloaks on the road, while others cut branches from the trees and spread them on the road. ([[Zechariah 9 - BSB]]) ^8
 
-**9** The crowds that went ahead of Him and those that followed were shouting: “Hosanna to the Son of David!” “Blessed is He who comes in the name of the Lord!” “Hosanna in the highest!” ^9
+**9** The crowds that went ahead of Him and those that followed were shouting: “Hosanna to the Son of David!” “Blessed is He who comes in the name of the Lord!” “Hosanna in the highest!” ([[Zechariah 9 - BSB]]) ^9
 
-**10** When Jesus had entered Jerusalem, the whole city was stirred and asked, “Who is this?” ^10
+**10** When Jesus had entered Jerusalem, the whole city was stirred and asked, “Who is this?” ([[Zechariah 9 - BSB]]) ^10
 
-**11** The crowds replied, “This is Jesus, the prophet from Nazareth in Galilee.” ^11
+**11** The crowds replied, “This is Jesus, the prophet from Nazareth in Galilee.” ([[Zechariah 9 - BSB]]) ^11
 
-**12** Then Jesus entered the temple courts and drove out all who were buying and selling there. He overturned the tables of the money changers and the seats of those selling doves. ^12
+**12** Then Jesus entered the temple courts and drove out all who were buying and selling there. He overturned the tables of the money changers and the seats of those selling doves. ([[Malachi 3 - BSB]]) ^12
 
-**13** And He declared to them, “It is written: ‘My house will be called a house of prayer.’ But you are making it ‘a den of robbers.’” ^13
+**13** And He declared to them, “It is written: ‘My house will be called a house of prayer.’ But you are making it ‘a den of robbers.’” ([[Malachi 3 - BSB]]) ^13
 
-**14** The blind and the lame came to Him at the temple, and He healed them. ^14
+**14** The blind and the lame came to Him at the temple, and He healed them. ([[Malachi 3 - BSB]]) ^14
 
-**15** But the chief priests and scribes were indignant when they saw the wonders He performed and the children shouting in the temple courts, “Hosanna to the Son of David!” ^15
+**15** But the chief priests and scribes were indignant when they saw the wonders He performed and the children shouting in the temple courts, “Hosanna to the Son of David!” ([[Malachi 3 - BSB]]) ^15
 
-**16** “Do You hear what these children are saying?” they asked. “Yes,” Jesus answered. “Have you never read: ‘From the mouths of children and infants You have ordained praise’?” ^16
+**16** “Do You hear what these children are saying?” they asked. “Yes,” Jesus answered. “Have you never read: ‘From the mouths of children and infants You have ordained praise’?” ([[Malachi 3 - BSB]]) ^16
 
 **17** Then He left them and went out of the city to Bethany, where He spent the night. ^17
 
@@ -89,7 +89,7 @@ version: BSB
 
 **41** “He will bring those wretches to a wretched end,” they replied, “and will rent out the vineyard to other tenants who will give him his share of the fruit at harvest time.” ^41
 
-**42** Jesus said to them, “Have you never read in the Scriptures: ‘The stone the builders rejected has become the cornerstone. This is from the Lord, and it is marvelous in our eyes’? ^42
+**42** Jesus said to them, “Have you never read in the Scriptures: ‘The stone the builders rejected has become the cornerstone. This is from the Lord, and it is marvelous in our eyes’? ([[Psalm 118 - BSB]]) ^42
 
 **43** Therefore I tell you that the kingdom of God will be taken away from you and given to a people who will produce its fruit. ^43
 

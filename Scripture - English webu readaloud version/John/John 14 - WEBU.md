@@ -7,6 +7,8 @@ version: WEBU
 
 ← [[John 13 - WEBU]] | [[John 15 - WEBU]] →
 
+([[Micah 5 - WEBU]])
+
 **1** “Don’t let your heart be troubled. Believe in God. Believe also in me. ^1
 
 **2** In my Father’s house are many homes. If it weren’t so, I would have told you. I am going to prepare a place for you. ^2

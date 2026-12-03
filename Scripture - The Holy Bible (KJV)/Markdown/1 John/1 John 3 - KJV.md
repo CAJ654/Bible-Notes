@@ -21,7 +21,7 @@ version: KJV
 
 **7** Little children, let no man deceive you: he that doeth righteousness is righteous, even as he is righteous. ^7
 
-**8** He that committeth sin is of the devil; for the devil sinneth from the beginning. For this purpose the Son of God was manifested, that he might destroy the works of the devil. ^8
+**8** He that committeth sin is of the devil; for the devil sinneth from the beginning. For this purpose the Son of God was manifested, that he might destroy the works of the devil. ([[Genesis 3 - KJV]]) ^8
 
 **9** Whosoever is born of God doth not commit sin; for his seed remaineth in him: and he cannot sin, because he is born of God. ^9
 

@@ -15,7 +15,7 @@ version: WMB
 
 **4** Yeshua answered them, “Go and tell Yochanan the things which you hear and see: ^4
 
-**5** the blind receive their sight, the lame walk, the lepers are cleansed, the deaf hear, the dead are raised up, and the poor have good news preached to them. ^5
+**5** the blind receive their sight, the lame walk, the lepers are cleansed, the deaf hear, the dead are raised up, and the poor have good news preached to them. ([[Isaiah 35 - WMB]]; [[Isaiah 42 - WMB]]) ^5
 
 **6** Blessed is he who finds no occasion for stumbling in me.” ^6
 

@@ -7,6 +7,8 @@ version: BSB
 
 ← [[John 13 - BSB]] | [[John 15 - BSB]] →
 
+([[Micah 5 - BSB]])
+
 **1** “Do not let your hearts be troubled. You believe in God; believe in Me as well. ^1
 
 **2** In My Father’s house are many rooms. If it were not so, would I have told you that I am going there to prepare a place for you? ^2

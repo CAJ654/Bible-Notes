@@ -7,7 +7,7 @@ version: BSB
 
 ← [[Malachi 2 - BSB]] | [[Malachi 4 - BSB]] →
 
-**1** “Behold, I will send My messenger, who will prepare the way before Me. Then the Lord whom you seek will suddenly come to His temple—the Messenger of the covenant, in whom you delight—see, He is coming,” says the LORD of Hosts. ^1
+**1** “Behold, I will send My messenger, who will prepare the way before Me. Then the Lord whom you seek will suddenly come to His temple—the Messenger of the covenant, in whom you delight—see, He is coming,” says the LORD of Hosts. ([[Matthew 3 - BSB]]; [[Matthew 21 - BSB]]; [[Matthew 22 - BSB]]; [[Matthew 23 - BSB]]; [[Matthew 24 - BSB]]; [[Luke 1 - BSB]]; [[Luke 2 - BSB]]; [[Luke 3 - BSB]]) ^1
 
 **2** But who can endure the day of His coming? And who can stand when He appears? For He will be like a refiner’s fire, like a launderer’s soap. ^2
 

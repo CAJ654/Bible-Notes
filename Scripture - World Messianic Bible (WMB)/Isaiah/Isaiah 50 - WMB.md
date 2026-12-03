@@ -17,7 +17,7 @@ version: WMB
 
 **5** The Lord GOD has opened my ear. I was not rebellious. I have not turned back. ^5
 
-**6** I gave my back to those who beat me, and my cheeks to those who plucked off the hair. I didn’t hide my face from shame and spitting. ^6
+**6** I gave my back to those who beat me, and my cheeks to those who plucked off the hair. I didn’t hide my face from shame and spitting. ([[Matthew 26 - WMB]]; [[Matthew 27 - WMB]]) ^6
 
 **7** For the Lord GOD will help me. Therefore I have not been confounded. Therefore I have set my face like a flint, and I know that I won’t be disappointed. ^7
 

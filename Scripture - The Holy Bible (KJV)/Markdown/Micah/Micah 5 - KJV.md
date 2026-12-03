@@ -7,9 +7,9 @@ version: KJV
 
 ← [[Micah 4 - KJV]] | [[Micah 6 - KJV]] →
 
-**1** Now gather thyself in troops, O daughter of troops: he hath laid siege against us: they shall smite the judge of Israel with a rod upon the cheek. ^1
+**1** Now gather thyself in troops, O daughter of troops: he hath laid siege against us: they shall smite the judge of Israel with a rod upon the cheek. ([[John 1 - KJV]]; [[John 8 - KJV]]; [[John 14 - KJV]]; [[Ephesians 1 - KJV]]; [[Colossians 1 - KJV]]; [[Revelation 1 - KJV]]; [[Matthew 27 - KJV]]) ^1
 
-**2** But thou, Beth-lehem Ephratah, though thou be little among the thousands of Judah, yet out of thee shall he come forth unto me that is to be ruler in Israel; whose goings forth have been from of old, from everlasting. ^2
+**2** But thou, Beth-lehem Ephratah, though thou be little among the thousands of Judah, yet out of thee shall he come forth unto me that is to be ruler in Israel; whose goings forth have been from of old, from everlasting. ([[Matthew 2 - KJV]]; [[Luke 2 - KJV]]) ^2
 
 **3** Therefore will he give them up, until the time that she which travaileth hath brought forth: then the remnant of his brethren shall return unto the children of Israel. ^3
 

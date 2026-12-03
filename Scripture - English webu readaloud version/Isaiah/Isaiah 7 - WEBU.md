@@ -33,7 +33,7 @@ version: WEBU
 
 **13** He said, “Listen now, house of David. Is it not enough for you to try the patience of men, that you will try the patience of my God also? ^13
 
-**14** Therefore the Lord himself will give you a sign. Behold, the virgin will conceive, and bear a son, and shall call his name Immanuel. ^14
+**14** Therefore the Lord himself will give you a sign. Behold, the virgin will conceive, and bear a son, and shall call his name Immanuel. ([[Matthew 1 - WEBU]]; [[Matthew 2 - WEBU]]; [[Luke 1 - WEBU]]) ^14
 
 **15** He shall eat butter and honey when he knows to refuse the evil and choose the good. ^15
 

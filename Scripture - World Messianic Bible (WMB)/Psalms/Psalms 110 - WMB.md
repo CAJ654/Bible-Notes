@@ -13,7 +13,7 @@ version: WMB
 
 **3** Your people offer themselves willingly in the day of your power, in holy array. Out of the womb of the morning, you have the dew of your youth. ^3
 
-**4** The LORD has sworn, and will not change his mind: “You are a priest forever in the order of Melchizedek.” ^4
+**4** The LORD has sworn, and will not change his mind: “You are a priest forever in the order of Melchizedek.” ([[Hebrews 5 - WMB]]; [[Hebrews 6 - WMB]]; [[Hebrews 7 - WMB]]) ^4
 
 **5** The Lord is at your right hand. He will crush kings in the day of his wrath. ^5
 

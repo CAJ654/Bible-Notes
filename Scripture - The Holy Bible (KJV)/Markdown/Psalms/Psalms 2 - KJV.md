@@ -7,9 +7,9 @@ version: KJV
 
 ← [[Psalms 1 - KJV]] | [[Psalms 3 - KJV]] →
 
-**1** Why do the heathen rage, and the people imagine a vain thing? ^1
+**1** Why do the heathen rage, and the people imagine a vain thing? ([[Acts 4 - KJV]]) ^1
 
-**2** The kings of the earth set themselves, and the mlers take counsel together, against the LORD, and against his anointed, saying, ^2
+**2** The kings of the earth set themselves, and the mlers take counsel together, against the LORD, and against his anointed, saying, ([[Acts 4 - KJV]]) ^2
 
 **3** Let us break their bands asunder, and cast away their cords from us. ^3
 
@@ -19,7 +19,7 @@ version: KJV
 
 **6** Yet have I set my king upon my holy hill of Zion. ^6
 
-**7** I will declare the decree: the LORD hath said unto me, Thou art my Son; this day have I begotten thee. ^7
+**7** I will declare the decree: the LORD hath said unto me, Thou art my Son; this day have I begotten thee. ([[Matthew 3 - KJV]]; [[Luke 1 - KJV]]) ^7
 
 **8** Ask of me, and I shall give thee the heathen for thine inheritance, and the uttermost parts of the earth for thy possession. ^8
 

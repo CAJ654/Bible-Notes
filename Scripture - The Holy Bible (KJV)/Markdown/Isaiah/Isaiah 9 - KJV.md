@@ -7,7 +7,7 @@ version: KJV
 
 ← [[Isaiah 8 - KJV]] | [[Isaiah 10 - KJV]] →
 
-**1** Nevertheless the dimness shall not be such as was in her vexation, when at the first he lightly afflicted the land of Zebulun and the land of Naphtali, and afterward did more grievously afflict her by the way of the sea, beyond Jordan, in Galilee of the nations. ^1
+**1** Nevertheless the dimness shall not be such as was in her vexation, when at the first he lightly afflicted the land of Zebulun and the land of Naphtali, and afterward did more grievously afflict her by the way of the sea, beyond Jordan, in Galilee of the nations. ([[Matthew 4 - KJV]]) ^1
 
 **2** The people that walked in darkness have seen a great light: they that dwell in the land of the shadow of death, upon them hath the light shined. ^2
 
@@ -17,9 +17,9 @@ version: KJV
 
 **5** For every battle of the warrior is with confused noise, and garments rolled in blood; but this shall be with burning and fuel of fire. ^5
 
-**6** For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace. ^6
+**6** For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace. ([[Matthew 1 - KJV]]; [[Acts 13 - KJV]]; [[Romans 1 - KJV]]) ^6
 
-**7** Of the increase of his government and peace there shall be no end, upon the throne of David, and upon his kingdom, to order it, and to establish it with judgment and with justice from henceforth even for ever. The zeal of the LORD of hosts will perform this. ^7
+**7** Of the increase of his government and peace there shall be no end, upon the throne of David, and upon his kingdom, to order it, and to establish it with judgment and with justice from henceforth even for ever. The zeal of the LORD of hosts will perform this. ([[Matthew 1 - KJV]]; [[Acts 13 - KJV]]; [[Romans 1 - KJV]]) ^7
 
 **8** The Lord sent a word into Jacob, and it hath lighted upon Israel. ^8
 

@@ -73,7 +73,7 @@ version: KJV
 
 **33** He that hath received his testimony hath set to his seal that God is true. ^33
 
-**34** For he whom God hath sent speaketh the words of God: for God giveth not the Spirit by measure unto him. ^34
+**34** For he whom God hath sent speaketh the words of God: for God giveth not the Spirit by measure unto him. ([[Isaiah 11 - KJV]]; [[Isaiah 61 - KJV]]; [[Psalms 45 - KJV]]) ^34
 
 **35** The Father loveth the Son, and hath given all things into his hand. ^35
 

@@ -11,11 +11,11 @@ version: KJV
 
 **2** And the Gentiles shall see thy righteousness, and all kings thy glory: and thou shalt be called by a new name, which the mouth of the LORD shall name. ^2
 
-**3** Thou shalt also be a crown of glory in the hand of the LORD, and a royal diadem in the hand of thy God. ^3
+**3** Thou shalt also be a crown of glory in the hand of the LORD, and a royal diadem in the hand of thy God. ([[Mark 6 - KJV]]; [[Luke 9 - KJV]]; [[John 1 - KJV]]; [[John 7 - KJV]]) ^3
 
 **4** Thou shalt no more be termed Forsaken; neither shall thy land any more be termed Desolate: but thou shalt be called Hephzi-bah, and thy land Beulah: for the LORD delighteth in thee, and thy land shall be married. ^4
 
-**5** For as a young man marrieth a virgin, so shall thy sons marry thee: and as the bridegroom rejoiceth over the bride, so shall thy God rejoice over thee. ^5
+**5** For as a young man marrieth a virgin, so shall thy sons marry thee: and as the bridegroom rejoiceth over the bride, so shall thy God rejoice over thee. ([[Mark 6 - KJV]]; [[Luke 9 - KJV]]; [[John 1 - KJV]]; [[John 7 - KJV]]) ^5
 
 **6** I have set watchmen upon thy walls, O Jerusalem, which shall never hold their peace day nor night: ye that make mention of the LORD, keep not silence, ^6
 

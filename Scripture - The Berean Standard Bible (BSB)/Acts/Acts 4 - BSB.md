@@ -59,7 +59,7 @@ version: BSB
 
 **26** The kings of the earth take their stand and the rulers gather together against the Lord and against His Anointed One.’ ^26
 
-**27** In fact, this is the very city where Herod and Pontius Pilate conspired with the Gentiles and the people of Israel against Your holy servant Jesus, whom You anointed. ^27
+**27** In fact, this is the very city where Herod and Pontius Pilate conspired with the Gentiles and the people of Israel against Your holy servant Jesus, whom You anointed. ([[Psalm 2 - BSB]]) ^27
 
 **28** They carried out what Your hand and will had decided beforehand would happen. ^28
 

@@ -33,13 +33,13 @@ version: BSB
 
 **13** He of whom these things are said belonged to a different tribe, from which no one has ever served at the altar. ^13
 
-**14** For it is clear that our Lord descended from Judah, a tribe as to which Moses said nothing about priests. ^14
+**14** For it is clear that our Lord descended from Judah, a tribe as to which Moses said nothing about priests. ([[Genesis 49 - BSB]]) ^14
 
-**15** And this point is even more clear if another priest like Melchizedek appears, ^15
+**15** And this point is even more clear if another priest like Melchizedek appears, ([[Psalm 110 - BSB]]) ^15
 
-**16** one who has become a priest not by a law of succession, but by the power of an indestructible life. ^16
+**16** one who has become a priest not by a law of succession, but by the power of an indestructible life. ([[Psalm 110 - BSB]]) ^16
 
-**17** For it is testified: “You are a priest forever in the order of Melchizedek.” ^17
+**17** For it is testified: “You are a priest forever in the order of Melchizedek.” ([[Psalm 110 - BSB]]) ^17
 
 **18** So the former commandment is set aside because it was weak and useless ^18
 

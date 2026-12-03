@@ -41,13 +41,13 @@ version: WMB
 
 **17** If you know these things, blessed are you if you do them. ^17
 
-**18** I don’t speak concerning all of you. I know whom I have chosen; but that the Scripture may be fulfilled, ‘He who eats bread with me has lifted up his heel against me.’ ^18
+**18** I don’t speak concerning all of you. I know whom I have chosen; but that the Scripture may be fulfilled, ‘He who eats bread with me has lifted up his heel against me.’ ([[Psalms 41 - WMB]]; [[Psalms 55 - WMB]]) ^18
 
-**19** From now on, I tell you before it happens, that when it happens, you may believe that I am he. ^19
+**19** From now on, I tell you before it happens, that when it happens, you may believe that I am he. ([[Psalms 41 - WMB]]; [[Psalms 55 - WMB]]) ^19
 
-**20** Most certainly I tell you, he who receives whomever I send, receives me; and he who receives me, receives him who sent me.” ^20
+**20** Most certainly I tell you, he who receives whomever I send, receives me; and he who receives me, receives him who sent me.” ([[Psalms 41 - WMB]]; [[Psalms 55 - WMB]]) ^20
 
-**21** When Yeshua had said this, he was troubled in spirit, and testified, “Most certainly I tell you that one of you will betray me.” ^21
+**21** When Yeshua had said this, he was troubled in spirit, and testified, “Most certainly I tell you that one of you will betray me.” ([[Psalms 41 - WMB]]; [[Psalms 55 - WMB]]) ^21
 
 **22** The disciples looked at one another, perplexed about whom he spoke. ^22
 

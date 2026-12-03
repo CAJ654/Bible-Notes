@@ -39,11 +39,11 @@ version: BSB
 
 **16** Instead, they were longing for a better country, a heavenly one. Therefore God is not ashamed to be called their God, for He has prepared a city for them. ^16
 
-**17** By faith Abraham, when he was tested, offered up Isaac on the altar. He who had received the promises was ready to offer his one and only son, ^17
+**17** By faith Abraham, when he was tested, offered up Isaac on the altar. He who had received the promises was ready to offer his one and only son, ([[Genesis 17 - BSB]]; [[Genesis 21 - BSB]]) ^17
 
-**18** even though God had said to him, “Through Isaac your offspring will be reckoned.” ^18
+**18** even though God had said to him, “Through Isaac your offspring will be reckoned.” ([[Genesis 17 - BSB]]; [[Genesis 21 - BSB]]) ^18
 
-**19** Abraham reasoned that God could raise the dead, and in a sense, he did receive Isaac back from death. ^19
+**19** Abraham reasoned that God could raise the dead, and in a sense, he did receive Isaac back from death. ([[Genesis 17 - BSB]]; [[Genesis 21 - BSB]]) ^19
 
 **20** By faith Isaac blessed Jacob and Esau concerning the future. ^20
 

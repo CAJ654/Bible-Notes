@@ -49,7 +49,7 @@ version: WMB
 
 **21** I will give thanks to you, for you have answered me, and have become my salvation yeshu`ah. ^21
 
-**22** The stone which the builders rejected has become the cornerstone. ^22
+**22** The stone which the builders rejected has become the cornerstone. ([[Matthew 21 - WMB]]; [[John 7 - WMB]]) ^22
 
 **23** This is the LORD’s doing. It is marvelous in our eyes. ^23
 

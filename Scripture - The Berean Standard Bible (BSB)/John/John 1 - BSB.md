@@ -7,7 +7,7 @@ version: BSB
 
 [[John 2 - BSB]] →
 
-**1** In the beginning was the Word, and the Word was with God, and the Word was God. ^1
+**1** In the beginning was the Word, and the Word was with God, and the Word was God. ([[Micah 5 - BSB]]) ^1
 
 **2** He was with God in the beginning. ^2
 
@@ -27,7 +27,7 @@ version: BSB
 
 **10** He was in the world, and though the world was made through Him, the world did not recognize Him. ^10
 
-**11** He came to His own, and His own did not receive Him. ^11
+**11** He came to His own, and His own did not receive Him. ([[Mark 6 - BSB]]; [[Luke 9 - BSB]]; [[John 1 - BSB]]; [[John 7 - BSB]]) ^11
 
 **12** But to all who did receive Him, to those who believed in His name, He gave the right to become children of God— ^12
 

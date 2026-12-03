@@ -7,37 +7,37 @@ version: WMB
 
 ← [[Matthew 20 - WMB]] | [[Matthew 22 - WMB]] →
 
-**1** When they came near to Jerusalem and came to Bethsphage, to the Mount of Olives, then Yeshua sent two disciples, ^1
+**1** When they came near to Jerusalem and came to Bethsphage, to the Mount of Olives, then Yeshua sent two disciples, ([[Zechariah 9 - WMB]]) ^1
 
-**2** saying to them, “Go into the village that is opposite you, and immediately you will find a donkey tied, and a colt with her. Untie them and bring them to me. ^2
+**2** saying to them, “Go into the village that is opposite you, and immediately you will find a donkey tied, and a colt with her. Untie them and bring them to me. ([[Zechariah 9 - WMB]]) ^2
 
-**3** If anyone says anything to you, you shall say, ‘The Lord needs them,’ and immediately he will send them.” ^3
+**3** If anyone says anything to you, you shall say, ‘The Lord needs them,’ and immediately he will send them.” ([[Zechariah 9 - WMB]]) ^3
 
-**4** All this was done that it might be fulfilled which was spoken through the prophet, saying, ^4
+**4** All this was done that it might be fulfilled which was spoken through the prophet, saying, ([[Zechariah 9 - WMB]]) ^4
 
-**5** “Tell the daughter of Zion, behold, your King comes to you, humble, and riding on a donkey, on a colt, the foal of a donkey.” ^5
+**5** “Tell the daughter of Zion, behold, your King comes to you, humble, and riding on a donkey, on a colt, the foal of a donkey.” ([[Zechariah 9 - WMB]]) ^5
 
-**6** The disciples went and did just as Yeshua commanded them, ^6
+**6** The disciples went and did just as Yeshua commanded them, ([[Zechariah 9 - WMB]]) ^6
 
-**7** and brought the donkey and the colt and laid their clothes on them; and he sat on them. ^7
+**7** and brought the donkey and the colt and laid their clothes on them; and he sat on them. ([[Zechariah 9 - WMB]]) ^7
 
-**8** A very great multitude spread their clothes on the road. Others cut branches from the trees and spread them on the road. ^8
+**8** A very great multitude spread their clothes on the road. Others cut branches from the trees and spread them on the road. ([[Zechariah 9 - WMB]]) ^8
 
-**9** The multitudes who went in front of him, and those who followed, kept shouting, “Hoshia'na to the son of David! Blessed is he who comes in the name of the Lord! Hoshia'na in the highest!” ^9
+**9** The multitudes who went in front of him, and those who followed, kept shouting, “Hoshia'na to the son of David! Blessed is he who comes in the name of the Lord! Hoshia'na in the highest!” ([[Zechariah 9 - WMB]]) ^9
 
-**10** When he had come into Jerusalem, all the city was stirred up, saying, “Who is this?” ^10
+**10** When he had come into Jerusalem, all the city was stirred up, saying, “Who is this?” ([[Zechariah 9 - WMB]]) ^10
 
-**11** The multitudes said, “This is the prophet, Yeshua, from Nazareth of Galilee.” ^11
+**11** The multitudes said, “This is the prophet, Yeshua, from Nazareth of Galilee.” ([[Zechariah 9 - WMB]]) ^11
 
-**12** Yeshua entered into the temple of God and drove out all of those who sold and bought in the temple, and overthrew the money changers’ tables and the seats of those who sold the doves. ^12
+**12** Yeshua entered into the temple of God and drove out all of those who sold and bought in the temple, and overthrew the money changers’ tables and the seats of those who sold the doves. ([[Malachi 3 - WMB]]) ^12
 
-**13** He said to them, “It is written, ‘My house shall be called a house of prayer,’ but you have made it a den of robbers!” ^13
+**13** He said to them, “It is written, ‘My house shall be called a house of prayer,’ but you have made it a den of robbers!” ([[Malachi 3 - WMB]]) ^13
 
-**14** The lame and the blind came to him in the temple, and he healed them. ^14
+**14** The lame and the blind came to him in the temple, and he healed them. ([[Malachi 3 - WMB]]) ^14
 
-**15** But when the chief priests and the scribes saw the wonderful things that he did, and the children who were crying in the temple and saying, “Hoshia'na to the son of David!” they were indignant, ^15
+**15** But when the chief priests and the scribes saw the wonderful things that he did, and the children who were crying in the temple and saying, “Hoshia'na to the son of David!” they were indignant, ([[Malachi 3 - WMB]]) ^15
 
-**16** and said to him, “Do you hear what these are saying?” Yeshua said to them, “Yes. Did you never read, ‘Out of the mouth of children and nursing babies, you have perfected praise’?” ^16
+**16** and said to him, “Do you hear what these are saying?” Yeshua said to them, “Yes. Did you never read, ‘Out of the mouth of children and nursing babies, you have perfected praise’?” ([[Malachi 3 - WMB]]) ^16
 
 **17** He left them and went out of the city to Bethany, and camped there. ^17
 
@@ -89,7 +89,7 @@ version: WMB
 
 **41** They told him, “He will miserably destroy those miserable men, and will lease out the vineyard to other farmers who will give him the fruit in its season.” ^41
 
-**42** Yeshua said to them, “Did you never read in the Scriptures, ‘The stone which the builders rejected was made the head of the corner. This was from the Lord. It is marvelous in our eyes’? ^42
+**42** Yeshua said to them, “Did you never read in the Scriptures, ‘The stone which the builders rejected was made the head of the corner. This was from the Lord. It is marvelous in our eyes’? ([[Psalms 118 - WMB]]) ^42
 
 **43** “Therefore I tell you, God’s Kingdom will be taken away from you and will be given to a nation producing its fruit. ^43
 

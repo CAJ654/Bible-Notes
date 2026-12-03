@@ -15,9 +15,9 @@ version: BSB
 
 **4** Say to those with anxious hearts: “Be strong, do not fear! Behold, your God will come with vengeance. With divine retribution He will come to save you.” ^4
 
-**5** Then the eyes of the blind will be opened and the ears of the deaf unstopped. ^5
+**5** Then the eyes of the blind will be opened and the ears of the deaf unstopped. ([[Matthew 11 - BSB]]; [[Matthew (Mattityahu)]]; [[Luke]]; [[Mark]]; [[John (Yochanan)]]) ^5
 
-**6** Then the lame will leap like a deer and the mute tongue will shout for joy. For waters will gush forth in the wilderness, and streams in the desert. ^6
+**6** Then the lame will leap like a deer and the mute tongue will shout for joy. For waters will gush forth in the wilderness, and streams in the desert. ([[Matthew 11 - BSB]]; [[Matthew (Mattityahu)]]; [[Luke]]; [[Mark]]; [[John (Yochanan)]]) ^6
 
 **7** The parched ground will become a pool, the thirsty land springs of water. In the haunt where jackals once lay, there will be grass and reeds and papyrus. ^7
 

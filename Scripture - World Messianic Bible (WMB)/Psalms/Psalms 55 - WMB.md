@@ -29,11 +29,11 @@ version: WMB
 
 **11** Destructive forces are within her. Threats and lies don’t depart from her streets. ^11
 
-**12** For it was not an enemy who insulted me, then I could have endured it. Neither was it he who hated me who raised himself up against me, then I would have hidden myself from him. ^12
+**12** For it was not an enemy who insulted me, then I could have endured it. Neither was it he who hated me who raised himself up against me, then I would have hidden myself from him. ([[Matthew 26 - WMB]]; [[John 13 - WMB]]; [[Acts 1 - WMB]]) ^12
 
-**13** But it was you, a man like me, my companion, and my familiar friend. ^13
+**13** But it was you, a man like me, my companion, and my familiar friend. ([[Matthew 26 - WMB]]; [[John 13 - WMB]]; [[Acts 1 - WMB]]) ^13
 
-**14** We took sweet fellowship together. We walked in God’s house with company. ^14
+**14** We took sweet fellowship together. We walked in God’s house with company. ([[Matthew 26 - WMB]]; [[John 13 - WMB]]; [[Acts 1 - WMB]]) ^14
 
 **15** Let death come suddenly on them. Let them go down alive into Sheol. For wickedness is among them, in their dwelling. ^15
 

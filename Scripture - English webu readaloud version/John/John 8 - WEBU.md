@@ -121,7 +121,7 @@ version: WEBU
 
 **57** The Jews therefore said to him, “You are not yet fifty years old! Have you seen Abraham?” ^57
 
-**58** Jesus said to them, “Most certainly, I tell you, before Abraham came into existence, I AM.” ^58
+**58** Jesus said to them, “Most certainly, I tell you, before Abraham came into existence, I AM.” ([[Micah 5 - WEBU]]) ^58
 
 **59** Therefore they took up stones to throw at him, but Jesus hid himself and went out of the temple, having gone through the middle of them, and so passed by. ^59
 

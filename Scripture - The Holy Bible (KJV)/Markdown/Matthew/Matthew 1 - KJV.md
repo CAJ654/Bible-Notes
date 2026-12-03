@@ -7,9 +7,9 @@ version: KJV
 
 [[Matthew 2 - KJV]] →
 
-**1** The book of the generation of Jesus Christ, the son of David, the son of Abraham. ^1
+**1** The book of the generation of Jesus Christ, the son of David, the son of Abraham. ([[Genesis 12 - KJV]]; [[2 Samuel 7 - KJV]]; [[Isaiah 9 - KJV]]; [[Isaiah 11 - KJV]]; [[Jeremiah 23 - KJV]]) ^1
 
-**2** Abraham begat Isaac; and Isaac begat Jacob; and Jacob begat Judas and his brethren; ^2
+**2** Abraham begat Isaac; and Isaac begat Jacob; and Jacob begat Judas and his brethren; ([[Genesis 17 - KJV]]; [[Genesis 21 - KJV]]; [[Genesis 28 - KJV]]; [[Genesis 28 - KJV]]; [[Numbers 24 - KJV]]; [[Genesis 49 - KJV]]) ^2
 
 **3** And Judas begat Phares and Zara of Thamar; and Phares begat Esrom; and Esrom begat Aram; ^3
 
@@ -17,7 +17,7 @@ version: KJV
 
 **5** And Salmon begat Booz of Rachab; and Booz begat Obed of Ruth; and Obed begat Jesse; ^5
 
-**6** And Jesse begat David the king; and David the king begat Solomon of her that had been the wife of Urias; ^6
+**6** And Jesse begat David the king; and David the king begat Solomon of her that had been the wife of Urias; ([[2 Samuel 7 - KJV]]; [[Isaiah 9 - KJV]]; [[Isaiah 11 - KJV]]; [[Jeremiah 23 - KJV]]) ^6
 
 **7** And Solomon begat Roboam; and Roboam begat Abia; and Abia begat Asa; ^7
 
@@ -41,20 +41,20 @@ version: KJV
 
 **17** So all the generations from Abraham to David are fourteen generations; and from David until the carrying away into Babylon are fourteen generations; and from the carrying away into Babylon unto Christ are fourteen generations. ^17
 
-**18** Now the birth of Jesus Christ was on this wise: When as his mother Mary was espoused to Joseph, before they came together, she was found with child of the Holy Ghost. ^18
+**18** Now the birth of Jesus Christ was on this wise: When as his mother Mary was espoused to Joseph, before they came together, she was found with child of the Holy Ghost. ([[Isaiah 7 - KJV]]) ^18
 
-**19** Then Joseph her husband, being a just man, and not willing to make her a publick example, was minded to put her away privily. ^19
+**19** Then Joseph her husband, being a just man, and not willing to make her a publick example, was minded to put her away privily. ([[Isaiah 7 - KJV]]) ^19
 
-**20** But while he thought on these things, behold, the angel of the Lord appeared unto him in a dream, saying, Joseph, thou son of David, fear not to take unto thee Mary thy wife: for that which is conceived in her is of the Holy Ghost. ^20
+**20** But while he thought on these things, behold, the angel of the Lord appeared unto him in a dream, saying, Joseph, thou son of David, fear not to take unto thee Mary thy wife: for that which is conceived in her is of the Holy Ghost. ([[Isaiah 7 - KJV]]) ^20
 
-**21** And she shall bring forth a son, and thou shalt call his name JESUS: for he shall save his people from their sins. ^21
+**21** And she shall bring forth a son, and thou shalt call his name JESUS: for he shall save his people from their sins. ([[Isaiah 7 - KJV]]) ^21
 
-**22** Now all this was done, that it might be fulfilled which was spoken of the Lord by the prophet, saying, ^22
+**22** Now all this was done, that it might be fulfilled which was spoken of the Lord by the prophet, saying, ([[Isaiah 7 - KJV]]) ^22
 
-**23** Behold, a virgin shall be with child, and shall bring forth a son, and they shall call his name Emmanuel, which being interpreted is, God with us. ^23
+**23** Behold, a virgin shall be with child, and shall bring forth a son, and they shall call his name Emmanuel, which being interpreted is, God with us. ([[Isaiah 7 - KJV]]) ^23
 
-**24** Then Joseph being raised from sleep did as the angel of the Lord had bidden him, and took unto him his wife: ^24
+**24** Then Joseph being raised from sleep did as the angel of the Lord had bidden him, and took unto him his wife: ([[Isaiah 7 - KJV]]) ^24
 
-**25** And knew her not till she had brought forth her firstborn son: and he called his name JESUS. ^25
+**25** And knew her not till she had brought forth her firstborn son: and he called his name JESUS. ([[Isaiah 7 - KJV]]) ^25
 
 [[Matthew 2 - KJV]] →

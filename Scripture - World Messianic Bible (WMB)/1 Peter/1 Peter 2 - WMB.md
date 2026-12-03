@@ -49,7 +49,7 @@ version: WMB
 
 **21** For you were called to this, because Messiah also suffered for us, leaving you an example, that you should follow his steps, ^21
 
-**22** who didn’t sin, “neither was deceit found in his mouth.” ^22
+**22** who didn’t sin, “neither was deceit found in his mouth.” ([[Isaiah 53 - WMB]]) ^22
 
 **23** When he was cursed, he didn’t curse back. When he suffered, he didn’t threaten, but committed himself to him who judges righteously. ^23
 

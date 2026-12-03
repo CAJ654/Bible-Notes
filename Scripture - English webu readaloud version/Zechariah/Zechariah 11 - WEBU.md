@@ -29,9 +29,9 @@ version: WEBU
 
 **11** It was broken in that day; and thus the poor of the flock that listened to me knew that it was the LORD’s word. ^11
 
-**12** I said to them, “If you think it best, give me my wages; and if not, keep them.” So they weighed for my wages thirty pieces of silver. ^12
+**12** I said to them, “If you think it best, give me my wages; and if not, keep them.” So they weighed for my wages thirty pieces of silver. ([[Matthew 26 - WEBU]]) ^12
 
-**13** The LORD said to me, “Throw it to the potter—the handsome price that I was valued at by them!” I took the thirty pieces of silver and threw them to the potter in the LORD’s house. ^13
+**13** The LORD said to me, “Throw it to the potter—the handsome price that I was valued at by them!” I took the thirty pieces of silver and threw them to the potter in the LORD’s house. ([[Matthew 27 - WEBU]]) ^13
 
 **14** Then I cut apart my other staff, Union, that I might break the brotherhood between Judah and Israel. ^14
 

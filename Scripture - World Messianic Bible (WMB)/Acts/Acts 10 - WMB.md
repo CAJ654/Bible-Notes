@@ -81,7 +81,7 @@ version: WMB
 
 **37** you yourselves know what happened, which was proclaimed throughout all Judea, beginning from Galilee, after the immersion which Yochanan preached; ^37
 
-**38** how God anointed Yeshua of Nazareth with the Holy Spirit and with power, who went about doing good and healing all who were oppressed by the devil, for God was with him. ^38
+**38** how God anointed Yeshua of Nazareth with the Holy Spirit and with power, who went about doing good and healing all who were oppressed by the devil, for God was with him. ([[Isaiah 11 - WMB]]; [[Isaiah 61 - WMB]]; [[Psalms 45 - WMB]]) ^38
 
 **39** We are witnesses of everything he did both in the countryside of Judea and in Jerusalem; whom they also killed, hanging him on a tree. ^39
 

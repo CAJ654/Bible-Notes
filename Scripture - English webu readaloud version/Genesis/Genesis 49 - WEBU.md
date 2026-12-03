@@ -25,7 +25,7 @@ version: WEBU
 
 **9** Judah is a lion’s cub. From the prey, my son, you have gone up. He stooped down, he crouched as a lion, as a lioness. Who will rouse him up? ^9
 
-**10** The scepter will not depart from Judah, nor the ruler’s staff from between his feet, until he comes to whom it belongs. The obedience of the peoples will be to him. ^10
+**10** The scepter will not depart from Judah, nor the ruler’s staff from between his feet, until he comes to whom it belongs. The obedience of the peoples will be to him. ([[Matthew 1 - WEBU]]; [[Luke 3 - WEBU]]; [[Hebrews 7 - WEBU]]) ^10
 
 **11** Binding his foal to the vine, his donkey’s colt to the choice vine, he has washed his garments in wine, his robes in the blood of grapes. ^11
 

@@ -21,7 +21,7 @@ version: WEBU
 
 **7** You have loved righteousness, and hated wickedness. Therefore God, your God, has anointed you with the oil of gladness above your fellows. ^7
 
-**8** All your garments smell like myrrh, aloes, and cassia. Out of ivory palaces stringed instruments have made you glad. ^8
+**8** All your garments smell like myrrh, aloes, and cassia. Out of ivory palaces stringed instruments have made you glad. ([[Matthew 3 - WEBU]]; [[John 3 - WEBU]]; [[Acts 10 - WEBU]]) ^8
 
 **9** Kings’ daughters are among your honorable women. At your right hand the queen stands in gold of Ophir. ^9
 

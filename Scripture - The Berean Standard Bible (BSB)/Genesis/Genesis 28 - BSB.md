@@ -33,7 +33,7 @@ version: BSB
 
 **13** And there at the top the LORD was standing and saying, “I am the LORD, the God of your father Abraham and the God of Isaac. I will give you and your descendants the land on which you now lie. ^13
 
-**14** Your descendants will be like the dust of the earth, and you will spread out to the west and east and north and south. All the families of the earth will be blessed through you and your offspring. ^14
+**14** Your descendants will be like the dust of the earth, and you will spread out to the west and east and north and south. All the families of the earth will be blessed through you and your offspring. ([[Matthew 1 - BSB]]; [[Luke 3 - BSB]]; [[Revelation 22 - BSB]]) ^14
 
 **15** Look, I am with you, and I will watch over you wherever you go, and I will bring you back to this land. For I will not leave you until I have done what I have promised you.” ^15
 

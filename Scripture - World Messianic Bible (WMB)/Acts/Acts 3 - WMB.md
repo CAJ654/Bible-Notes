@@ -45,16 +45,16 @@ version: WMB
 
 **19** “Repent therefore, and turn again, that your sins may be blotted out, so that there may come times of refreshing from the presence of the Lord, ^19
 
-**20** and that he may send Messiah Yeshua, who was ordained for you before, ^20
+**20** and that he may send Messiah Yeshua, who was ordained for you before, ([[Deuteronomy 18 - WMB]]) ^20
 
-**21** whom heaven must receive until the times of restoration of all things, which God spoke long ago by the mouth of his holy prophets. ^21
+**21** whom heaven must receive until the times of restoration of all things, which God spoke long ago by the mouth of his holy prophets. ([[Deuteronomy 18 - WMB]]) ^21
 
-**22** For Moses indeed said to the fathers, ‘The Lord God will raise up a prophet for you from among your brothers, like me. You shall listen to him in all things whatever he says to you. ^22
+**22** For Moses indeed said to the fathers, ‘The Lord God will raise up a prophet for you from among your brothers, like me. You shall listen to him in all things whatever he says to you. ([[Deuteronomy 18 - WMB]]) ^22
 
 **23** It will be that every soul that will not listen to that prophet will be utterly destroyed from among the people.’ ^23
 
 **24** Yes, and all the prophets from Samuel and those who followed after, as many as have spoken, also told of these days. ^24
 
-**25** You are the children of the prophets, and of the covenant which God made with our fathers, saying to Abraham, ‘All the families of the earth will be blessed through your offspring.’ ^25
+**25** You are the children of the prophets, and of the covenant which God made with our fathers, saying to Abraham, ‘All the families of the earth will be blessed through your offspring.’ ([[Genesis 12 - WMB]]) ^25
 
 **26** God, having raised up his servant Yeshua, sent him to you first to bless you, in turning away every one of you from your wickedness.” ^26

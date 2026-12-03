@@ -81,7 +81,7 @@ version: BSB
 
 **37** You yourselves know what has happened throughout Judea, beginning in Galilee with the baptism that John proclaimed: ^37
 
-**38** how God anointed Jesus of Nazareth with the Holy Spirit and with power, and how Jesus went around doing good and healing all who were oppressed by the devil, because God was with Him. ^38
+**38** how God anointed Jesus of Nazareth with the Holy Spirit and with power, and how Jesus went around doing good and healing all who were oppressed by the devil, because God was with Him. ([[Isaiah 11 - BSB]]; [[Isaiah 61 - BSB]]; [[Psalm 45 - BSB]]) ^38
 
 **39** We are witnesses of all that He did, both in the land of the Jews and in Jerusalem. And although they put Him to death by hanging Him on a tree, ^39
 

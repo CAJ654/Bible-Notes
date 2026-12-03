@@ -15,9 +15,9 @@ version: WMB
 
 **4** Tell those who have a fearful heart, “Be strong! Don’t be afraid! Behold, your God will come with vengeance, God’s retribution. He will come and save you. ^4
 
-**5** Then the eyes of the blind will be opened, and the ears of the deaf will be unstopped. ^5
+**5** Then the eyes of the blind will be opened, and the ears of the deaf will be unstopped. ([[Matthew 11 - WMB]]; [[Matthew (Mattityahu)]]; [[Luke]]; [[Mark]]; [[John (Yochanan)]]) ^5
 
-**6** Then the lame man will leap like a deer, and the tongue of the mute will sing; for waters will break out in the wilderness, and streams in the desert. ^6
+**6** Then the lame man will leap like a deer, and the tongue of the mute will sing; for waters will break out in the wilderness, and streams in the desert. ([[Matthew 11 - WMB]]; [[Matthew (Mattityahu)]]; [[Luke]]; [[Mark]]; [[John (Yochanan)]]) ^6
 
 **7** The burning sand will become a pool, and the thirsty ground springs of water. Grass with reeds and rushes will be in the habitation of jackals, where they lay. ^7
 

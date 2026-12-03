@@ -29,7 +29,7 @@ version: BSB
 
 **11** and have done since the day I appointed judges over My people Israel. I will give you rest from all your enemies. The LORD declares to you that He Himself will establish a house for you. ^11
 
-**12** And when your days are fulfilled and you rest with your fathers, I will raise up your descendant after you, who will come from your own body, and I will establish his kingdom. ^12
+**12** And when your days are fulfilled and you rest with your fathers, I will raise up your descendant after you, who will come from your own body, and I will establish his kingdom. ([[Matthew 1 - BSB]]; [[Acts 13 - BSB]]; [[Romans 1 - BSB]]) ^12
 
 **13** He will build a house for My Name, and I will establish the throne of his kingdom forever. ^13
 

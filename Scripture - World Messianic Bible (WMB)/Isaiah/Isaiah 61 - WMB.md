@@ -7,9 +7,9 @@ version: WMB
 
 ← [[Isaiah 60 - WMB]] | [[Isaiah 62 - WMB]] →
 
-**1** The Lord GOD’s Spirit is on me, because the LORD has anointed me to proclaim good news to the humble. He has sent me to bind up the broken hearted, to proclaim liberty to the captives and release to those who are bound, ^1
+**1** The Lord GOD’s Spirit is on me, because the LORD has anointed me to proclaim good news to the humble. He has sent me to bind up the broken hearted, to proclaim liberty to the captives and release to those who are bound, ([[Matthew 3 - WMB]]; [[Luke 4 - WMB]]; [[John 3 - WMB]]; [[Acts 10 - WMB]]) ^1
 
-**2** to proclaim the year of the LORD’s favor and the day of vengeance of our God, to comfort all who mourn, ^2
+**2** to proclaim the year of the LORD’s favor and the day of vengeance of our God, to comfort all who mourn, ([[Luke 4 - WMB]]) ^2
 
 **3** to provide for those who mourn in Zion, to give to them a garland for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness, that they may be called trees of righteousness, the planting of the LORD, that he may be glorified. ^3
 

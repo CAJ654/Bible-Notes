@@ -13,7 +13,7 @@ version: BSB
 
 **3** I have not learned wisdom, and I have no knowledge of the Holy One. ^3
 
-**4** Who has ascended to heaven and come down? Who has gathered the wind in His hands? Who has bound up the waters in His cloak? Who has established all the ends of the earth? What is His name, and what is the name of His Son—surely you know! ^4
+**4** Who has ascended to heaven and come down? Who has gathered the wind in His hands? Who has bound up the waters in His cloak? Who has established all the ends of the earth? What is His name, and what is the name of His Son—surely you know! ([[Matthew 3 - BSB]]; [[Luke 1 - BSB]]) ^4
 
 **5** Every word of God is flawless; He is a shield to those who take refuge in Him. ^5
 

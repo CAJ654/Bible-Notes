@@ -49,9 +49,9 @@ version: BSB
 
 **21** Then the people asked for a king, and God gave them Saul son of Kish, from the tribe of Benjamin, who ruled forty years. ^21
 
-**22** After removing Saul, He raised up David as their king and testified about him: ‘I have found David son of Jesse a man after My own heart; he will carry out My will in its entirety.’ ^22
+**22** After removing Saul, He raised up David as their king and testified about him: ‘I have found David son of Jesse a man after My own heart; he will carry out My will in its entirety.’ ([[2 Samuel 7 - BSB]]; [[Isaiah 9 - BSB]]; [[Isaiah 11 - BSB]]; [[Jeremiah 23 - BSB]]) ^22
 
-**23** From the descendants of this man, God has brought to Israel the Savior Jesus, as He promised. ^23
+**23** From the descendants of this man, God has brought to Israel the Savior Jesus, as He promised. ([[2 Samuel 7 - BSB]]; [[Isaiah 9 - BSB]]; [[Isaiah 11 - BSB]]; [[Jeremiah 23 - BSB]]) ^23
 
 **24** Before the arrival of Jesus, John preached a baptism of repentance to all the people of Israel. ^24
 

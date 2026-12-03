@@ -7,9 +7,9 @@ version: BSB
 
 ← [[Isaiah 60 - BSB]] | [[Isaiah 62 - BSB]] →
 
-**1** The Spirit of the Lord GOD is on Me, because the LORD has anointed Me to preach good news to the poor. He has sent Me to bind up the brokenhearted, to proclaim liberty to the captives and freedom to the prisoners, ^1
+**1** The Spirit of the Lord GOD is on Me, because the LORD has anointed Me to preach good news to the poor. He has sent Me to bind up the brokenhearted, to proclaim liberty to the captives and freedom to the prisoners, ([[Matthew 3 - BSB]]; [[Luke 4 - BSB]]; [[John 3 - BSB]]; [[Acts 10 - BSB]]) ^1
 
-**2** to proclaim the year of the LORD’s favor and the day of our God’s vengeance, to comfort all who mourn, ^2
+**2** to proclaim the year of the LORD’s favor and the day of our God’s vengeance, to comfort all who mourn, ([[Luke 4 - BSB]]) ^2
 
 **3** to console the mourners in Zion—to give them a crown of beauty for ashes, the oil of joy for mourning, and a garment of praise for a spirit of despair. So they will be called oaks of righteousness, the planting of the LORD, that He may be glorified. ^3
 

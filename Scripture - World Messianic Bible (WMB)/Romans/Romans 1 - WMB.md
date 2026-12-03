@@ -11,7 +11,7 @@ version: WMB
 
 **2** which he promised before through his prophets in the holy Scriptures, ^2
 
-**3** concerning his Son, who was born of the offspring of David according to the flesh, ^3
+**3** concerning his Son, who was born of the offspring of David according to the flesh, ([[2 Samuel 7 - WMB]]; [[Isaiah 9 - WMB]]; [[Isaiah 11 - WMB]]; [[Jeremiah 23 - WMB]]) ^3
 
 **4** who was declared to be the Son of God with power according to the Spirit of holiness, by the resurrection from the dead, Yeshua the Messiah our Lord, ^4
 

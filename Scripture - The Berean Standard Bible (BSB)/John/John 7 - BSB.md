@@ -11,11 +11,11 @@ version: BSB
 
 **2** However, the Jewish Feast of Tabernacles was near. ^2
 
-**3** So Jesus’ brothers said to Him, “Leave here and go to Judea, so that Your disciples there may see the works You are doing. ^3
+**3** So Jesus’ brothers said to Him, “Leave here and go to Judea, so that Your disciples there may see the works You are doing. ([[Mark 6 - BSB]]; [[Luke 9 - BSB]]; [[John 1 - BSB]]; [[John 7 - BSB]]) ^3
 
-**4** For no one who wants to be known publicly acts in secret. Since You are doing these things, show Yourself to the world.” ^4
+**4** For no one who wants to be known publicly acts in secret. Since You are doing these things, show Yourself to the world.” ([[Mark 6 - BSB]]; [[Luke 9 - BSB]]; [[John 1 - BSB]]; [[John 7 - BSB]]) ^4
 
-**5** For even His own brothers did not believe in Him. ^5
+**5** For even His own brothers did not believe in Him. ([[Mark 6 - BSB]]; [[Luke 9 - BSB]]; [[John 1 - BSB]]; [[John 7 - BSB]]) ^5
 
 **6** Therefore Jesus told them, “Although your time is always at hand, My time has not yet come. ^6
 
@@ -101,7 +101,7 @@ version: BSB
 
 **47** “Have you also been deceived?” replied the Pharisees. ^47
 
-**48** “Have any of the rulers or Pharisees believed in Him? ^48
+**48** “Have any of the rulers or Pharisees believed in Him? ([[Psalm 118 - BSB]]) ^48
 
 **49** But this crowd that does not know the law—they are under a curse.” ^49
 

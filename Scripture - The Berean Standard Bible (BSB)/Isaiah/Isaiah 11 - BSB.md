@@ -7,15 +7,15 @@ version: BSB
 
 ← [[Isaiah 10 - BSB]] | [[Isaiah 12 - BSB]] →
 
-**1** Then a shoot will spring up from the stump of Jesse, and a Branch from his roots will bear fruit. ^1
+**1** Then a shoot will spring up from the stump of Jesse, and a Branch from his roots will bear fruit. ([[Matthew 1 - BSB]]; [[Acts 13 - BSB]]; [[Romans 1 - BSB]]) ^1
 
-**2** The Spirit of the LORD will rest on Him—the Spirit of wisdom and understanding, the Spirit of counsel and strength, the Spirit of knowledge and fear of the LORD. ^2
+**2** The Spirit of the LORD will rest on Him—the Spirit of wisdom and understanding, the Spirit of counsel and strength, the Spirit of knowledge and fear of the LORD. ([[Matthew 1 - BSB]]; [[Acts 13 - BSB]]; [[Romans 1 - BSB]]; [[Matthew 3 - BSB]]; [[John 3 - BSB]]; [[Acts 10 - BSB]]) ^2
 
-**3** And He will delight in the fear of the LORD. He will not judge by what His eyes see, and He will not decide by what His ears hear, ^3
+**3** And He will delight in the fear of the LORD. He will not judge by what His eyes see, and He will not decide by what His ears hear, ([[Matthew 1 - BSB]]; [[Acts 13 - BSB]]; [[Romans 1 - BSB]]) ^3
 
-**4** but with righteousness He will judge the poor, and with equity He will decide for the lowly of the earth. He will strike the earth with the rod of His mouth and slay the wicked with the breath of His lips. ^4
+**4** but with righteousness He will judge the poor, and with equity He will decide for the lowly of the earth. He will strike the earth with the rod of His mouth and slay the wicked with the breath of His lips. ([[Matthew 1 - BSB]]; [[Acts 13 - BSB]]; [[Romans 1 - BSB]]) ^4
 
-**5** Righteousness will be the belt around His hips, and faithfulness the sash around His waist. ^5
+**5** Righteousness will be the belt around His hips, and faithfulness the sash around His waist. ([[Matthew 1 - BSB]]; [[Acts 13 - BSB]]; [[Romans 1 - BSB]]) ^5
 
 **6** The wolf will live with the lamb, and the leopard will lie down with the goat; the calf and young lion and fatling will be together, and a little child will lead them. ^6
 

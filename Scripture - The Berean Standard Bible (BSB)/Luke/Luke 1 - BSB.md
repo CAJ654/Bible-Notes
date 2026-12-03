@@ -39,7 +39,7 @@ version: BSB
 
 **16** Many of the sons of Israel he will turn back to the Lord their God. ^16
 
-**17** And he will go on before the Lord in the spirit and power of Elijah, to turn the hearts of the fathers to their children and the disobedient to the wisdom of the righteous—to make ready a people prepared for the Lord.” ^17
+**17** And he will go on before the Lord in the spirit and power of Elijah, to turn the hearts of the fathers to their children and the disobedient to the wisdom of the righteous—to make ready a people prepared for the Lord.” ([[Isaiah 40 - BSB]]; [[Malachi 3 - BSB]]) ^17
 
 **18** “How can I be sure of this?” Zechariah asked the angel. “I am an old man, and my wife is well along in years.” ^18
 
@@ -57,25 +57,25 @@ version: BSB
 
 **25** “The Lord has done this for me. In these days He has shown me favor and taken away my disgrace among the people.” ^25
 
-**26** In the sixth month, God sent the angel Gabriel to a town in Galilee called Nazareth, ^26
+**26** In the sixth month, God sent the angel Gabriel to a town in Galilee called Nazareth, ([[Isaiah 7 - BSB]]) ^26
 
-**27** to a virgin pledged in marriage to a man named Joseph, who was of the house of David. And the virgin’s name was Mary. ^27
+**27** to a virgin pledged in marriage to a man named Joseph, who was of the house of David. And the virgin’s name was Mary. ([[Isaiah 7 - BSB]]) ^27
 
-**28** The angel appeared to her and said, “Greetings, you who are highly favored! The Lord is with you.” ^28
+**28** The angel appeared to her and said, “Greetings, you who are highly favored! The Lord is with you.” ([[Isaiah 7 - BSB]]) ^28
 
-**29** Mary was greatly troubled at his words and wondered what kind of greeting this might be. ^29
+**29** Mary was greatly troubled at his words and wondered what kind of greeting this might be. ([[Isaiah 7 - BSB]]) ^29
 
-**30** So the angel told her, “Do not be afraid, Mary, for you have found favor with God. ^30
+**30** So the angel told her, “Do not be afraid, Mary, for you have found favor with God. ([[Isaiah 7 - BSB]]) ^30
 
-**31** Behold, you will conceive and give birth to a son, and you are to give Him the name Jesus. ^31
+**31** Behold, you will conceive and give birth to a son, and you are to give Him the name Jesus. ([[Isaiah 7 - BSB]]) ^31
 
-**32** He will be great and will be called the Son of the Most High. The Lord God will give Him the throne of His father David, ^32
+**32** He will be great and will be called the Son of the Most High. The Lord God will give Him the throne of His father David, ([[Psalm 2 - BSB]]; [[Proverbs 30 - BSB]]; [[Isaiah 7 - BSB]]) ^32
 
-**33** and He will reign over the house of Jacob forever. His kingdom will never end!” ^33
+**33** and He will reign over the house of Jacob forever. His kingdom will never end!” ([[Isaiah 7 - BSB]]) ^33
 
-**34** “How can this be,” Mary asked the angel, “since I am a virgin?” ^34
+**34** “How can this be,” Mary asked the angel, “since I am a virgin?” ([[Isaiah 7 - BSB]]) ^34
 
-**35** The angel replied, “The Holy Spirit will come upon you, and the power of the Most High will overshadow you. So the Holy One to be born will be called the Son of God. ^35
+**35** The angel replied, “The Holy Spirit will come upon you, and the power of the Most High will overshadow you. So the Holy One to be born will be called the Son of God. ([[Isaiah 7 - BSB]]) ^35
 
 **36** Look, even Elizabeth your relative has conceived a son in her old age, and she who was called barren is in her sixth month. ^36
 

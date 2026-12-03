@@ -37,11 +37,11 @@ version: BSB
 
 **15** In those days Peter stood up among the brothers (a gathering of about a hundred and twenty) and said, ^15
 
-**16** “Brothers, the Scripture had to be fulfilled that the Holy Spirit foretold through the mouth of David concerning Judas, who became a guide for those who arrested Jesus. ^16
+**16** “Brothers, the Scripture had to be fulfilled that the Holy Spirit foretold through the mouth of David concerning Judas, who became a guide for those who arrested Jesus. ([[Psalm 41 - BSB]]; [[Psalm 55 - BSB]]) ^16
 
-**17** He was one of our number and shared in this ministry.” ^17
+**17** He was one of our number and shared in this ministry.” ([[Psalm 41 - BSB]]; [[Psalm 55 - BSB]]) ^17
 
-**18** (Now with the reward for his wickedness Judas bought a field; there he fell headlong and burst open in the middle, and all his intestines spilled out. ^18
+**18** (Now with the reward for his wickedness Judas bought a field; there he fell headlong and burst open in the middle, and all his intestines spilled out. ([[Psalm 41 - BSB]]; [[Psalm 55 - BSB]]) ^18
 
 **19** This became known to all who lived in Jerusalem, so they called that field in their own language Akeldama, that is, Field of Blood.) ^19
 

@@ -19,7 +19,7 @@ version: BSB
 
 **6** If someone asks him, ‘What are these wounds on your chest?’ he will answer, ‘These are the wounds I received in the house of my friends.’ ^6
 
-**7** Awake, O sword, against My Shepherd, against the man who is My Companion, declares the LORD of Hosts. Strike the Shepherd, and the sheep will be scattered, and I will turn My hand against the little ones. ^7
+**7** Awake, O sword, against My Shepherd, against the man who is My Companion, declares the LORD of Hosts. Strike the Shepherd, and the sheep will be scattered, and I will turn My hand against the little ones. ([[Matthew 26 - BSB]]) ^7
 
 **8** And in all the land, declares the LORD, two-thirds will be cut off and perish, but a third will be left in it. ^8
 

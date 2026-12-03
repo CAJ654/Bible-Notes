@@ -37,11 +37,11 @@ version: WEBU
 
 **15** In these days, Peter stood up in the middle of the disciples (and the number of names was about one hundred twenty), and said, ^15
 
-**16** “Brothers, it was necessary that this Scripture should be fulfilled, which the Holy Spirit spoke before by the mouth of David concerning Judas, who was guide to those who took Jesus. ^16
+**16** “Brothers, it was necessary that this Scripture should be fulfilled, which the Holy Spirit spoke before by the mouth of David concerning Judas, who was guide to those who took Jesus. ([[Psalms 41 - WEBU]]; [[Psalms 55 - WEBU]]) ^16
 
-**17** For he was counted with us, and received his portion in this ministry. ^17
+**17** For he was counted with us, and received his portion in this ministry. ([[Psalms 41 - WEBU]]; [[Psalms 55 - WEBU]]) ^17
 
-**18** Now this man obtained a field with the reward for his wickedness; and falling headlong, his body burst open and all his intestines gushed out. ^18
+**18** Now this man obtained a field with the reward for his wickedness; and falling headlong, his body burst open and all his intestines gushed out. ([[Psalms 41 - WEBU]]; [[Psalms 55 - WEBU]]) ^18
 
 **19** It became known to everyone who lived in Jerusalem that in their language that field was called ‘Akeldama,’ that is, ‘The field of blood.’ ^19
 

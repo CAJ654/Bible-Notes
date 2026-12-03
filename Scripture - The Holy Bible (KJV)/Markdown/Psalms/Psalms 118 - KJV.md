@@ -49,7 +49,7 @@ version: KJV
 
 **21** I will praise thee: for thou hast heard me, and art become my salvation. ^21
 
-**22** The stone which the builders refused is become the head stone of the corner. ^22
+**22** The stone which the builders refused is become the head stone of the corner. ([[Matthew 21 - KJV]]; [[John 7 - KJV]]) ^22
 
 **23** This is the LORD'S doing; it is marvellous in our eyes. ^23
 

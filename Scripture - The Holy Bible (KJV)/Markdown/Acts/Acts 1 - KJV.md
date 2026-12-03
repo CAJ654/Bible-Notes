@@ -37,11 +37,11 @@ version: KJV
 
 **15** And in those days Peter stood up in the midst of the disciples, and said, (the number of names together were about an hundred and twenty,) ^15
 
-**16** Men and brethren, this scripture must needs have been fulfilled, which the Holy Ghost by the mouth of David spake before concerning Judas, which was guide to them that took Jesus. ^16
+**16** Men and brethren, this scripture must needs have been fulfilled, which the Holy Ghost by the mouth of David spake before concerning Judas, which was guide to them that took Jesus. ([[Psalms 41 - KJV]]; [[Psalms 55 - KJV]]) ^16
 
-**17** For he was numbered with us, and had obtained part of this ministry. ^17
+**17** For he was numbered with us, and had obtained part of this ministry. ([[Psalms 41 - KJV]]; [[Psalms 55 - KJV]]) ^17
 
-**18** Now this man purchased a field with the reward of iniquity; and falling headlong, he burst asunder in the midst, and all his bowels gushed out. ^18
+**18** Now this man purchased a field with the reward of iniquity; and falling headlong, he burst asunder in the midst, and all his bowels gushed out. ([[Psalms 41 - KJV]]; [[Psalms 55 - KJV]]) ^18
 
 **19** And it was known unto all the dwellers at Jerusalem; insomuch as that field is called in their proper tongue, Aceldama, that is to say, The field of blood. ^19
 

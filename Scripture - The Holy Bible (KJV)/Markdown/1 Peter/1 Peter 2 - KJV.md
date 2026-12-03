@@ -49,7 +49,7 @@ version: KJV
 
 **21** For even hereunto were ye called: because Christ also suffered for us, leaving us an example, that ye should follow his steps: ^21
 
-**22** Who did no sin, neither was guile found in his mouth: ^22
+**22** Who did no sin, neither was guile found in his mouth: ([[Isaiah 53 - KJV]]) ^22
 
 **23** Who, when he was reviled, reviled not again; when he suffered, he threatened not; but committed himself to him that judgeth righteously: ^23
 

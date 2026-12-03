@@ -35,13 +35,13 @@ version: KJV
 
 **14** For these nations, which thou shalt possess, hearkened unto observers of times, and unto diviners: but as for thee, the LORD thy God hath not suffered thee so to do. ^14
 
-**15** The LORD thy God will raise up unto thee a Prophet from the midst of thee, of thy brethren, like unto me; unto him ye shall hearken; ^15
+**15** The LORD thy God will raise up unto thee a Prophet from the midst of thee, of thy brethren, like unto me; unto him ye shall hearken; ([[Acts 3 - KJV]]) ^15
 
 **16** According to all that thou desiredst of the LORD thy God in Horeb in the day of the assembly, saying, Let me not hear again the voice of the LORD my God, neither let me see this great fire any more, that I die not. ^16
 
 **17** And the LORD said unto me, They have well spoken that which they have spoken. ^17
 
-**18** I will raise them up a Prophet from among their brethren, like unto thee, and will put my words in his mouth; and he shall speak unto them all that I shall command him. ^18
+**18** I will raise them up a Prophet from among their brethren, like unto thee, and will put my words in his mouth; and he shall speak unto them all that I shall command him. ([[Acts 3 - KJV]]) ^18
 
 **19** And it shall come to pass, that whosoever will not hearken unto my words which he shall speak in my name, I will require it of him. ^19
 

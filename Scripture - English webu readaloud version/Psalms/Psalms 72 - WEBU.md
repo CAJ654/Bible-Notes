@@ -25,9 +25,9 @@ version: WEBU
 
 **9** Those who dwell in the wilderness shall bow before him. His enemies shall lick the dust. ^9
 
-**10** The kings of Tarshish and of the islands will bring tribute. The kings of Sheba and Seba shall offer gifts. ^10
+**10** The kings of Tarshish and of the islands will bring tribute. The kings of Sheba and Seba shall offer gifts. ([[Matthew 2 - WEBU]]) ^10
 
-**11** Yes, all kings shall fall down before him. All nations shall serve him. ^11
+**11** Yes, all kings shall fall down before him. All nations shall serve him. ([[Matthew 2 - WEBU]]) ^11
 
 **12** For he will deliver the needy when he cries; the poor, who has no helper. ^12
 

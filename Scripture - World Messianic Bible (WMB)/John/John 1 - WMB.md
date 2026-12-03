@@ -7,7 +7,7 @@ version: WMB
 
 [[John 2 - WMB]] →
 
-**1** In the beginning was the Word, and the Word was with God, and the Word was God. ^1
+**1** In the beginning was the Word, and the Word was with God, and the Word was God.  ([[Micah 5 - WMB]]) ^1
 
 **2** The same was in the beginning with God. ^2
 
@@ -27,7 +27,7 @@ version: WMB
 
 **10** He was in the world, and the world was made through him, and the world didn’t recognize him. ^10
 
-**11** He came to his own, and those who were his own didn’t receive him. ^11
+**11** He came to his own, and those who were his own didn’t receive him. ([[Mark 6 - WMB]]; [[Luke 9 - WMB]]; [[John 1 - WMB]]; [[John 7 - WMB]])  ^11
 
 **12** But as many as received him, to them he gave the right to become God’s children, to those who believe in his name: ^12
 

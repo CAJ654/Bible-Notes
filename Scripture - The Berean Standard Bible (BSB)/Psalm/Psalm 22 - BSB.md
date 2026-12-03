@@ -19,9 +19,9 @@ version: BSB
 
 **6** But I am a worm and not a man, scorned by men and despised by the people. ^6
 
-**7** All who see me mock me; they sneer and shake their heads: ^7
+**7** All who see me mock me; they sneer and shake their heads: ([[Matthew 26 - BSB]]; [[Matthew 27 - BSB]]) ^7
 
-**8** “He trusts in the LORD, let the LORD deliver him; let the LORD rescue him, since He delights in him.” ^8
+**8** “He trusts in the LORD, let the LORD deliver him; let the LORD rescue him, since He delights in him.” ([[Matthew 26 - BSB]]; [[Matthew 27 - BSB]]) ^8
 
 **9** Yet You brought me forth from the womb; You made me secure at my mother’s breast. ^9
 

@@ -25,7 +25,7 @@ version: KJV
 
 **9** Judah is a lion's whelp: from the prey, my son, thou art gone up: he stooped down, he couched as a lion, and as an old lion; who shall rouse him up? ^9
 
-**10** The sceptre shall not depart from Judah, nor a lawgiver from between his feet, until Shiloh come; and unto him shall the gathering of the people be. ^10
+**10** The sceptre shall not depart from Judah, nor a lawgiver from between his feet, until Shiloh come; and unto him shall the gathering of the people be. ([[Matthew 1 - KJV]]; [[Luke 3 - KJV]]; [[Hebrews 7 - KJV]]) ^10
 
 **11** Binding his foal unto the vine, and his ass's colt unto the choice vine; he washed his garments in wine, and his clothes in the blood of grapes: ^11
 

@@ -7,17 +7,17 @@ version: KJV
 
 ← [[Luke 2 - KJV]] | [[Luke 4 - KJV]] →
 
-**1** Now in the fifteenth year of the reign of Tiberius Caesar, Pontius Pilate being governor of Judaea, and Herod being tetrarch of Galilee, and his brother Philip tetrarch of Ituraea and of the region of Trachonitis, and Lysanias the tetrarch of Abilene, ^1
+**1** Now in the fifteenth year of the reign of Tiberius Caesar, Pontius Pilate being governor of Judaea, and Herod being tetrarch of Galilee, and his brother Philip tetrarch of Ituraea and of the region of Trachonitis, and Lysanias the tetrarch of Abilene, ([[Daniel 9 - KJV]]) ^1
 
-**2** Annas and Caiaphas being the high priests, the word of God came unto John the son of Zacharias in the wilderness. ^2
+**2** Annas and Caiaphas being the high priests, the word of God came unto John the son of Zacharias in the wilderness. ([[Isaiah 40 - KJV]]; [[Malachi 3 - KJV]]) ^2
 
-**3** And he came into all the country about Jordan, preaching the baptism of repentance for the remission of sins; ^3
+**3** And he came into all the country about Jordan, preaching the baptism of repentance for the remission of sins; ([[Isaiah 40 - KJV]]; [[Malachi 3 - KJV]]) ^3
 
-**4** As it is written in the book of the words of Esaias the prophet, saying, The voice of one crying in the wilderness, Prepare ye the way of the Lord, make his paths straight. ^4
+**4** As it is written in the book of the words of Esaias the prophet, saying, The voice of one crying in the wilderness, Prepare ye the way of the Lord, make his paths straight. ([[Isaiah 40 - KJV]]; [[Malachi 3 - KJV]]) ^4
 
-**5** Every valley shall be filled, and every mountain and hill shall be brought low; and the crooked shall be made straight, and the rough ways shall be made smooth; ^5
+**5** Every valley shall be filled, and every mountain and hill shall be brought low; and the crooked shall be made straight, and the rough ways shall be made smooth; ([[Isaiah 40 - KJV]]; [[Malachi 3 - KJV]]) ^5
 
-**6** And all flesh shall see the salvation of God. ^6
+**6** And all flesh shall see the salvation of God. ([[Isaiah 40 - KJV]]; [[Malachi 3 - KJV]]) ^6
 
 **7** Then said he to the multitude that came forth to be baptized of him, O generation of vipers, who hath warned you to flee from the wrath to come? ^7
 
@@ -51,7 +51,7 @@ version: KJV
 
 **22** And the Holy Ghost descended in a bodily shape like a dove upon him, and a voice came from heaven, which said, Thou art my beloved Son; in thee I am well pleased. ^22
 
-**23** And Jesus himself began to be about thirty years of age, being (as was supposed) the son of Joseph, which was the son of Heli, ^23
+**23** And Jesus himself began to be about thirty years of age, being (as was supposed) the son of Joseph, which was the son of Heli, ([[Daniel 9 - KJV]]) ^23
 
 **24** Which was the son of Matthat, which was the son of Levi, which was the son of Melchi, which was the son of Janna, which was the son of Joseph, ^24
 
@@ -73,7 +73,7 @@ version: KJV
 
 **33** Which was the son of Aminadab, which was the son of Aram, which was the son of Esrom, which was the son of Phares, which was the son of Juda, ^33
 
-**34** Which was the son of Jacob, which was the son of Isaac, which was the son of Abraham, which was the son of Thara, which was the son of Nachor, ^34
+**34** Which was the son of Jacob, which was the son of Isaac, which was the son of Abraham, which was the son of Thara, which was the son of Nachor, ([[Genesis 17 - KJV]]; [[Genesis 21 - KJV]]; [[Genesis 28 - KJV]]; [[Genesis 49 - KJV]]; [[Numbers 24 - KJV]]) ^34
 
 **35** Which was the son of Saruch, which was the son of Ragau, which was the son of Phalec, which was the son of Heber, which was the son of Sala, ^35
 

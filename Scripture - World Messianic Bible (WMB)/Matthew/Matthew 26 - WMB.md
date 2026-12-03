@@ -35,7 +35,7 @@ version: WMB
 
 **14** Then one of the twelve, who was called Judah Iscariot, went to the chief priests ^14
 
-**15** and said, “What are you willing to give me if I deliver him to you?” So they weighed out for him thirty pieces of silver. ^15
+**15** and said, “What are you willing to give me if I deliver him to you?” So they weighed out for him thirty pieces of silver. ([[Zechariah 11 - WMB]]) ^15
 
 **16** From that time he sought opportunity to betray him. ^16
 
@@ -47,15 +47,15 @@ version: WMB
 
 **20** Now when evening had come, he was reclining at the table with the twelve disciples. ^20
 
-**21** As they were eating, he said, “Most certainly I tell you that one of you will betray me.” ^21
+**21** As they were eating, he said, “Most certainly I tell you that one of you will betray me.” ([[Psalms 41 - WMB]]; [[Psalms 55 - WMB]]) ^21
 
-**22** They were exceedingly sorrowful, and each began to ask him, “It isn’t me, is it, Lord?” ^22
+**22** They were exceedingly sorrowful, and each began to ask him, “It isn’t me, is it, Lord?” ([[Psalms 41 - WMB]]; [[Psalms 55 - WMB]]) ^22
 
-**23** He answered, “He who dipped his hand with me in the dish will betray me. ^23
+**23** He answered, “He who dipped his hand with me in the dish will betray me. ([[Psalms 41 - WMB]]; [[Psalms 55 - WMB]]) ^23
 
-**24** The Son of Man goes even as it is written of him, but woe to that man through whom the Son of Man is betrayed! It would be better for that man if he had not been born.” ^24
+**24** The Son of Man goes even as it is written of him, but woe to that man through whom the Son of Man is betrayed! It would be better for that man if he had not been born.” ([[Psalms 41 - WMB]]; [[Psalms 55 - WMB]]) ^24
 
-**25** Judah, who betrayed him, answered, “It isn’t me, is it, Rabbi?” He said to him, “You said it.” ^25
+**25** Judah, who betrayed him, answered, “It isn’t me, is it, Rabbi?” He said to him, “You said it.” ([[Psalms 41 - WMB]]; [[Psalms 55 - WMB]]) ^25
 
 **26** As they were eating, Yeshua took bread, gave thanks for it, and broke it. He gave to the disciples and said, “Take, eat; this is my body.” ^26
 
@@ -67,7 +67,7 @@ version: WMB
 
 **30** When they had sung the Hallel, they went out to the Mount of Olives. ^30
 
-**31** Then Yeshua said to them, “All of you will be made to stumble because of me tonight, for it is written, ‘I will strike the shepherd, and the sheep of the flock will be scattered.’ ^31
+**31** Then Yeshua said to them, “All of you will be made to stumble because of me tonight, for it is written, ‘I will strike the shepherd, and the sheep of the flock will be scattered.’ ([[Zechariah 13 - WMB]]) ^31
 
 **32** But after I am raised up, I will go before you into Galilee.” ^32
 
@@ -99,13 +99,13 @@ version: WMB
 
 **46** Arise, let’s be going. Behold, he who betrays me is at hand.” ^46
 
-**47** While he was still speaking, behold, Judah, one of the twelve, came, and with him a great multitude with swords and clubs, from the chief priests and elders of the people. ^47
+**47** While he was still speaking, behold, Judah, one of the twelve, came, and with him a great multitude with swords and clubs, from the chief priests and elders of the people. ([[Psalms 41 - WMB]]; [[Psalms 55 - WMB]]) ^47
 
-**48** Now he who betrayed him had given them a sign, saying, “Whoever I kiss, he is the one. Seize him.” ^48
+**48** Now he who betrayed him had given them a sign, saying, “Whoever I kiss, he is the one. Seize him.” ([[Psalms 41 - WMB]]; [[Psalms 55 - WMB]]) ^48
 
-**49** Immediately he came to Yeshua, and said, “Greetings, Rabbi!” and kissed him. ^49
+**49** Immediately he came to Yeshua, and said, “Greetings, Rabbi!” and kissed him. ([[Psalms 41 - WMB]]; [[Psalms 55 - WMB]]) ^49
 
-**50** Yeshua said to him, “Friend, why are you here?” Then they came and laid hands on Yeshua, and took him. ^50
+**50** Yeshua said to him, “Friend, why are you here?” Then they came and laid hands on Yeshua, and took him. ([[Psalms 41 - WMB]]; [[Psalms 55 - WMB]]) ^50
 
 **51** Behold, one of those who were with Yeshua stretched out his hand and drew his sword, and struck the servant of the high priest, and cut off his ear. ^51
 
@@ -117,7 +117,7 @@ version: WMB
 
 **55** In that hour Yeshua said to the multitudes, “Have you come out as against a robber with swords and clubs to seize me? I sat daily in the temple teaching, and you didn’t arrest me. ^55
 
-**56** But all this has happened that the Scriptures of the prophets might be fulfilled.” Then all the disciples left him and fled. ^56
+**56** But all this has happened that the Scriptures of the prophets might be fulfilled.” Then all the disciples left him and fled. ([[Zechariah 13 - WMB]]) ^56
 
 **57** Those who had taken Yeshua led him away to Caiaphas the high priest, where the scribes and the elders were gathered together. ^57
 
@@ -139,9 +139,9 @@ version: WMB
 
 **66** What do you think?” They answered, “He is worthy of death!” ^66
 
-**67** Then they spat in his face and beat him with their fists, and some slapped him, ^67
+**67** Then they spat in his face and beat him with their fists, and some slapped him, ([[Isaiah 50 - WMB]]; [[Psalms 22 - WMB]]) ^67
 
-**68** saying, “Prophesy to us, you Messiah! Who hit you?” ^68
+**68** saying, “Prophesy to us, you Messiah! Who hit you?” ([[Psalms 22 - WMB]]) ^68
 
 **69** Now Peter was sitting outside in the court, and a maid came to him, saying, “You were also with Yeshua, the Galilean!” ^69
 

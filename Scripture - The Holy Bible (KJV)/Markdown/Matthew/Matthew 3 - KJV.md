@@ -7,11 +7,11 @@ version: KJV
 
 ← [[Matthew 2 - KJV]] | [[Matthew 4 - KJV]] →
 
-**1** In those days came John the Baptist, preaching in the wilderness of Judaea, ^1
+**1** In those days came John the Baptist, preaching in the wilderness of Judaea, ([[Isaiah 40 - KJV]]; [[Malachi 3 - KJV]]; [[Isaiah 11 - KJV]]; [[Isaiah 61 - KJV]]; [[Psalms 45 - KJV]]) ^1
 
-**2** And saying, Repent ye: for the kingdom of heaven is at hand. ^2
+**2** And saying, Repent ye: for the kingdom of heaven is at hand. ([[Isaiah 40 - KJV]]; [[Malachi 3 - KJV]]; [[Isaiah 11 - KJV]]; [[Isaiah 61 - KJV]]; [[Psalms 45 - KJV]]) ^2
 
-**3** For this is he that was spoken of by the prophet Esaias, saying, The voice of one crying in the wilderness, Prepare ye the way of the Lord, make his paths straight. ^3
+**3** For this is he that was spoken of by the prophet Esaias, saying, The voice of one crying in the wilderness, Prepare ye the way of the Lord, make his paths straight. ([[Isaiah 40 - KJV]]; [[Malachi 3 - KJV]]; [[Isaiah 11 - KJV]]; [[Isaiah 61 - KJV]]; [[Psalms 45 - KJV]]) ^3
 
 **4** And the same John had his raiment of camel's hair, and a leathern girdle about his loins; and his meat was locusts and wild honey. ^4
 
@@ -37,8 +37,8 @@ version: KJV
 
 **15** And Jesus answering said unto him, Suffer it to be so now: for thus it becometh us to fulfil all righteousness. Then he suffered him. ^15
 
-**16** And Jesus, when he was baptized, went up straightway out of the water: and, lo, the heavens were opened unto him, and he saw the Spirit of God descending like a dove, and lighting upon him: ^16
+**16** And Jesus, when he was baptized, went up straightway out of the water: and, lo, the heavens were opened unto him, and he saw the Spirit of God descending like a dove, and lighting upon him: ([[Isaiah 11 - KJV]]; [[Isaiah 61 - KJV]]; [[Psalms 45 - KJV]]) ^16
 
-**17** And lo a voice from heaven, saying, This is my beloved Son, in whom I am well pleased. ^17
+**17** And lo a voice from heaven, saying, This is my beloved Son, in whom I am well pleased. ([[Psalms 2 - KJV]]; [[Proverbs 30 - KJV]]) ^17
 
 ← [[Matthew 2 - KJV]] | [[Matthew 4 - KJV]] →

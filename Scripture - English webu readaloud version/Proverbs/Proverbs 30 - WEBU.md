@@ -13,7 +13,7 @@ version: WEBU
 
 **3** I have not learned wisdom, neither do I have the knowledge of the Holy One. ^3
 
-**4** Who has ascended up into heaven, and descended? Who has gathered the wind in his fists? Who has bound the waters in his garment? Who has established all the ends of the earth? What is his name, and what is his son’s name, if you know? ^4
+**4** Who has ascended up into heaven, and descended? Who has gathered the wind in his fists? Who has bound the waters in his garment? Who has established all the ends of the earth? What is his name, and what is his son’s name, if you know? ([[Matthew 3 - WEBU]]; [[Luke 1 - WEBU]]) ^4
 
 **5** “Every word of God is flawless. He is a shield to those who take refuge in him. ^5
 

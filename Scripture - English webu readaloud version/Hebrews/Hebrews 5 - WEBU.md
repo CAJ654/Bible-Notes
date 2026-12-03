@@ -15,9 +15,9 @@ version: WEBU
 
 **4** Nobody takes this honor on himself, but he is called by God, just like Aaron was. ^4
 
-**5** So also Christ didn’t glorify himself to be made a high priest, but it was he who said to him, “You are my Son. Today I have become your father.” ^5
+**5** So also Christ didn’t glorify himself to be made a high priest, but it was he who said to him, “You are my Son. Today I have become your father.” ([[Psalms 110 - WEBU]]) ^5
 
-**6** As he says also in another place, “You are a priest forever, after the order of Melchizedek.” ^6
+**6** As he says also in another place, “You are a priest forever, after the order of Melchizedek.” ([[Psalms 110 - WEBU]]) ^6
 
 **7** He, in the days of his flesh, having offered up prayers and petitions with strong crying and tears to him who was able to save him from death, and having been heard for his godly fear, ^7
 

@@ -25,9 +25,9 @@ version: KJV
 
 **9** They that dwell in the wilderness shall bow before him; and his enemies shall lick the dust. ^9
 
-**10** The kings of Tarshish and of the isles shall bring presents: the kings of Sheba and Seba shall offer gifts. ^10
+**10** The kings of Tarshish and of the isles shall bring presents: the kings of Sheba and Seba shall offer gifts. ([[Matthew 2 - KJV]]) ^10
 
-**11** Yea, all kings shall fall down before him: all nations shall serve him. ^11
+**11** Yea, all kings shall fall down before him: all nations shall serve him. ([[Matthew 2 - KJV]]) ^11
 
 **12** For he shall deliver the needy when he crieth; the poor also, and him that hath no helper. ^12
 
