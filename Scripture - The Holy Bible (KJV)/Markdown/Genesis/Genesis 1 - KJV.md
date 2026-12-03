@@ -6,7 +6,7 @@ version: KJV
 # Genesis 1 (KJV)
 [[Genesis 2 - KJV]] →
 
-**1** In the beginning God created the heaven and the earth. ^1
+**1** In the beginning God created the heaven and the earth. ([[John 1 - KJV]]) ^1
 
 **2** And the earth was without form, and void; and darkness was upon the face of the deep. And the Spirit of God moved upon the face of the waters. ^2
 

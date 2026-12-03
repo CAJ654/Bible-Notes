@@ -7,7 +7,7 @@ version: BSB
 
 [[Genesis 2 - BSB]] →
 
-**1** In the beginning God created the heavens and the earth. ^1
+**1** In the beginning God created the heavens and the earth. ([[John 1 - BSB]]) ^1
 
 **2** Now the earth was formless and void, and darkness was over the surface of the deep. And the Spirit of God was hovering over the surface of the waters. ^2
 

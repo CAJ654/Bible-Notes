@@ -7,7 +7,7 @@ version: KJV
 
 [[John 2 - KJV]] →
 
-**1** In the beginning was the Word, and the Word was with God, and the Word was God. ([[Micah 5 - KJV]]) ^1
+**1** In the beginning was the Word, and the Word was with God, and the Word was God. ([[Genesis 1 - KJV]]; [[Micah 5 - KJV]]) ^1
 
 **2** The same was in the beginning with God. ^2
 

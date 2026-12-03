@@ -1,0 +1,12 @@
+views:
+  - type: table
+    name: View
+  - type: map
+    name: Map View
+    filters:
+      and:
+        - or:
+            - file.folder == "Scripture - English webu readaloud version"
+            - file.folder == "Scripture - The Holy Bible (KJV)"
+            - file.folder == "Scripture - The Berean Standard Bible (BSB)"
+            - file.folder == "Scripture - World Messianic Bible (WMB)"

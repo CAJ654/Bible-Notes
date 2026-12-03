@@ -475,11 +475,11 @@
   "textFadeMultiplier": -3,
   "nodeSizeMultiplier": 1,
   "lineSizeMultiplier": 1,
-  "collapse-forces": true,
-  "centerStrength": 0.500485782757951,
+  "collapse-forces": false,
+  "centerStrength": 0.728479823822786,
   "repelStrength": 20,
   "linkStrength": 1,
   "linkDistance": 500,
-  "scale": 0.030182895067324023,
-  "close": false
+  "scale": 0.059326171874999854,
+  "close": true
 }

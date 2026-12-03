@@ -7,7 +7,7 @@ version: WEBU
 
 [[Genesis 2 - WEBU]] →
 
-**1** In the beginning, God created the heavens and the earth. ^1
+**1** In the beginning, God created the heavens and the earth. ([[John 1 - WEBU]]) ^1
 
 **2** The earth was formless and empty. Darkness was on the surface of the deep and God’s Spirit was hovering over the surface of the waters. ^2
 

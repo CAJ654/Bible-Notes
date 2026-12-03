@@ -7,7 +7,7 @@ version: BSB
 
 [[John 2 - BSB]] →
 
-**1** In the beginning was the Word, and the Word was with God, and the Word was God. ([[Micah 5 - BSB]]) ^1
+**1** In the beginning was the Word, and the Word was with God, and the Word was God. ([[Genesis 1 - BSB]]; [[Micah 5 - BSB]]) ^1
 
 **2** He was with God in the beginning. ^2
 
