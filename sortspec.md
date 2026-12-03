@@ -8,11 +8,11 @@ sorting-spec: |
 
   target-folder: Notes/Tanakh/Torah
   Torah Table of Contents.md
-  Genesis (B'resheet).md
-  Exodus (Sh'mot).md
-  Leviticus (Vayikra).md
-  Numbers (B'midbar).md
-  Deuteronomy (D'varim).md
+  Genesis (B'resheet)
+  Exodus (Sh'mot)
+  Leviticus (Vayikra)
+  Numbers (B'midbar)
+  Deuteronomy (D'varim)
 
   target-folder: Notes/Tanakh/Prophets
   Prophets Table of Contents.md
@@ -21,49 +21,49 @@ sorting-spec: |
 
   target-folder: Notes/Tanakh/Prophets/Earlier Prophets
   Earlier Prophets Table of Contents.md
-  Joshua (Yehoshua).md
-  Judges (Shoftim).md
-  1 Samuel (Shmuel Alef).md
-  2 Samuel (Shmuel Bet).md
-  1 Kings (Melachim Alef).md
-  2 Kings (Melachim Bet).md
+  Joshua (Yehoshua)
+  Judges (Shoftim)
+  1 Samuel (Shmuel Alef)
+  2 Samuel (Shmuel Bet)
+  1 Kings (Melachim Alef)
+  2 Kings (Melachim Bet)
 
   target-folder: Notes/Tanakh/Prophets/Latter Prophets
   'Greater' Prophets
   'Minor' Prophets
 
   target-folder: Notes/Tanakh/Prophets/Latter Prophets/'Greater' Prophets
-  Isaiah (Yeshayahu).md
-  Jeremiah (Yirmiyahu).md
-  Ezekiel (Yechezkel).md
+  Isaiah (Yeshayahu)
+  Jeremiah (Yirmiyahu)
+  Ezekiel (Yechezkel)
 
   target-folder: Notes/Tanakh/Prophets/Latter Prophets/'Minor' Prophets
-  Hosea (Hoshea).md
-  Joel (Yo'el).md
-  Amos ('Amos).md
-  Obadiah ('Ovadyah).md
-  Jonah (Yonah).md
-  Micah (Mikhah).md
-  Nahum (Nachum).md
-  Habakkuk (Chavakuk).md
-  Zephaniah (Tzefanyah).md
-  Haggai (Chaggai).md
-  Zechariah (Zekharyah).md
-  Malachi (Mal'akhi).md
+  Hosea (Hoshea)
+  Joel (Yo'el)
+  Amos ('Amos)
+  Obadiah ('Ovadyah)
+  Jonah (Yonah)
+  Micah (Mikhah)
+  Nahum (Nachum)
+  Habakkuk (Chavakuk)
+  Zephaniah (Tzefanyah)
+  Haggai (Chaggai)
+  Zechariah (Zekharyah)
+  Malachi (Mal'akhi)
 
   target-folder: Notes/Tanakh/Writings
-  Psalms (Tehillim).md
-  Proverbs (Mishlei).md
-  Job (Iyov).md
-  Song of Songs (Shir Hashirim).md
-  Ruth (Rut).md
-  Lamentations (Eichah).md
-  Ecclesiastes (Kohelet).md
-  Esther (Ester).md
-  Daniel (Dani'el).md
-  Ezra ('Ezra).md
-  Nehemiah (Nechemyah).md
-  1 Chronicles (Divrei-HamYamim Alef).md
-  2 Chronicles (Divrei-HamYamim Bet).md
+  Psalms (Tehillim)
+  Proverbs (Mishlei)
+  Job (Iyov)
+  Song of Songs (Shir Hashirim)
+  Ruth (Rut)
+  Lamentations (Eichah)
+  Ecclesiastes (Kohelet)
+  Esther (Ester)
+  Daniel (Dani'el)
+  Ezra ('Ezra)
+  Nehemiah (Nechemyah)
+  1 Chronicles (Divrei-HamYamim Alef)
+  2 Chronicles (Divrei-HamYamim Bet)
 
 ---
