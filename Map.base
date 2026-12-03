@@ -7,8 +7,4 @@ views:
       and:
         - or:
             - file.inFolder("Notes")
-            - file.folder == "Scripture - English webu readaloud version"
-            - file.folder == "Scripture - The Holy Bible (KJV)"
-            - file.folder == "Scripture - The Berean Standard Bible (BSB)"
-            - file.folder == "Scripture - World Messianic Bible (WMB)"
     coordinates: note.location

@@ -476,10 +476,10 @@
   "nodeSizeMultiplier": 1,
   "lineSizeMultiplier": 1,
   "collapse-forces": false,
-  "centerStrength": 0.728479823822786,
+  "centerStrength": 0.707753092816892,
   "repelStrength": 20,
   "linkStrength": 1,
   "linkDistance": 500,
-  "scale": 0.059326171874999854,
-  "close": true
+  "scale": 0.04231590268975911,
+  "close": false
 }
