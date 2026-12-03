@@ -1,4 +1,5 @@
 ---
+location: "33.5138, 36.2765"
 status: unread
 ---
 Book: [[2 Samuel (Shmuel Bet)]]

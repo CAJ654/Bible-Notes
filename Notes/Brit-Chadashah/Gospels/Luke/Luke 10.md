@@ -1,4 +1,5 @@
 ---
+location: "31.7000, 35.3000"
 status: unread
 ---
 Book: [[Luke]]

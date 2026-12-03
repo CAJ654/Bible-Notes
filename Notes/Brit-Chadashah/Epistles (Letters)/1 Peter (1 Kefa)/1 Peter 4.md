@@ -1,4 +1,5 @@
 ---
+location: "40.6500, 35.8300"
 status: unread
 ---
 Book: [[1 Peter (1 Kefa)]]

@@ -1,4 +1,5 @@
 ---
+location: unknown
 status: unread
 ---
 Book: [[2 Peter (2 Kefa)]]

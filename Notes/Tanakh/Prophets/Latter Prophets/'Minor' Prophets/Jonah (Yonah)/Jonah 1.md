@@ -1,4 +1,5 @@
 ---
+location: "32.0530, 34.7500"
 status: unread
 ---
 Book: [[Jonah (Yonah)]]

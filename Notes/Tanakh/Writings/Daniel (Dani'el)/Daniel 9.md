@@ -1,4 +1,5 @@
 ---
+location: "32.5364, 44.4208"
 status: unread
 ---
 Book: [[Daniel (Dani'el)]]

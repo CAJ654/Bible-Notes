@@ -1,4 +1,5 @@
 ---
+location: "32.1270, 45.2300"
 status: unread
 ---
 Book: [[Ezekiel (Yechezkel)]]

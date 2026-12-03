@@ -1,4 +1,5 @@
 ---
+location: "33.2480, 35.6940"
 status: unread
 ---
 Book: [[Matthew (Mattityahu)]]

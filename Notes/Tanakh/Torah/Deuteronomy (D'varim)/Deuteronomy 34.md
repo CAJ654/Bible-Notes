@@ -1,4 +1,5 @@
 ---
+location: "31.7683, 35.7256"
 status: unread
 ---
 Book: [[Deuteronomy (D'varim)]]

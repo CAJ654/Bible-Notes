@@ -1,4 +1,5 @@
 ---
+location: "40.6401, 22.9444"
 status: unread
 ---
 Book: [[2 Thessalonians]]

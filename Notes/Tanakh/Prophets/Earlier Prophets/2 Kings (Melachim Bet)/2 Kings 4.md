@@ -1,4 +1,5 @@
 ---
+location: "32.6060, 35.3340"
 status: unread
 ---
 Book: [[2 Kings (Melachim Bet)]]

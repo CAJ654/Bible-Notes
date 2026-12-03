@@ -1,4 +1,5 @@
 ---
+location: "31.2447, 34.8408"
 status: unread
 ---
 Book: [[Genesis (B'resheet)]]

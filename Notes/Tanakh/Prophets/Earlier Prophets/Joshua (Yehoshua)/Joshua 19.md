@@ -1,4 +1,5 @@
 ---
+location: "32.0556, 35.2894"
 status: unread
 ---
 Book: [[Joshua (Yehoshua)]]

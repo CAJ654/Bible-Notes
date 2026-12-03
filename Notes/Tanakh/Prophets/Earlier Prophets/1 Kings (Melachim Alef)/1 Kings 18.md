@@ -1,4 +1,5 @@
 ---
+location: "32.6720, 35.0870"
 status: unread
 ---
 Book: [[1 Kings (Melachim Alef)]]

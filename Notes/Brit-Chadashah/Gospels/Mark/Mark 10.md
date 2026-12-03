@@ -1,4 +1,5 @@
 ---
+location: "31.8710, 35.4440"
 status: unread
 ---
 Book: [[Mark]]

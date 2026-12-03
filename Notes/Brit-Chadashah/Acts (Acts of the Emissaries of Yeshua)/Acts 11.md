@@ -1,4 +1,5 @@
 ---
+location: "36.2021, 36.1606"
 status: unread
 ---
 Book: [[Acts (Acts of the Emissaries of Yeshua)]]

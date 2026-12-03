@@ -1,4 +1,5 @@
 ---
+location: "38.4880, 28.0400"
 status: unread
 ---
 Book: [[Revelation (Revelation of Yeshua to Yochanan)]]

@@ -1,4 +1,5 @@
 ---
+location: "31.2001, 29.9187"
 status: unread
 ---
 Book: [[3 Maccabees]]

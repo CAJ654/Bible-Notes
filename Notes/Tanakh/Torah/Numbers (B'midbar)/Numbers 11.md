@@ -1,4 +1,5 @@
 ---
+location: unknown
 status: unread
 ---
 Book: [[Numbers (B'midbar)]]

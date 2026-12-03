@@ -1,4 +1,5 @@
 ---
+location: "30.3285, 35.4444"
 status: unread
 ---
 Book: [[Obadiah ('Ovadyah)]]

@@ -1,4 +1,5 @@
 ---
+location: "32.6870, 35.3900"
 status: unread
 ---
 Book: [[Judges (Shoftim)]]

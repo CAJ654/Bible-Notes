@@ -1,4 +1,5 @@
 ---
+location: "35.0620, 24.9470"
 status: unread
 ---
 Book: [[Titus]]

@@ -1,4 +1,5 @@
 ---
+location: unknown
 status: unread
 ---
 Book: [[3 John (3 Yochanan)]]

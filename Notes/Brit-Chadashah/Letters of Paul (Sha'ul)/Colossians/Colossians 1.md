@@ -1,4 +1,5 @@
 ---
+location: "37.7870, 29.2600"
 status: unread
 ---
 Book: [[Colossians]]

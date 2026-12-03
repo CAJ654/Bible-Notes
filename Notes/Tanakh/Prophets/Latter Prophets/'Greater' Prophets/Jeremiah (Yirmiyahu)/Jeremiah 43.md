@@ -1,4 +1,5 @@
 ---
+location: "30.8600, 32.1710"
 status: unread
 ---
 Book: [[Jeremiah (Yirmiyahu)]]

@@ -1,4 +1,5 @@
 ---
+location: "31.5960, 34.8960"
 status: unread
 ---
 Book: [[Micah (Mikhah)]]

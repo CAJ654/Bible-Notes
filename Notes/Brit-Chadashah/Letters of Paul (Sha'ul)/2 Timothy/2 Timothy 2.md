@@ -1,4 +1,5 @@
 ---
+location: "37.9395, 27.3417"
 status: unread
 ---
 Book: [[2 Timothy]]

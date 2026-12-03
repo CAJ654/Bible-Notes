@@ -1,4 +1,5 @@
 ---
+location: "31.7710, 35.2610"
 status: unread
 ---
 Book: [[John (Yochanan)]]

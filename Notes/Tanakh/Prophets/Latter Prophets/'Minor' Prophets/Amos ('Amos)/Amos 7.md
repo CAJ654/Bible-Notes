@@ -1,4 +1,5 @@
 ---
+location: "31.9306, 35.2208"
 status: unread
 ---
 Book: [[Amos ('Amos)]]

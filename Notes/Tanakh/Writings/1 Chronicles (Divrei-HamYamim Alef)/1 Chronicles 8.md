@@ -1,4 +1,5 @@
 ---
+location: unknown
 status: unread
 ---
 Book: [[1 Chronicles (Divrei-HamYamim Alef)]]

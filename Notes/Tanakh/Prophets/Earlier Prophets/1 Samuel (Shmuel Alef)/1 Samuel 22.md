@@ -1,4 +1,5 @@
 ---
+location: "31.6500, 35.0000"
 status: unread
 ---
 Book: [[1 Samuel (Shmuel Alef)]]

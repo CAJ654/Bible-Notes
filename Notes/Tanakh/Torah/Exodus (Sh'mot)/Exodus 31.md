@@ -1,4 +1,5 @@
 ---
+location: unknown
 status: unread
 ---
 Book: [[Exodus (Sh'mot)]]

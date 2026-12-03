@@ -1,4 +1,5 @@
 ---
+location: unknown
 status: unread
 ---
 Book: [[1 Samuel (Shmuel Alef)]]
