@@ -8,6 +8,8 @@ tags:
 
 ## Chapters
 
+**Notes:** [[Ephesians 1|1]] · [[Ephesians 2|2]] · [[Ephesians 3|3]] · [[Ephesians 4|4]] · [[Ephesians 5|5]] · [[Ephesians 6|6]]
+
 **KJV:** [[Ephesians 1 - KJV|1]] · [[Ephesians 2 - KJV|2]] · [[Ephesians 3 - KJV|3]] · [[Ephesians 4 - KJV|4]] · [[Ephesians 5 - KJV|5]] · [[Ephesians 6 - KJV|6]]
 
 **WMB:** [[Ephesians 1 - WMB|1]] · [[Ephesians 2 - WMB|2]] · [[Ephesians 3 - WMB|3]] · [[Ephesians 4 - WMB|4]] · [[Ephesians 5 - WMB|5]] · [[Ephesians 6 - WMB|6]]

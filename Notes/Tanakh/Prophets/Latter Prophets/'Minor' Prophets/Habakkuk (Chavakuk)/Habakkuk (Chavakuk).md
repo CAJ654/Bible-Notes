@@ -11,6 +11,8 @@ status: unread
 
 ## Chapters
 
+**Notes:** [[Habakkuk 1|1]] · [[Habakkuk 2|2]] · [[Habakkuk 3|3]]
+
 **KJV:** [[Habakkuk 1 - KJV|1]] · [[Habakkuk 2 - KJV|2]] · [[Habakkuk 3 - KJV|3]]
 
 **WMB:** [[Habakkuk 1 - WMB|1]] · [[Habakkuk 2 - WMB|2]] · [[Habakkuk 3 - WMB|3]]

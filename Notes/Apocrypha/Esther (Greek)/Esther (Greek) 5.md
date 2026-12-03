@@ -1,0 +1,8 @@
+---
+status: unread
+---
+Book: [[Esther (Greek)]]
+
+**Read:** [[Esther (Greek) 5 - WEBU|WEBU]]
+
+## Notes

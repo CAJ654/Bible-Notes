@@ -1,0 +1,8 @@
+---
+status: unread
+---
+Book: [[Ezekiel (Yechezkel)]]
+
+**Read:** [[Ezekiel 34 - KJV|KJV]] · [[Ezekiel 34 - WMB|WMB]] · [[Ezekiel 34 - BSB|BSB]] · [[Ezekiel 34 - WEBU|WEBU]]
+
+## Notes

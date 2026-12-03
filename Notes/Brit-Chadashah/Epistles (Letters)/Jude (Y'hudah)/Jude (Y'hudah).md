@@ -8,6 +8,8 @@ tags:
 
 ## Chapters
 
+**Notes:** [[Jude 1|1]]
+
 **KJV:** [[Jude 1 - KJV|1]]
 
 **WMB:** [[Jude 1 - WMB|1]]

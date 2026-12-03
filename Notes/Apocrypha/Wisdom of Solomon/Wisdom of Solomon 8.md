@@ -1,0 +1,8 @@
+---
+status: unread
+---
+Book: [[Wisdom of Solomon]]
+
+**Read:** [[Wisdom of Solomon (Apocrypha) 8 - WEBU|WEBU]]
+
+## Notes

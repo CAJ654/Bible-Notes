@@ -1,0 +1,8 @@
+---
+status: unread
+---
+Book: [[2 Samuel (Shmuel Bet)]]
+
+**Read:** [[2 Samuel 23 - KJV|KJV]] · [[2 Samuel 23 - WMB|WMB]] · [[2 Samuel 23 - BSB|BSB]] · [[2 Samuel 23 - WEBU|WEBU]]
+
+## Notes

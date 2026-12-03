@@ -1,0 +1,8 @@
+---
+status: unread
+---
+Book: [[Ezekiel (Yechezkel)]]
+
+**Read:** [[Ezekiel 3 - KJV|KJV]] · [[Ezekiel 3 - WMB|WMB]] · [[Ezekiel 3 - BSB|BSB]] · [[Ezekiel 3 - WEBU|WEBU]]
+
+## Notes

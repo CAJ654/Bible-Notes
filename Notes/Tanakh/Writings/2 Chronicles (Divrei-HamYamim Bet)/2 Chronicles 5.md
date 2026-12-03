@@ -1,0 +1,8 @@
+---
+status: unread
+---
+Book: [[2 Chronicles (Divrei-HamYamim Bet)]]
+
+**Read:** [[2 Chronicles 5 - KJV|KJV]] · [[2 Chronicles 5 - WMB|WMB]] · [[2 Chronicles 5 - BSB|BSB]] · [[2 Chronicles 5 - WEBU|WEBU]]
+
+## Notes

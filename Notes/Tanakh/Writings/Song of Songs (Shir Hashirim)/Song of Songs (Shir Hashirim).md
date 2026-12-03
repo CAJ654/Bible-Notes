@@ -11,6 +11,8 @@ status: unread
 
 ## Chapters
 
+**Notes:** [[Song of Solomon 1|1]] · [[Song of Solomon 2|2]] · [[Song of Solomon 3|3]] · [[Song of Solomon 4|4]] · [[Song of Solomon 5|5]] · [[Song of Solomon 6|6]] · [[Song of Solomon 7|7]] · [[Song of Solomon 8|8]]
+
 **KJV:** [[Song of Solomon 1 - KJV|1]] · [[Song of Solomon 2 - KJV|2]] · [[Song of Solomon 3 - KJV|3]] · [[Song of Solomon 4 - KJV|4]] · [[Song of Solomon 5 - KJV|5]] · [[Song of Solomon 6 - KJV|6]] · [[Song of Solomon 7 - KJV|7]] · [[Song of Solomon 8 - KJV|8]]
 
 **WMB:** [[Song of Solomon 1 - WMB|1]] · [[Song of Solomon 2 - WMB|2]] · [[Song of Solomon 3 - WMB|3]] · [[Song of Solomon 4 - WMB|4]] · [[Song of Solomon 5 - WMB|5]] · [[Song of Solomon 6 - WMB|6]] · [[Song of Solomon 7 - WMB|7]] · [[Song of Solomon 8 - WMB|8]]

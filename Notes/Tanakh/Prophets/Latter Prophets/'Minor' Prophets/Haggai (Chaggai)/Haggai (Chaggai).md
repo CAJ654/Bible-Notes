@@ -11,6 +11,8 @@ status: unread
 
 ## Chapters
 
+**Notes:** [[Haggai 1|1]] · [[Haggai 2|2]]
+
 **KJV:** [[Haggai 1 - KJV|1]] · [[Haggai 2 - KJV|2]]
 
 **WMB:** [[Haggai 1 - WMB|1]] · [[Haggai 2 - WMB|2]]

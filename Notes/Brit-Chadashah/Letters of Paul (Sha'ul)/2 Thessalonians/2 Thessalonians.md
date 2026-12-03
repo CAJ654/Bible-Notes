@@ -8,6 +8,8 @@ tags:
 
 ## Chapters
 
+**Notes:** [[2 Thessalonians 1|1]] · [[2 Thessalonians 2|2]] · [[2 Thessalonians 3|3]]
+
 **KJV:** [[2 Thessalonians 1 - KJV|1]] · [[2 Thessalonians 2 - KJV|2]] · [[2 Thessalonians 3 - KJV|3]]
 
 **WMB:** [[2 Thessalonians 1 - WMB|1]] · [[2 Thessalonians 2 - WMB|2]] · [[2 Thessalonians 3 - WMB|3]]

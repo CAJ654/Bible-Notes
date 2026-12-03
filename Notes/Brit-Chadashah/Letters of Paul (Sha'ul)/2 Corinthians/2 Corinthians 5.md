@@ -1,0 +1,8 @@
+---
+status: unread
+---
+Book: [[2 Corinthians]]
+
+**Read:** [[2 Corinthians 5 - KJV|KJV]] · [[2 Corinthians 5 - WMB|WMB]] · [[2 Corinthians 5 - BSB|BSB]] · [[2 Corinthians 5 - WEBU|WEBU]]
+
+## Notes

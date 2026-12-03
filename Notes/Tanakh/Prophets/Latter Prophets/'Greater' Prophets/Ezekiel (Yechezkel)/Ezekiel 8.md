@@ -1,0 +1,8 @@
+---
+status: unread
+---
+Book: [[Ezekiel (Yechezkel)]]
+
+**Read:** [[Ezekiel 8 - KJV|KJV]] · [[Ezekiel 8 - WMB|WMB]] · [[Ezekiel 8 - BSB|BSB]] · [[Ezekiel 8 - WEBU|WEBU]]
+
+## Notes

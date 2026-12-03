@@ -11,6 +11,8 @@ status: unread
 
 ## Chapters
 
+**Notes:** [[Joel 1|1]] · [[Joel 2|2]] · [[Joel 3|3]]
+
 **KJV:** [[Joel 1 - KJV|1]] · [[Joel 2 - KJV|2]] · [[Joel 3 - KJV|3]]
 
 **WMB:** [[Joel 1 - WMB|1]] · [[Joel 2 - WMB|2]] · [[Joel 3 - WMB|3]]

@@ -11,6 +11,8 @@ status: unread
 
 ## Chapters
 
+**Notes:** [[Nahum 1|1]] · [[Nahum 2|2]] · [[Nahum 3|3]]
+
 **KJV:** [[Nahum 1 - KJV|1]] · [[Nahum 2 - KJV|2]] · [[Nahum 3 - KJV|3]]
 
 **WMB:** [[Nahum 1 - WMB|1]] · [[Nahum 2 - WMB|2]] · [[Nahum 3 - WMB|3]]

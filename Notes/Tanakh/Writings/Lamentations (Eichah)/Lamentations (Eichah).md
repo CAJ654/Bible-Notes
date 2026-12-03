@@ -11,6 +11,8 @@ status: unread
 
 ## Chapters
 
+**Notes:** [[Lamentations 1|1]] · [[Lamentations 2|2]] · [[Lamentations 3|3]] · [[Lamentations 4|4]] · [[Lamentations 5|5]]
+
 **KJV:** [[Lamentations 1 - KJV|1]] · [[Lamentations 2 - KJV|2]] · [[Lamentations 3 - KJV|3]] · [[Lamentations 4 - KJV|4]] · [[Lamentations 5 - KJV|5]]
 
 **WMB:** [[Lamentations 1 - WMB|1]] · [[Lamentations 2 - WMB|2]] · [[Lamentations 3 - WMB|3]] · [[Lamentations 4 - WMB|4]] · [[Lamentations 5 - WMB|5]]

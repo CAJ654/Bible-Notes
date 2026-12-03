@@ -8,6 +8,8 @@ tags:
 
 ## Chapters
 
+**Notes:** [[Titus 1|1]] · [[Titus 2|2]] · [[Titus 3|3]]
+
 **KJV:** [[Titus 1 - KJV|1]] · [[Titus 2 - KJV|2]] · [[Titus 3 - KJV|3]]
 
 **WMB:** [[Titus 1 - WMB|1]] · [[Titus 2 - WMB|2]] · [[Titus 3 - WMB|3]]

@@ -11,6 +11,8 @@ status: unread
 
 ## Chapters
 
+**Notes:** [[Judges 1|1]] · [[Judges 2|2]] · [[Judges 3|3]] · [[Judges 4|4]] · [[Judges 5|5]] · [[Judges 6|6]] · [[Judges 7|7]] · [[Judges 8|8]] · [[Judges 9|9]] · [[Judges 10|10]] · [[Judges 11|11]] · [[Judges 12|12]] · [[Judges 13|13]] · [[Judges 14|14]] · [[Judges 15|15]] · [[Judges 16|16]] · [[Judges 17|17]] · [[Judges 18|18]] · [[Judges 19|19]] · [[Judges 20|20]] · [[Judges 21|21]]
+
 **KJV:** [[Judges 1 - KJV|1]] · [[Judges 2 - KJV|2]] · [[Judges 3 - KJV|3]] · [[Judges 4 - KJV|4]] · [[Judges 5 - KJV|5]] · [[Judges 6 - KJV|6]] · [[Judges 7 - KJV|7]] · [[Judges 8 - KJV|8]] · [[Judges 9 - KJV|9]] · [[Judges 10 - KJV|10]] · [[Judges 11 - KJV|11]] · [[Judges 12 - KJV|12]] · [[Judges 13 - KJV|13]] · [[Judges 14 - KJV|14]] · [[Judges 15 - KJV|15]] · [[Judges 16 - KJV|16]] · [[Judges 17 - KJV|17]] · [[Judges 18 - KJV|18]] · [[Judges 19 - KJV|19]] · [[Judges 20 - KJV|20]] · [[Judges 21 - KJV|21]]
 
 **WMB:** [[Judges 1 - WMB|1]] · [[Judges 2 - WMB|2]] · [[Judges 3 - WMB|3]] · [[Judges 4 - WMB|4]] · [[Judges 5 - WMB|5]] · [[Judges 6 - WMB|6]] · [[Judges 7 - WMB|7]] · [[Judges 8 - WMB|8]] · [[Judges 9 - WMB|9]] · [[Judges 10 - WMB|10]] · [[Judges 11 - WMB|11]] · [[Judges 12 - WMB|12]] · [[Judges 13 - WMB|13]] · [[Judges 14 - WMB|14]] · [[Judges 15 - WMB|15]] · [[Judges 16 - WMB|16]] · [[Judges 17 - WMB|17]] · [[Judges 18 - WMB|18]] · [[Judges 19 - WMB|19]] · [[Judges 20 - WMB|20]] · [[Judges 21 - WMB|21]]

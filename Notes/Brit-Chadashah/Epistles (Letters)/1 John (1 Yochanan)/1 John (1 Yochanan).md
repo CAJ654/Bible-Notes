@@ -8,6 +8,8 @@ tags:
 
 ## Chapters
 
+**Notes:** [[1 John 1|1]] · [[1 John 2|2]] · [[1 John 3|3]] · [[1 John 4|4]] · [[1 John 5|5]]
+
 **KJV:** [[1 John 1 - KJV|1]] · [[1 John 2 - KJV|2]] · [[1 John 3 - KJV|3]] · [[1 John 4 - KJV|4]] · [[1 John 5 - KJV|5]]
 
 **WMB:** [[1 John 1 - WMB|1]] · [[1 John 2 - WMB|2]] · [[1 John 3 - WMB|3]] · [[1 John 4 - WMB|4]] · [[1 John 5 - WMB|5]]

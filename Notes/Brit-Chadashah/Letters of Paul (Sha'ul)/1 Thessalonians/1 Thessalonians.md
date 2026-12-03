@@ -8,6 +8,8 @@ tags:
 
 ## Chapters
 
+**Notes:** [[1 Thessalonians 1|1]] · [[1 Thessalonians 2|2]] · [[1 Thessalonians 3|3]] · [[1 Thessalonians 4|4]] · [[1 Thessalonians 5|5]]
+
 **KJV:** [[1 Thessalonians 1 - KJV|1]] · [[1 Thessalonians 2 - KJV|2]] · [[1 Thessalonians 3 - KJV|3]] · [[1 Thessalonians 4 - KJV|4]] · [[1 Thessalonians 5 - KJV|5]]
 
 **WMB:** [[1 Thessalonians 1 - WMB|1]] · [[1 Thessalonians 2 - WMB|2]] · [[1 Thessalonians 3 - WMB|3]] · [[1 Thessalonians 4 - WMB|4]] · [[1 Thessalonians 5 - WMB|5]]

@@ -11,6 +11,8 @@ status: unread
 
 ## Chapters
 
+**Notes:** [[Jonah 1|1]] · [[Jonah 2|2]] · [[Jonah 3|3]] · [[Jonah 4|4]]
+
 **KJV:** [[Jonah 1 - KJV|1]] · [[Jonah 2 - KJV|2]] · [[Jonah 3 - KJV|3]] · [[Jonah 4 - KJV|4]]
 
 **WMB:** [[Jonah 1 - WMB|1]] · [[Jonah 2 - WMB|2]] · [[Jonah 3 - WMB|3]] · [[Jonah 4 - WMB|4]]

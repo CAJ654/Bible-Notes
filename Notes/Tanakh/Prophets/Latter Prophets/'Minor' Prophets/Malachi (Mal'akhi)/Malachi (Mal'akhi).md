@@ -11,6 +11,8 @@ status: unread
 
 ## Chapters
 
+**Notes:** [[Malachi 1|1]] · [[Malachi 2|2]] · [[Malachi 3|3]] · [[Malachi 4|4]]
+
 **KJV:** [[Malachi 1 - KJV|1]] · [[Malachi 2 - KJV|2]] · [[Malachi 3 - KJV|3]] · [[Malachi 4 - KJV|4]]
 
 **WMB:** [[Malachi 1 - WMB|1]] · [[Malachi 2 - WMB|2]] · [[Malachi 3 - WMB|3]] · [[Malachi 4 - WMB|4]]

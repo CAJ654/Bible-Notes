@@ -8,6 +8,8 @@ tags:
 
 ## Chapters
 
+**Notes:** [[Philemon 1|1]]
+
 **KJV:** [[Philemon 1 - KJV|1]]
 
 **WMB:** [[Philemon 1 - WMB|1]]

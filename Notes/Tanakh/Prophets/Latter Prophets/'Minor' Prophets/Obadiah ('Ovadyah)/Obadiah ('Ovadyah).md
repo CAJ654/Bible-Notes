@@ -11,6 +11,8 @@ status: unread
 
 ## Chapters
 
+**Notes:** [[Obadiah 1|1]]
+
 **KJV:** [[Obadiah 1 - KJV|1]]
 
 **WMB:** [[Obadiah 1 - WMB|1]]

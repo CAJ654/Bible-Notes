@@ -1,0 +1,8 @@
+---
+status: unread
+---
+Book: [[1 Chronicles (Divrei-HamYamim Alef)]]
+
+**Read:** [[1 Chronicles 26 - KJV|KJV]] · [[1 Chronicles 26 - WMB|WMB]] · [[1 Chronicles 26 - BSB|BSB]] · [[1 Chronicles 26 - WEBU|WEBU]]
+
+## Notes

@@ -1,0 +1,8 @@
+---
+status: unread
+---
+Book: [[Daniel (Greek)]]
+
+**Read:** [[Daniel (Greek) 7 - WEBU|WEBU]]
+
+## Notes

@@ -11,6 +11,8 @@ status: unread
 
 ## Chapters
 
+**Notes:** [[1 Kings 1|1]] · [[1 Kings 2|2]] · [[1 Kings 3|3]] · [[1 Kings 4|4]] · [[1 Kings 5|5]] · [[1 Kings 6|6]] · [[1 Kings 7|7]] · [[1 Kings 8|8]] · [[1 Kings 9|9]] · [[1 Kings 10|10]] · [[1 Kings 11|11]] · [[1 Kings 12|12]] · [[1 Kings 13|13]] · [[1 Kings 14|14]] · [[1 Kings 15|15]] · [[1 Kings 16|16]] · [[1 Kings 17|17]] · [[1 Kings 18|18]] · [[1 Kings 19|19]] · [[1 Kings 20|20]] · [[1 Kings 21|21]] · [[1 Kings 22|22]]
+
 **KJV:** [[1 Kings 1 - KJV|1]] · [[1 Kings 2 - KJV|2]] · [[1 Kings 3 - KJV|3]] · [[1 Kings 4 - KJV|4]] · [[1 Kings 5 - KJV|5]] · [[1 Kings 6 - KJV|6]] · [[1 Kings 7 - KJV|7]] · [[1 Kings 8 - KJV|8]] · [[1 Kings 9 - KJV|9]] · [[1 Kings 10 - KJV|10]] · [[1 Kings 11 - KJV|11]] · [[1 Kings 12 - KJV|12]] · [[1 Kings 13 - KJV|13]] · [[1 Kings 14 - KJV|14]] · [[1 Kings 15 - KJV|15]] · [[1 Kings 16 - KJV|16]] · [[1 Kings 17 - KJV|17]] · [[1 Kings 18 - KJV|18]] · [[1 Kings 19 - KJV|19]] · [[1 Kings 20 - KJV|20]] · [[1 Kings 21 - KJV|21]] · [[1 Kings 22 - KJV|22]]
 
 **WMB:** [[1 Kings 1 - WMB|1]] · [[1 Kings 2 - WMB|2]] · [[1 Kings 3 - WMB|3]] · [[1 Kings 4 - WMB|4]] · [[1 Kings 5 - WMB|5]] · [[1 Kings 6 - WMB|6]] · [[1 Kings 7 - WMB|7]] · [[1 Kings 8 - WMB|8]] · [[1 Kings 9 - WMB|9]] · [[1 Kings 10 - WMB|10]] · [[1 Kings 11 - WMB|11]] · [[1 Kings 12 - WMB|12]] · [[1 Kings 13 - WMB|13]] · [[1 Kings 14 - WMB|14]] · [[1 Kings 15 - WMB|15]] · [[1 Kings 16 - WMB|16]] · [[1 Kings 17 - WMB|17]] · [[1 Kings 18 - WMB|18]] · [[1 Kings 19 - WMB|19]] · [[1 Kings 20 - WMB|20]] · [[1 Kings 21 - WMB|21]] · [[1 Kings 22 - WMB|22]]

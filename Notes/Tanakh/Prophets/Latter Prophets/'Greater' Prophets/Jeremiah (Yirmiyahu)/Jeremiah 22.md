@@ -1,0 +1,8 @@
+---
+status: unread
+---
+Book: [[Jeremiah (Yirmiyahu)]]
+
+**Read:** [[Jeremiah 22 - KJV|KJV]] · [[Jeremiah 22 - WMB|WMB]] · [[Jeremiah 22 - BSB|BSB]] · [[Jeremiah 22 - WEBU|WEBU]]
+
+## Notes

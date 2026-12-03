@@ -8,6 +8,8 @@ tags:
 
 ## Chapters
 
+**Notes:** [[3 John 1|1]]
+
 **KJV:** [[3 John 1 - KJV|1]]
 
 **WMB:** [[3 John 1 - WMB|1]]

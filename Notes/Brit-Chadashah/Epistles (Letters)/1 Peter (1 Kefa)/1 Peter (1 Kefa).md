@@ -8,6 +8,8 @@ tags:
 
 ## Chapters
 
+**Notes:** [[1 Peter 1|1]] · [[1 Peter 2|2]] · [[1 Peter 3|3]] · [[1 Peter 4|4]] · [[1 Peter 5|5]]
+
 **KJV:** [[1 Peter 1 - KJV|1]] · [[1 Peter 2 - KJV|2]] · [[1 Peter 3 - KJV|3]] · [[1 Peter 4 - KJV|4]] · [[1 Peter 5 - KJV|5]]
 
 **WMB:** [[1 Peter 1 - WMB|1]] · [[1 Peter 2 - WMB|2]] · [[1 Peter 3 - WMB|3]] · [[1 Peter 4 - WMB|4]] · [[1 Peter 5 - WMB|5]]

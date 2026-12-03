@@ -1,0 +1,8 @@
+---
+status: unread
+---
+Book: [[Ezekiel (Yechezkel)]]
+
+**Read:** [[Ezekiel 27 - KJV|KJV]] · [[Ezekiel 27 - WMB|WMB]] · [[Ezekiel 27 - BSB|BSB]] · [[Ezekiel 27 - WEBU|WEBU]]
+
+## Notes

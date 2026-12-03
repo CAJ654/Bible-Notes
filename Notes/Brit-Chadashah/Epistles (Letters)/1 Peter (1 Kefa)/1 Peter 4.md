@@ -1,0 +1,8 @@
+---
+status: unread
+---
+Book: [[1 Peter (1 Kefa)]]
+
+**Read:** [[1 Peter 4 - KJV|KJV]] · [[1 Peter 4 - WMB|WMB]] · [[1 Peter 4 - BSB|BSB]] · [[1 Peter 4 - WEBU|WEBU]]
+
+## Notes

@@ -8,6 +8,8 @@ tags:
 
 ## Chapters
 
+**Notes:** [[Luke 1|1]] · [[Luke 2|2]] · [[Luke 3|3]] · [[Luke 4|4]] · [[Luke 5|5]] · [[Luke 6|6]] · [[Luke 7|7]] · [[Luke 8|8]] · [[Luke 9|9]] · [[Luke 10|10]] · [[Luke 11|11]] · [[Luke 12|12]] · [[Luke 13|13]] · [[Luke 14|14]] · [[Luke 15|15]] · [[Luke 16|16]] · [[Luke 17|17]] · [[Luke 18|18]] · [[Luke 19|19]] · [[Luke 20|20]] · [[Luke 21|21]] · [[Luke 22|22]] · [[Luke 23|23]] · [[Luke 24|24]]
+
 **KJV:** [[Luke 1 - KJV|1]] · [[Luke 2 - KJV|2]] · [[Luke 3 - KJV|3]] · [[Luke 4 - KJV|4]] · [[Luke 5 - KJV|5]] · [[Luke 6 - KJV|6]] · [[Luke 7 - KJV|7]] · [[Luke 8 - KJV|8]] · [[Luke 9 - KJV|9]] · [[Luke 10 - KJV|10]] · [[Luke 11 - KJV|11]] · [[Luke 12 - KJV|12]] · [[Luke 13 - KJV|13]] · [[Luke 14 - KJV|14]] · [[Luke 15 - KJV|15]] · [[Luke 16 - KJV|16]] · [[Luke 17 - KJV|17]] · [[Luke 18 - KJV|18]] · [[Luke 19 - KJV|19]] · [[Luke 20 - KJV|20]] · [[Luke 21 - KJV|21]] · [[Luke 22 - KJV|22]] · [[Luke 23 - KJV|23]] · [[Luke 24 - KJV|24]]
 
 **WMB:** [[Luke 1 - WMB|1]] · [[Luke 2 - WMB|2]] · [[Luke 3 - WMB|3]] · [[Luke 4 - WMB|4]] · [[Luke 5 - WMB|5]] · [[Luke 6 - WMB|6]] · [[Luke 7 - WMB|7]] · [[Luke 8 - WMB|8]] · [[Luke 9 - WMB|9]] · [[Luke 10 - WMB|10]] · [[Luke 11 - WMB|11]] · [[Luke 12 - WMB|12]] · [[Luke 13 - WMB|13]] · [[Luke 14 - WMB|14]] · [[Luke 15 - WMB|15]] · [[Luke 16 - WMB|16]] · [[Luke 17 - WMB|17]] · [[Luke 18 - WMB|18]] · [[Luke 19 - WMB|19]] · [[Luke 20 - WMB|20]] · [[Luke 21 - WMB|21]] · [[Luke 22 - WMB|22]] · [[Luke 23 - WMB|23]] · [[Luke 24 - WMB|24]]

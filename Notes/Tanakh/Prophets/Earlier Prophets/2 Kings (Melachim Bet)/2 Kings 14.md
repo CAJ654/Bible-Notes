@@ -1,0 +1,8 @@
+---
+status: unread
+---
+Book: [[2 Kings (Melachim Bet)]]
+
+**Read:** [[2 Kings 14 - KJV|KJV]] · [[2 Kings 14 - WMB|WMB]] · [[2 Kings 14 - BSB|BSB]] · [[2 Kings 14 - WEBU|WEBU]]
+
+## Notes

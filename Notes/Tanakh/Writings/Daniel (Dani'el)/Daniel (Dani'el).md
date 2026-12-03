@@ -11,6 +11,8 @@ status: unread
 
 ## Chapters
 
+**Notes:** [[Daniel 1|1]] · [[Daniel 2|2]] · [[Daniel 3|3]] · [[Daniel 4|4]] · [[Daniel 5|5]] · [[Daniel 6|6]] · [[Daniel 7|7]] · [[Daniel 8|8]] · [[Daniel 9|9]] · [[Daniel 10|10]] · [[Daniel 11|11]] · [[Daniel 12|12]]
+
 **KJV:** [[Daniel 1 - KJV|1]] · [[Daniel 2 - KJV|2]] · [[Daniel 3 - KJV|3]] · [[Daniel 4 - KJV|4]] · [[Daniel 5 - KJV|5]] · [[Daniel 6 - KJV|6]] · [[Daniel 7 - KJV|7]] · [[Daniel 8 - KJV|8]] · [[Daniel 9 - KJV|9]] · [[Daniel 10 - KJV|10]] · [[Daniel 11 - KJV|11]] · [[Daniel 12 - KJV|12]]
 
 **WMB:** [[Daniel 1 - WMB|1]] · [[Daniel 2 - WMB|2]] · [[Daniel 3 - WMB|3]] · [[Daniel 4 - WMB|4]] · [[Daniel 5 - WMB|5]] · [[Daniel 6 - WMB|6]] · [[Daniel 7 - WMB|7]] · [[Daniel 8 - WMB|8]] · [[Daniel 9 - WMB|9]] · [[Daniel 10 - WMB|10]] · [[Daniel 11 - WMB|11]] · [[Daniel 12 - WMB|12]]

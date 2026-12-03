@@ -8,6 +8,8 @@ tags:
 
 ## Chapters
 
+**Notes:** [[2 Timothy 1|1]] · [[2 Timothy 2|2]] · [[2 Timothy 3|3]] · [[2 Timothy 4|4]]
+
 **KJV:** [[2 Timothy 1 - KJV|1]] · [[2 Timothy 2 - KJV|2]] · [[2 Timothy 3 - KJV|3]] · [[2 Timothy 4 - KJV|4]]
 
 **WMB:** [[2 Timothy 1 - WMB|1]] · [[2 Timothy 2 - WMB|2]] · [[2 Timothy 3 - WMB|3]] · [[2 Timothy 4 - WMB|4]]

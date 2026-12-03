@@ -11,6 +11,8 @@ status: unread
 
 ## Chapters
 
+**Notes:** [[Micah 1|1]] · [[Micah 2|2]] · [[Micah 3|3]] · [[Micah 4|4]] · [[Micah 5|5]] · [[Micah 6|6]] · [[Micah 7|7]]
+
 **KJV:** [[Micah 1 - KJV|1]] · [[Micah 2 - KJV|2]] · [[Micah 3 - KJV|3]] · [[Micah 4 - KJV|4]] · [[Micah 5 - KJV|5]] · [[Micah 6 - KJV|6]] · [[Micah 7 - KJV|7]]
 
 **WMB:** [[Micah 1 - WMB|1]] · [[Micah 2 - WMB|2]] · [[Micah 3 - WMB|3]] · [[Micah 4 - WMB|4]] · [[Micah 5 - WMB|5]] · [[Micah 6 - WMB|6]] · [[Micah 7 - WMB|7]]

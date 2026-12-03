@@ -8,6 +8,8 @@ tags:
 
 ## Chapters
 
+**Notes:** [[Romans 1|1]] · [[Romans 2|2]] · [[Romans 3|3]] · [[Romans 4|4]] · [[Romans 5|5]] · [[Romans 6|6]] · [[Romans 7|7]] · [[Romans 8|8]] · [[Romans 9|9]] · [[Romans 10|10]] · [[Romans 11|11]] · [[Romans 12|12]] · [[Romans 13|13]] · [[Romans 14|14]] · [[Romans 15|15]] · [[Romans 16|16]]
+
 **KJV:** [[Romans 1 - KJV|1]] · [[Romans 2 - KJV|2]] · [[Romans 3 - KJV|3]] · [[Romans 4 - KJV|4]] · [[Romans 5 - KJV|5]] · [[Romans 6 - KJV|6]] · [[Romans 7 - KJV|7]] · [[Romans 8 - KJV|8]] · [[Romans 9 - KJV|9]] · [[Romans 10 - KJV|10]] · [[Romans 11 - KJV|11]] · [[Romans 12 - KJV|12]] · [[Romans 13 - KJV|13]] · [[Romans 14 - KJV|14]] · [[Romans 15 - KJV|15]] · [[Romans 16 - KJV|16]]
 
 **WMB:** [[Romans 1 - WMB|1]] · [[Romans 2 - WMB|2]] · [[Romans 3 - WMB|3]] · [[Romans 4 - WMB|4]] · [[Romans 5 - WMB|5]] · [[Romans 6 - WMB|6]] · [[Romans 7 - WMB|7]] · [[Romans 8 - WMB|8]] · [[Romans 9 - WMB|9]] · [[Romans 10 - WMB|10]] · [[Romans 11 - WMB|11]] · [[Romans 12 - WMB|12]] · [[Romans 13 - WMB|13]] · [[Romans 14 - WMB|14]] · [[Romans 15 - WMB|15]] · [[Romans 16 - WMB|16]]

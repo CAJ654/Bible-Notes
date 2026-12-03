@@ -8,6 +8,8 @@ tags:
 
 ## Chapters
 
+**Notes:** [[2 John 1|1]]
+
 **KJV:** [[2 John 1 - KJV|1]]
 
 **WMB:** [[2 John 1 - WMB|1]]

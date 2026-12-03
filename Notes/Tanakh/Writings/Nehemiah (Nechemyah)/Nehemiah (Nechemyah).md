@@ -11,6 +11,8 @@ status: unread
 
 ## Chapters
 
+**Notes:** [[Nehemiah 1|1]] · [[Nehemiah 2|2]] · [[Nehemiah 3|3]] · [[Nehemiah 4|4]] · [[Nehemiah 5|5]] · [[Nehemiah 6|6]] · [[Nehemiah 7|7]] · [[Nehemiah 8|8]] · [[Nehemiah 9|9]] · [[Nehemiah 10|10]] · [[Nehemiah 11|11]] · [[Nehemiah 12|12]] · [[Nehemiah 13|13]]
+
 **KJV:** [[Nehemiah 1 - KJV|1]] · [[Nehemiah 2 - KJV|2]] · [[Nehemiah 3 - KJV|3]] · [[Nehemiah 4 - KJV|4]] · [[Nehemiah 5 - KJV|5]] · [[Nehemiah 6 - KJV|6]] · [[Nehemiah 7 - KJV|7]] · [[Nehemiah 8 - KJV|8]] · [[Nehemiah 9 - KJV|9]] · [[Nehemiah 10 - KJV|10]] · [[Nehemiah 11 - KJV|11]] · [[Nehemiah 12 - KJV|12]] · [[Nehemiah 13 - KJV|13]]
 
 **WMB:** [[Nehemiah 1 - WMB|1]] · [[Nehemiah 2 - WMB|2]] · [[Nehemiah 3 - WMB|3]] · [[Nehemiah 4 - WMB|4]] · [[Nehemiah 5 - WMB|5]] · [[Nehemiah 6 - WMB|6]] · [[Nehemiah 7 - WMB|7]] · [[Nehemiah 8 - WMB|8]] · [[Nehemiah 9 - WMB|9]] · [[Nehemiah 10 - WMB|10]] · [[Nehemiah 11 - WMB|11]] · [[Nehemiah 12 - WMB|12]] · [[Nehemiah 13 - WMB|13]]

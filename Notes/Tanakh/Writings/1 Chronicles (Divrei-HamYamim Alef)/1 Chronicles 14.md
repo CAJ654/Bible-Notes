@@ -1,0 +1,8 @@
+---
+status: unread
+---
+Book: [[1 Chronicles (Divrei-HamYamim Alef)]]
+
+**Read:** [[1 Chronicles 14 - KJV|KJV]] · [[1 Chronicles 14 - WMB|WMB]] · [[1 Chronicles 14 - BSB|BSB]] · [[1 Chronicles 14 - WEBU|WEBU]]
+
+## Notes

@@ -11,6 +11,8 @@ status: unread
 
 ## Chapters
 
+**Notes:** [[Zephaniah 1|1]] · [[Zephaniah 2|2]] · [[Zephaniah 3|3]]
+
 **KJV:** [[Zephaniah 1 - KJV|1]] · [[Zephaniah 2 - KJV|2]] · [[Zephaniah 3 - KJV|3]]
 
 **WMB:** [[Zephaniah 1 - WMB|1]] · [[Zephaniah 2 - WMB|2]] · [[Zephaniah 3 - WMB|3]]

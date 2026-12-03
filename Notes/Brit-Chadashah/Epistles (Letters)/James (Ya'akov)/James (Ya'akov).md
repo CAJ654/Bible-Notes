@@ -8,6 +8,8 @@ tags:
 
 ## Chapters
 
+**Notes:** [[James 1|1]] · [[James 2|2]] · [[James 3|3]] · [[James 4|4]] · [[James 5|5]]
+
 **KJV:** [[James 1 - KJV|1]] · [[James 2 - KJV|2]] · [[James 3 - KJV|3]] · [[James 4 - KJV|4]] · [[James 5 - KJV|5]]
 
 **WMB:** [[James 1 - WMB|1]] · [[James 2 - WMB|2]] · [[James 3 - WMB|3]] · [[James 4 - WMB|4]] · [[James 5 - WMB|5]]

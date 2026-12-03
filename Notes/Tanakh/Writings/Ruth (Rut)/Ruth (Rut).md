@@ -11,6 +11,8 @@ status: unread
 
 ## Chapters
 
+**Notes:** [[Ruth 1|1]] · [[Ruth 2|2]] · [[Ruth 3|3]] · [[Ruth 4|4]]
+
 **KJV:** [[Ruth 1 - KJV|1]] · [[Ruth 2 - KJV|2]] · [[Ruth 3 - KJV|3]] · [[Ruth 4 - KJV|4]]
 
 **WMB:** [[Ruth 1 - WMB|1]] · [[Ruth 2 - WMB|2]] · [[Ruth 3 - WMB|3]] · [[Ruth 4 - WMB|4]]

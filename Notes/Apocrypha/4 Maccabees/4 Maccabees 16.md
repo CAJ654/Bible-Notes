@@ -1,0 +1,8 @@
+---
+status: unread
+---
+Book: [[4 Maccabees]]
+
+**Read:** [[4 Maccabees (Apocrypha) 16 - WEBU|WEBU]]
+
+## Notes

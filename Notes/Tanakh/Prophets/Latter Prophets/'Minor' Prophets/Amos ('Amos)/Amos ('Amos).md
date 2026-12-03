@@ -11,6 +11,8 @@ status: unread
 
 ## Chapters
 
+**Notes:** [[Amos 1|1]] · [[Amos 2|2]] · [[Amos 3|3]] · [[Amos 4|4]] · [[Amos 5|5]] · [[Amos 6|6]] · [[Amos 7|7]] · [[Amos 8|8]] · [[Amos 9|9]]
+
 **KJV:** [[Amos 1 - KJV|1]] · [[Amos 2 - KJV|2]] · [[Amos 3 - KJV|3]] · [[Amos 4 - KJV|4]] · [[Amos 5 - KJV|5]] · [[Amos 6 - KJV|6]] · [[Amos 7 - KJV|7]] · [[Amos 8 - KJV|8]] · [[Amos 9 - KJV|9]]
 
 **WMB:** [[Amos 1 - WMB|1]] · [[Amos 2 - WMB|2]] · [[Amos 3 - WMB|3]] · [[Amos 4 - WMB|4]] · [[Amos 5 - WMB|5]] · [[Amos 6 - WMB|6]] · [[Amos 7 - WMB|7]] · [[Amos 8 - WMB|8]] · [[Amos 9 - WMB|9]]

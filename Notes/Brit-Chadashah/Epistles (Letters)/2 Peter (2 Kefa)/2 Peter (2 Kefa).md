@@ -8,6 +8,8 @@ tags:
 
 ## Chapters
 
+**Notes:** [[2 Peter 1|1]] · [[2 Peter 2|2]] · [[2 Peter 3|3]]
+
 **KJV:** [[2 Peter 1 - KJV|1]] · [[2 Peter 2 - KJV|2]] · [[2 Peter 3 - KJV|3]]
 
 **WMB:** [[2 Peter 1 - WMB|1]] · [[2 Peter 2 - WMB|2]] · [[2 Peter 3 - WMB|3]]

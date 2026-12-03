@@ -1,0 +1,8 @@
+---
+status: unread
+---
+Book: [[Ezekiel (Yechezkel)]]
+
+**Read:** [[Ezekiel 9 - KJV|KJV]] · [[Ezekiel 9 - WMB|WMB]] · [[Ezekiel 9 - BSB|BSB]] · [[Ezekiel 9 - WEBU|WEBU]]
+
+## Notes

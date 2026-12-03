@@ -11,6 +11,8 @@ status: unread
 
 ## Chapters
 
+**Notes:** [[Joshua 1|1]] · [[Joshua 2|2]] · [[Joshua 3|3]] · [[Joshua 4|4]] · [[Joshua 5|5]] · [[Joshua 6|6]] · [[Joshua 7|7]] · [[Joshua 8|8]] · [[Joshua 9|9]] · [[Joshua 10|10]] · [[Joshua 11|11]] · [[Joshua 12|12]] · [[Joshua 13|13]] · [[Joshua 14|14]] · [[Joshua 15|15]] · [[Joshua 16|16]] · [[Joshua 17|17]] · [[Joshua 18|18]] · [[Joshua 19|19]] · [[Joshua 20|20]] · [[Joshua 21|21]] · [[Joshua 22|22]] · [[Joshua 23|23]] · [[Joshua 24|24]]
+
 **KJV:** [[Joshua 1 - KJV|1]] · [[Joshua 2 - KJV|2]] · [[Joshua 3 - KJV|3]] · [[Joshua 4 - KJV|4]] · [[Joshua 5 - KJV|5]] · [[Joshua 6 - KJV|6]] · [[Joshua 7 - KJV|7]] · [[Joshua 8 - KJV|8]] · [[Joshua 9 - KJV|9]] · [[Joshua 10 - KJV|10]] · [[Joshua 11 - KJV|11]] · [[Joshua 12 - KJV|12]] · [[Joshua 13 - KJV|13]] · [[Joshua 14 - KJV|14]] · [[Joshua 15 - KJV|15]] · [[Joshua 16 - KJV|16]] · [[Joshua 17 - KJV|17]] · [[Joshua 18 - KJV|18]] · [[Joshua 19 - KJV|19]] · [[Joshua 20 - KJV|20]] · [[Joshua 21 - KJV|21]] · [[Joshua 22 - KJV|22]] · [[Joshua 23 - KJV|23]] · [[Joshua 24 - KJV|24]]
 
 **WMB:** [[Joshua 1 - WMB|1]] · [[Joshua 2 - WMB|2]] · [[Joshua 3 - WMB|3]] · [[Joshua 4 - WMB|4]] · [[Joshua 5 - WMB|5]] · [[Joshua 6 - WMB|6]] · [[Joshua 7 - WMB|7]] · [[Joshua 8 - WMB|8]] · [[Joshua 9 - WMB|9]] · [[Joshua 10 - WMB|10]] · [[Joshua 11 - WMB|11]] · [[Joshua 12 - WMB|12]] · [[Joshua 13 - WMB|13]] · [[Joshua 14 - WMB|14]] · [[Joshua 15 - WMB|15]] · [[Joshua 16 - WMB|16]] · [[Joshua 17 - WMB|17]] · [[Joshua 18 - WMB|18]] · [[Joshua 19 - WMB|19]] · [[Joshua 20 - WMB|20]] · [[Joshua 21 - WMB|21]] · [[Joshua 22 - WMB|22]] · [[Joshua 23 - WMB|23]] · [[Joshua 24 - WMB|24]]
